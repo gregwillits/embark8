@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+    <title><%= @current_page.title %></title>
+    <meta name="description" content="<%= @current_page.description %>">
+
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <!-- Adjust as needed -->
+    <%= stylesheet_link_tag "embark/fontawesome.min" %>
+    <%= stylesheet_link_tag "_mDebug" %>
+    <%= stylesheet_link_tag "_mRoot" %>
+    <%= stylesheet_link_tag "embark/mButtons" %>
+    <%= stylesheet_link_tag "embark/mForms" %>
+    <%= stylesheet_link_tag "embark/mMenus" %>
+    <%= stylesheet_link_tag "embark/mTableData" %>
+    <%= stylesheet_link_tag "embark/mPagination" %>
+    <%= stylesheet_link_tag "embark/mStdAdmin" %>
+    <%= stylesheet_link_tag "admin_users" %>
+    <%= stylesheet_link_tag "admin_valuelists" %>
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <%# stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%# javascript_importmap_tags %>
+
+    <%# See this for basic JS loading https://discuss.rubyonrails.org/t/how-do-i-integrate-javascript-with-rails-7/83772 %>
+    <%= javascript_include_tag "jquery-4.1.0.min", 'data-turbo-track': 'reload', defer: true %>
+    <%= javascript_include_tag "jquery-ui-1.14.2.min", 'data-turbo-track': 'reload', defer: true %>
+    <%= javascript_include_tag "mWidgets", 'data-turbo-track': 'reload', defer: true %>
+    <%= javascript_include_tag "app_main", 'data-turbo-track': 'reload', defer: true %>
+    <%= javascript_include_tag "app_jquery", 'data-turbo-track': 'reload', defer: true %>
+
+  </head>
+
+<%#
+# The closing /html tag is found in the rails layout file the page used.
+# Most layouts will include this <head>.
+%>

@@ -1,0 +1,36 @@
+<a href="/"><div class="MRSiteLogo"></div></a>
+
+
+<nav class="mMENUList MDMainMenu">
+  <ul>
+    <% if @current_user.login_is_valid? %>
+    <% if @current_user.is_allowed?(:users_view) %>
+    <li><a class="mMENUPillTitle mMENUSmallPill <% if @menu_selections[:main] == :users %>mMENUSelected<% end %>" href="<%= admin_users_path %>">Users</a></li>
+    <% end %>
+    <% if @current_user.is_allowed?(:valuelists_view) %>
+    <li><a class="mMENUPillTitle mMENUSmallPill <% if @menu_selections[:main] == :valuelists %>mMENUSelected<% end %>" href="<%= admin_valuelists_path %>">ValueLists</a></li>
+    <% end %>
+    <% end %>
+
+    <li>
+        <div class="mMENURoot">
+            <a class="mMENUPillTitle mMENUSmallPill" href="#">Widgets <span class="mMENUCaret"></span></a>
+            <ul class="mMENU mMENUSmall">
+                <li><a href="<%= widgets_buttons_path %>">Buttons</a></li>
+                <li><a href="<%= widgets_menus_path %>">Menus</a></li>
+                <li><a href="<%= widgets_forms_path %>">Forms</a></li>
+            </ul>
+        </div>
+    </li>
+
+    <li><a class="mMENUPillTitle mMENUSmallPill" href="<%= signup_start_account_path %>">Signup</a></li>
+
+    <% if @current_user.login_is_valid? %>
+    <li><form class="mMENUForm mMENUPostBtn" action="<%= logout_path %>" method="post"><input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>"><button type="submit" class="mMENUPillTitle mMENUSmallPill">Logout</button></form></li>
+    <% else %>
+    <li><a class="mMENUPillTitle mMENUSmallPill" href="<%= login_path %>">Login</a></li>
+    <% end %>
+  </ul>
+</nav>
+
+

@@ -1,0 +1,30 @@
+
+<table id="mUSRRecords" class="mSASRecordsBox">
+  <thead>
+    <tr>
+      <td class="editBtn"></td>
+      <td class="name <%= sas_draw_sort_class :last_name %>"><%= sas_draw_sticky_sort_link 'Name', :last_name %> <%= sas_draw_sort_indicator :last_name %></td>
+      <td class="email">Email</td>
+      <td class="llogin">Last Login</td>
+      <td class="logins">Visits</td>
+      <td class="status">Apvd</td>
+      <td class="status">Locked</td>
+      <td class="deleteBtn"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <% sas_locals[:paginated_records].each_with_index do |this_user, indx| %>
+    <tr class="<%= cycle('altRowA', 'altRowB') %>">
+      <td class="editBtn"><%= sas_draw_list_widget(:edit, indx, this_user) if @current_user.is_allowed?(:users_edit) %></td>
+      <td class="name"><a class="mSASRecordsLink" href="<%= sas_draw_list_view_link('summary', this_user.id) %>"><%= this_user.first_name %> <%= this_user.last_name %>, <span class="MRSubdued"><%= this_user.user_type %></span></a></td>
+      <td class="email"><%= this_user.login_email %><a href="mailto:<%= this_user.login_email %>"><i class="fas fa-envelope mBTNFontIconSuffix MRSubdued"></i></a></td>
+      <td class="llogin"><%= date_as_moDDYYYY(this_user.most_recent_login) %></td>
+      <td class="logins"><%= this_user.login_count %></td>
+      <td class="status"><%= this_user.rcrd_status %></td>
+      <td class="status"><%= this_user.locked %></td>
+      <td class="deleteBtn"><%= sas_draw_list_widget(:delete, indx, this_user) if @current_user.is_allowed?(:users_delete) %></td>
+    </tr>
+    <% end %>
+  </tbody>
+</table>
+

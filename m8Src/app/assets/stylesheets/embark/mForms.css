@@ -1,0 +1,615 @@
+/*
+ *-------------------------------------------------------------------------------------------------
+ * Embark Admin - mForms.css
+ * (c) 2006-2025, Greg Willits
+ *-------------------------------------------------------------------------------------------------
+ * Licensing:   http://creativecommons.org/licenses/by/3.0/
+ * Attribution: In your source code, please include something similar to:
+ *              "Elements of the UI may be from Embark Widgets (c) 2013, Greg Willits"
+ *-------------------------------------------------------------------------------------------------
+*/
+
+/* default theme */
+:root {
+	--mFLDc-txt: #000;
+	--mFLDc-bg: #fbfbfb;
+	--mFLDc-border: #ccc;
+	--mFLDc-border-btm: #ccc;
+	--mFLD-radius: var(--AR-input-radius);
+
+	--mFLDc-select-border: #bbb;
+	--mFLDc-select-border-btm: #ccc;
+	--mFLDc-border-alert: #b40000;
+
+	--mFRMc-msg-alert: #b40000;
+	--mFRMc-msg-alert-fld: #444;
+
+	--mFRMc-banner-plain-bg: #f0f0f0;
+	--mFRMc-banner-plain-txt: #444;
+	--mFRMc-banner-error-bg: #f7e2e2;
+	--mFRMc-banner-error-txt: #b40000;
+	--mFRMc-banner-success-bg: #e2f3de;
+	--mFRMc-banner-success-txt: #005000;
+
+	--mFRMc-toolbar-bg: #f8f8f8;
+	--mFRMc-toolbar-border: #ccc;
+
+	--mFLDc-legend: #aaa;
+	--mFRM-fieldset-border: 1px dashed #aaa;
+}
+
+
+/* ================================================================================================ */
+/* ! Form Widgets */
+/* ================================================================================================ */
+
+input,
+textarea,
+select {
+	margin: 0;
+	}
+
+::placeholder {
+	font-size: .875em;
+	}
+
+label.mFRMOptionItemHorz {
+	display: inline-block;
+	padding-right: 20px;
+	text-align: left;
+  white-space: nowrap;
+	cursor: pointer;
+	}
+
+label.mFRMOptionItemVert {
+	display: block;
+	text-align: left;
+  white-space: nowrap;
+	cursor: pointer;
+	}
+
+/* input[type=text], */
+/* input[type=password], */
+/* input[type=file], */
+
+input,
+textarea {
+	box-sizing: border-box;
+	padding: 6px 6px;
+    color: var(--mFLDc-txt);
+    background-color: var(--mFLDc-bg);
+	border-radius: var(--mFLD-radius);
+	border: 1px solid var(--mFLDc-border);
+	border-bottom: 1px solid var(--mFLDc-border-btm);
+	}
+
+input[type=datetime-local],
+input[type=date],
+input[type=time] {
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: 0.9375em;
+  }
+
+input[type=file] {
+	border: none;
+	}
+
+input[type=checkbox],
+input[type=radio] {
+	margin-right: 4px;
+	}
+
+input[type=radio] {
+	margin-left: 1px;
+	}
+
+select {
+  outline: none;
+	border: 1px solid var(--mFLDc-select-border);
+	border-bottom-color: var(--mFLDc-select-border-btm);
+	}
+
+input:disabled,
+textarea:disabled {
+  border-top-color: transparent;
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+  border-left-color: transparent;
+  opacity: var(--mFLD-disabled-opacity);
+  }
+
+.mFRMValueList {
+	float: left;
+	}
+
+.mFLDNote {
+	font-size: 0.875em;
+	line-height: 120%;
+  margin-top: 4px;
+  padding-bottom: 8px;
+	}
+.mFLDNote:nth-last-child(1) {
+  padding-bottom: 0;
+  }
+
+.mFLDPrefix {
+	display: inline-block;
+	padding-right: 8px;
+	}
+
+.mFLDSuffix {
+	display: inline-block;
+	padding-left: 8px;
+	}
+
+
+/* ================================================================================================ */
+/* ! Validation Msgs */
+/* ================================================================================================ */
+
+input.mFRMHasError,
+textarea.mFRMHasError {
+	border: 1px solid var(--mFLDc-border-alert);
+	}
+
+.mFRMInputErrorMsg {
+	padding: 4px 10px 4px 0;
+	font-size: 13px;
+	line-height: 110%;
+	text-align: left;
+	color: var(--mFRMc-msg-alert);
+	}
+
+.mFRMInputErrorLabel {
+	font-size: 13px;
+	line-height: 110%;
+	text-align: left;
+	color: var(--mFRMc-msg-alert-fld);
+	}
+
+.mFRMBanner {
+  margin: 10px 0;
+	padding: 8px 0;
+	text-align: center;
+	}
+
+.mFRMPlain {
+	background-color: var(--mFRMc-banner-plain-bg);
+	color: var(--mFRMc-banner-plain-txt);
+	}
+
+.mFRMError {
+	background-color: var(--mFRMc-banner-error-bg);
+	color: var(--mFRMc-banner-error-txt);
+	}
+
+.mFRMSuccess {
+	background-color: var(--mFRMc-banner-success-bg);
+	color: var(--mFRMc-banner-success-txt);
+	}
+
+
+/* ================================================================================================ */
+/* ! Form Layout */
+/* ================================================================================================ */
+
+.mFRMToolBar {
+	clear: both;
+	width: 100%;
+	padding: 8px 0 8px 0;
+	margin-top: 20px;
+	border-top: 1px solid var(--mFRMc-toolbar-border);
+	border-bottom: 1px solid var(--mFRMc-toolbar-border);
+	background-color: var(--mFRMc-toolbar-bg);
+	overflow: hidden;
+	}
+
+/* Assign to the main div or table tag. Just in case overrides are needed. */
+.mFRM {
+	}
+
+/* for when using table */
+.mFRM td {
+	padding-bottom: 12px;
+	}
+
+/* for when using divs to make grid */
+.mFRMRow {
+	padding-bottom: 12px;
+  }
+
+.mFRMRowTight {
+	padding-bottom: 4px;
+  }
+
+.mFRMRowLoose,
+tr.mFRMRowLoose td {
+	padding-bottom: 20px;
+	}
+
+.mFRMLabel {
+	vertical-align: top;
+  }
+
+.mFRMLabelRJ {
+  display: block;
+  padding-right: 12px;
+  text-align: right;
+  }
+
+fieldset {
+  vertical-align: top;
+	margin: 0;
+	padding: 0;
+	border: none;
+	}
+
+legend {
+	margin: 0;
+	padding-right: 8px;
+	}
+
+.mFRMLegend {
+  font-size: 1.125em;
+  color: var(--mFLDc-legend);
+  }
+
+/* Use this to wrap a row of mFRMFieldSet where they are floated to stack horizontally. And add cf class. */
+.mFRMTableSet {
+	clear: both;
+	margin: 0;
+	}
+
+/* Use this when fieldsets have to be stacked vertically. */
+.mFRMFieldSet {
+	margin-bottom: 24px;
+  padding: 16px 0 0 0;
+  border-top: var(--mFRM-fieldset-border);
+	}
+
+.mFRMFieldSetLeft {
+  display: inline-block;
+	margin-right: 60px;
+	}
+
+.mFRMFieldSetRight {
+  display: inline-block;
+  }
+
+/* ================================================================================================ */
+/* ! Form Cells  */
+/* ================================================================================================ */
+
+.mFRMc1,
+.mFRMc2,
+.mFRMc3,
+.mFRMc4,
+.mFRMc5,
+.mFRMc6,
+.mFRMc7,
+.mFRMc8,
+.mFRMc9,
+.mFRMc10,
+.mFRMc11,
+.mFRMc12,
+.mFRMc13,
+.mFRMc14,
+.mFRMc15,
+.mFRMc16,
+.mFRMc17,
+.mFRMc18,
+.mFRMc19,
+.mFRMc20,
+.mFRMch,
+.mFRMc1h,
+.mFRMc2h,
+.mFRMc3h,
+.mFRMc4h,
+.mFRMc5h,
+.mFRMc6h {
+	display: inline-block;
+	margin: 0;
+  margin-right: -4px; /* needed to counteract the space after inline-block elements */
+	padding: 0;
+	}
+
+.mFRMch {
+	width: 30px;
+	}
+.mFRMc1 {
+	width: 60px;
+	}
+.mFRMc1h {
+	width: 90px;
+	}
+.mFRMc2 {
+	width: 120px;
+	}
+.mFRMc2h {
+	width: 150px;
+	}
+.mFRMc3 {
+	width: 180px;
+	}
+.mFRMc3h {
+	width: 210px;
+	}
+.mFRMc4 {
+	width: 240px;
+	}
+.mFRMc4h {
+	width: 270px;
+	}
+.mFRMc5 {
+	width: 300px;
+	}
+.mFRMc5h {
+	width: 330px;
+	}
+.mFRMc6 {
+	width: 360px;
+	}
+.mFRMc6h {
+	width: 390px;
+	}
+.mFRMc7 {
+	width: 420px;
+	}
+.mFRMc8 {
+	width: 480px;
+	}
+.mFRMc9 {
+	width: 540px;
+	}
+.mFRMc10 {
+	width: 600px;
+	}
+.mFRMc11 {
+	width: 660px;
+	}
+.mFRMc12 {
+	width: 720px;
+	}
+.mFRMc13 {
+	width: 780px;
+	}
+.mFRMc14 {
+	width: 840px;
+	}
+.mFRMc15 {
+	width: 900px;
+	}
+.mFRMc16 {
+	width: 960px;
+	}
+.mFRMc17 {
+	width: 1020px;
+	}
+.mFRMc18 {
+	width: 1080px;
+	}
+.mFRMc19 {
+	width: 1140px;
+	}
+.mFRMc20 {
+	width: 1200px;
+	}
+
+
+/* The Inset (i) versions are for columns which need a left side gap. */
+/*
+ * They can be handy for when a label is right justifed. In the structure
+ * <td class="mFRM2c mFRMRight"></td><td class="mFRM2ci"></td>
+ */
+
+.mFRMc1i,
+.mFRMc2i,
+.mFRMc3i,
+.mFRMc3i,
+.mFRMc5i,
+.mFRMc6i,
+.mFRMc7i,
+.mFRMc8i,
+.mFRMc9i,
+.mFRMc10i,
+.mFRMc11i,
+.mFRMc12i,
+.mFRMc13i,
+.mFRMc14i,
+.mFRMc15i,
+.mFRMc16i,
+.mFRMc17i,
+.mFRMc18i,
+.mFRMc19i,
+.mFRMc20i {
+	padding-left: 10px;
+	}
+
+.mFRMc1i {
+	width: 50px;
+	}
+.mFRMc2i {
+	width: 110px;
+	}
+.mFRMc3i {
+	width: 170px;
+	}
+.mFRMc3i {
+	width: 230px;
+	}
+.mFRMc5i {
+	width: 290px;
+	}
+.mFRMc6i {
+	width: 350px;
+	}
+.mFRMc7i {
+	width: 410px;
+	}
+.mFRMc8i {
+	width: 470px;
+	}
+.mFRMc9i {
+	width: 530px;
+	}
+.mFRMc10i {
+	width: 590px;
+	}
+.mFRMc11i {
+	width: 650px;
+	}
+.mFRMc12i {
+	width: 710px;
+	}
+.mFRMc13i {
+	width: 770px;
+	}
+.mFRMc14i {
+	width: 830px;
+	}
+.mFRMc15i {
+	width: 890px;
+	}
+.mFRMc16i {
+	width: 950px;
+	}
+.mFRMc17i {
+	width: 1010px;
+	}
+.mFRMc18i {
+	width: 1070px;
+	}
+.mFRMc19i {
+	width: 1130px;
+	}
+.mFRMc20i {
+	width: 1190px;
+	}
+
+
+/* ================================================================================================ */
+/* ! Field Widths  */
+/* ================================================================================================ */
+
+.mFLDw0,
+.mFLDw1,
+.mFLDw2,
+.mFLDw3,
+.mFLDw4,
+.mFLDw5,
+.mFLDw6,
+.mFLDw7,
+.mFLDw8,
+.mFLDw9,
+.mFLDw10,
+.mFLDw11,
+.mFLDw12,
+.mFLDw13,
+.mFLDw14,
+.mFLDw15,
+.mFLDw16,
+.mFLDw17,
+.mFLDw18,
+.mFLDw19,
+.mFLDw20,
+.mFLDwh,
+.mFLDw1h,
+.mFLDw2h,
+.mFLDw3h,
+.mFLDw4h,
+.mFLDw5h,
+.mFLDw6h {
+  /* Field inputs are typically already defined
+   * as inline-block, but explicitly adding it
+   * here allows the use of the width classes
+   * to be used with spans for labels or other
+   * elements.
+  */
+	display: inline-block;
+  }
+
+.mFLDw0 {
+	width: 100%;
+	}
+.mFLDwh {
+	width: 30px;
+	}
+.mFLDw1 {
+	width: 60px;
+	}
+.mFLDw1h {
+	width: 90px;
+	}
+.mFLDw2 {
+	width: 120px;
+	}
+.mFLDw2h {
+	width: 150px;
+	}
+.mFLDw3 {
+	width: 180px;
+	}
+.mFLDw3h {
+	width: 210px;
+	}
+.mFLDw4 {
+	width: 240px;
+	}
+.mFLDw4h {
+	width: 270px;
+	}
+.mFLDw5 {
+	width: 300px;
+	}
+.mFLDw5h {
+	width: 330px;
+	}
+.mFLDw6 {
+	width: 360px;
+	}
+.mFLDw6h {
+	width: 390px;
+	}
+.mFLDw7 {
+	width: 420px;
+	}
+.mFLDw8 {
+	width: 480px;
+	}
+.mFLDw9 {
+	width: 540px;
+	}
+.mFLDw10 {
+	width: 600px;
+	}
+.mFLDw11 {
+	width: 660px;
+	}
+.mFLDw12 {
+	width: 720px;
+	}
+.mFLDw13 {
+	width: 780px;
+	}
+.mFLDw14 {
+	width: 840px;
+	}
+.mFLDw15 {
+	width: 900px;
+	}
+.mFLDw16 {
+	width: 960px;
+	}
+.mFLDw17 {
+	width: 1020px;
+	}
+.mFLDw18 {
+	width: 1080px;
+	}
+.mFLDw19 {
+	width: 1140px;
+	}
+.mFLDw20 {
+	width: 1200px;
+	}

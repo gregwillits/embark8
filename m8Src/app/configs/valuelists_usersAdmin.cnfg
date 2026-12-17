@@ -1,0 +1,60 @@
+
+# Administrator should not be first, so that
+# it does not get selected accidently as the default.
+{{userType
+Customer
+All Content
+Product Content
+Administrator
+}}
+
+{{yesNoLongShort
+Yes => Y
+No => N
+}}
+
+{{activeLongShort
+Active => Y
+Inactive => N
+}}
+
+{{onlineLongShort
+Online => Y
+Offline => N
+}}
+
+{{enabledLongShort
+Enabled => Y
+Disabled => N
+}}
+
+{{srchOpBasicShort
+cn
+eq
+bw
+ew
+}}
+
+{{srchOpShort
+cn
+eq
+bw
+ew
+lt
+lte
+gt
+gte
+btw
+}}
+
+{{srchOpLongShort
+contains => cn
+is exactly => eq
+begins with => bw
+ends with => ew
+less than => lt
+less than or equal to => lte
+greater than => gt
+greater than or equal to => gte
+between => btw
+}}

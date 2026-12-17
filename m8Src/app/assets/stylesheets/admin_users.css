@@ -1,0 +1,142 @@
+
+/* ! Begin Form  */
+
+.mUSRAuthNotes {
+	display: inline-block;
+	margin-top: 15px;
+	padding: 20px 0 0 40px;
+	}
+
+
+/* ! Privileges  */
+
+.mUSRPrivSet {
+	float: left;
+	margin: 0;
+	padding: 8px 25px 8px 25px;
+	_width: 120px;
+	_padding: 8px 10px 8px 10px;
+	}
+
+.mUSRPrivLabel {
+	height: 20px;
+	margin-bottom: 8px;
+	text-align: center;
+	font-size: 14px;
+	line-height: 100%;
+	font-weight: normal;
+	border-bottom: 1px solid #888888;
+	}
+
+.mUSRPrivOption {
+	height: 24px;
+	line-height: 100%;
+	margin: 0;
+	}
+
+
+/* ! Search  */
+
+.mUSRSearchBox {
+	width: 100%;
+	padding: 20px;
+	background-color: #f8f8f8;
+	}
+
+
+/* ! List  */
+
+#mUSRRecords {
+	}
+
+#mUSRRecords td.editBtn {
+	width: 4%;
+	text-align: center;
+	}
+
+#mUSRRecords td.name {
+	width: 25%;
+	padding-left: 10px;
+	text-align: left;
+	}
+
+#mUSRRecords td.email {
+	width: 20%;
+	text-align: left;
+	padding-left: 10px;
+	}
+
+#mUSRRecords td.llogin {
+	width: 12%;
+	padding-left: 10px;
+	text-align: left;
+	}
+
+#mUSRRecords td.logins {
+	width: 8%;
+	padding-left: 10px;
+	text-align: left;
+	}
+
+#mUSRRecords td.status {
+	width: 8%;
+	padding-left: 10px;
+	text-align: left;
+	}
+
+#mUSRRecords td.deleteBtn {
+	width: auto;
+	padding-left: 10px;
+	text-align: left;
+	}
+
+
+
+/* !  Users Bulk Update  */
+
+#mUSRBulkPrivileges div.radioSet {
+	padding: 4px 0 4px 0;
+	}
+
+#mUSRBulkPrivileges div.altRowA {
+	background-color: #ffffff;
+	}
+
+#mUSRBulkPrivileges div.altRowB {
+	background-color: #eef2f9;
+	}
+
+#mUSRBulkPrivileges span.radioSetLabel {
+	width: 80px;
+	font-weight: bold;
+	}
+
+
+.mUSRBulkHelp {
+	max-width: 640px;
+	margin: 0 0 15px 0;
+	}
+
+.mUSRBulkTypeForm,
+.mUSRBulkReset,
+.mUSRBulkButtons {
+	margin: 10px 0 10px 0;
+	}
+
+.mUSRBulkSet {
+	float: left;
+	margin: 0;
+	padding: 8px 25px 8px 0;
+	}
+
+#mUSRBulkPrivileges {
+	overflow: hidden;
+	}
+
+#mUSRBulkPrivileges span.radioSetLabel {
+	display: inline-block;
+	}
+
+#mUSRBulkPrivileges label {
+	margin-right: 10px;
+	}

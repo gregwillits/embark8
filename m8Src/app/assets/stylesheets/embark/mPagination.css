@@ -1,0 +1,215 @@
+/* © 2021 Greg Willits */
+
+
+/* ================================================================================================ */
+/* ! Records Pagination  */
+/* ================================================================================================ */
+/*
+ * These styes define buttons and menus using the same overall styles as mButtons and mMenus, but
+ * they're duplicates so they can be specialized as needed. */
+
+
+/* default theme */
+:root {
+  --PGc-btn-bg: #f8f8f8;
+  --PGc-btn-label: #444;
+  --PGc-btn-label-shadow: 0px 1px 0px #fff;
+  --PGc-btn-bg-gradient: to bottom, #fff, #e8e8e8;
+  --PG-btn-border: 1px solid #bbb;
+  --PGc-btn-borders: #bbb #bbb #aaa #bbb;
+
+  --PGc-btn-bg-hover: #e0e0e0;
+  --PGc-btn-bg-gradient-hover: to bottom, #fff, #e0e0e0;
+  --PG-btn-border-hover: 1px solid #bbb;
+  --PGc-btn-borders-hover: #bbb #bbb #aaa #bbb;
+
+  --PGc-btn-bg-active: #f0f0f0;
+  --PGc-btn-bg-gradient-active: to bottom, #fff, #e8e8e8;
+  --PG-btn-border-active: 1px solid #bbb;
+  --PGc-btn-borders-active: #bbb #bbb #aaa #bbb;
+
+  --PGc-btn-label-disabled: #999;
+  --PGc-btn-bg-disabled: #fff;
+	--PG-btn-border-disabled: 1px solid #bbb;
+  --PGc-btn-icon-disabled: #ccc;
+
+  --PGc-btn-bg: #f8f8f8;
+  --PG-btn-border: 1px solid #bbb;
+  --PGc-btn-borders: #bbb #bbb #aaa #bbb;
+
+  --PGc-menu-bg: #fff;
+  --PGc-menu-label: #444;
+  --PGc-menu-label-hover: #fff;
+  --PGc-menu-label-bg-hover: #444;
+  --PGc-menu-label-selected: #444;
+  --PGc-menu-label-bg-selected: #ccc;
+  --PG-menu-divider-border: 1px solid #999;
+  }
+
+/* Override Kaminari use of b tag */
+.mSASPaginationStats b {
+  font-weight: 300;
+  }
+
+.mPAGEBlock {
+	float: none;
+	text-align: right;
+	z-index: 99;
+	}
+
+.mPAGEBtn {
+	cursor: pointer;
+	display: inline-block;
+	height: 24px;
+	padding-left: 12px;
+	padding-right: 12px;
+
+	border-radius: 5px;
+	font-size: 14px;
+
+	color: var(--PGc-btn-label);
+	text-shadow: var(--PGc-btn-label-shadow);
+	background-color: var(--PGc-btn-bg);
+ 	background-image: linear-gradient(var(--PGc-btn-bg-gradient));
+	background-repeat: repeat-x;
+	border: var(--PG-btn-border);
+	border-color: var(--PGc-btn-borders);
+	}
+
+.mPAGEBtn:hover {
+	text-decoration: none;
+	background-color: var(--PGc-btn-bg-hover);
+	background-image: linear-gradient(var(--PGc-btn-bg-gradient-hover));
+	border: var(--PG-btn-border-hover);
+	border-color: var(--PGc-btn-borders-hover);
+	}
+
+.mPAGEBtn:active {
+	background-color: var(--PGc-btn-bg-active);
+	background-image: linear-gradient(var(--PGc-btn-bg-gradient-active));
+	border: var(--PG-btn-border-active);
+	border-color: var(--PGc-btn-borders-active);
+	box-shadow: inset 0 2px 5px rgba(0,0,0,.12);
+	}
+
+.mPAGEBtnDisabled {
+	cursor: default;
+	display: inline-block;
+	height: 24px;
+	padding-left: 12px;
+	padding-right: 12px;
+
+	border-radius: 5px;
+	font-size: 14px;
+
+	/* ::default-theme:: */
+	color: var(--PGc-btn-label-disabled);
+	background-color: var(--PGc-btn-bg-disabled);
+	border: var(--PG-btn-border-disabled);
+	}
+
+i.mPAGEFasDisabled {
+  color: var(--PGc-btn-icon-disabled);
+}
+
+.mPAGEBtnPrev {
+	border-radius: 6px 0 0 6px;
+	}
+
+.mPAGEBtnNext {
+	margin-left: -3px;
+	border-radius: 0 6px 6px 0;
+	}
+
+.mPAGEDropMenuBtn {
+	margin-left: -3px;
+	border-radius: 0;
+	}
+
+.mPAGEDropMenuRoot {
+	position: relative;
+	display: inline-block;
+	}
+
+.mPAGEDropMenu {
+	display: none;
+	position: absolute;
+	z-index: 99;
+	margin: 2px 0 0 -1px;
+	padding: 6px 0 6px 0;
+
+	font-size: 14px;
+	border-radius: 5px;
+
+	background-color: var(--PGc-menu-bg);
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	border: var(--PG-menu-border);
+	border-color: var(--PGc-menu-borders);
+	}
+
+.mPAGEDropMenu li {
+	list-style: none;
+	text-align: left;
+	}
+
+.mPAGEDropMenu a {
+	display: block;
+	margin: 0;
+	padding: 4px 24px 4px 16px;
+	text-decoration: none;
+	white-space: nowrap;
+	color: var(--PGc-menu-label);
+	}
+
+.mPAGEDropMenu a:hover,
+.mPAGEDropMenu a.mSubMenuSelected,
+.mPAGEDropMenu a:active {
+	background-color: var(--PGc-menu-label-bg-hover);
+	}
+
+.mPAGEDropMenu a:hover,
+.mPAGEDropMenu a.mSubMenuSelected,
+.mPAGEDropMenu a:active {
+	color: var(--PGc-menu-label-hover);
+	}
+
+.mPAGEDropMenuSeparator {
+	display: block;
+	width: 100%;
+	margin: 0 0 4px;
+	padding: 4px 0 0 0;
+	border-bottom: var(--PG-menu-divider-border);
+	}
+
+.mPAGEDropMenuSelected {
+	text-decoration: none;
+	color: var(--PGc-menu-label-selected);
+	background-color: var(--PGc-menu-label-bg-selected);
+	}
+
+.mPAGELeftPtr {
+	position: relative;
+	line-height: normal;
+	padding-right: 8px;
+	}
+.mPAGELeftPtr:before {
+	line-height: normal;
+	font-family: FontAwesome;
+	content: "\f100";
+	}
+
+.mPAGERightPtr {
+	position: relative;
+	line-height: normal;
+	padding-left: 8px;
+	}
+.mPAGERightPtr:before {
+	line-height: normal;
+	font-family: FontAwesome;
+	content: "\f101";
+	}
+
+
+.mPAGEDownAlign {
+	vertical-align: -5%;
+	}

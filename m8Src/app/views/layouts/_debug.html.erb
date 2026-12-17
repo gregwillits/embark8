@@ -1,0 +1,53 @@
+<% if true %>
+<!-- debug ------------------------------------------------------------------------ -->
+<aside class="MDebug">
+	<h1>Debug</h1>
+
+	<h2>Rails Params</h2>
+	<%= debug(params) %>
+
+	<h2>Rails Flash</h2>
+	<%= debug(flash) %>
+
+	<h2>SAS ActiveRecord Errors</h2>
+	<% if !@sas_target.nil? %>
+	<% @sas_target.errors.each do |error| %>
+	<li><%= error.full_message %></li>
+	<% end %>
+	<% end %>
+
+	<h2>Rails Session</h2>
+	<p>id = <%= request.session_options[:id] %></p>
+	<p>start_time = <%= session[:start_time] %></p>
+	<p>sticky_ids = <%= session[:sticky_ids] %></p>
+
+	<h2>SAS Search Args</h2>
+	<%= debug(params[:sas_search_args]) %>
+
+	<h2>SAS State</h2>
+	<p>(from the URL; from the session for a module without sas_routes)</p>
+	<% if @sas_state %>
+	<% GW::SasController::SAS_STATE_KEYS.each do |state_key| %>
+	<p>:<%= state_key %> = <%= @sas_state[state_key] %></p>
+	<% end %>
+	<% end %>
+	<p>@sas_action_url = <%= @sas_action_url %></p>
+	<p>@sas_page_url = <%= @sas_page_url %></p>
+
+
+	<h2>SAS Event</h2>
+	<%= debug(@sas_event ||= nil) %>
+
+	<h2>Current User</h2>
+	<p>name: <%= @current_user.full_name %></p>
+	<p>id:   <%= @current_user.id %></p>
+
+	<!--
+	<h2>Acts As Pessimistic</h2>
+	<%# debug(session['acts_as_pessimistic']) %>
+    -->
+
+</aside>
+<!-- /END debug ------------------------------------------------------------------------ -->
+<% end %>
+

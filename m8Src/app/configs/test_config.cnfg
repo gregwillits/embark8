@@ -1,0 +1,17 @@
+{{pet_types::parse_as_array
+Cats
+Dogs
+}}
+
+{{pet_names
+{cats::parse_as_array
+Fluffy
+Boots
+Kitty
+}
+{dogs::parse_as_array
+Spot
+Rover
+Scout
+}
+}}

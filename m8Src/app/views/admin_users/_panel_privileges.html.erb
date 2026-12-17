@@ -1,0 +1,28 @@
+<fieldset class="mFRMFieldSet">
+  <legend class="MRLegend">Privileges</legend>
+
+  <div class="mUSRPrivMatrix">
+
+  	<% @privs_matrix.each do |priv_set| %>
+  	<% priv_set = priv_set[0] %>
+  		<% if @user_privs_allowed.include?(priv_set[:set_name]) %>
+  			<div class="mUSRPrivSet">
+  				<div class="mUSRPrivLabel"><%= priv_set[:label].space_underscores %></div>
+  				<% @privs_matrix_row_count.times do |indx|  %>
+
+  					<% if (indx+1) <= priv_set[:privileges].size %>
+
+  						<% priv = priv_set[:privileges][indx] %>
+  						<div class="mUSRPrivOption"><label for="<%= priv[0] %>" class="mVTInputLabel"><input type="checkbox" id="<%= priv[0] %>" name="userPrivileges[<%= priv[0] %>]" value="Y" <%= if @user_privileges[priv[0]] == 'Y'; 'checked="checked"'; end %>> <%= priv[1] %></label></div>
+
+  					<% else %>
+  						<div class="mUSRPrivOption"></div>
+  					<% end %>
+
+  				<% end %>
+  			</div>
+  		<% end %>
+  	<% end %>
+
+  </div>
+</fieldset>

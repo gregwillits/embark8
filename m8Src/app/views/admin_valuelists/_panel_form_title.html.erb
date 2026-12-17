@@ -1,0 +1,11 @@
+<div class="mSASTaskTitleBoxA">
+	<% unless sas_target.new_record? %>
+	<h2 class="MRTxtAccent"><%= sas_target.label %></h2>
+	<p>Programmer's Name: <%= sas_target.name %></p>
+	<% else %>
+	<h2 class="MRTxtAccent">Enter New Record</h2>
+	<% end %>
+</div>
+<div class="mSASTaskTitleBoxA">
+    &nbsp;
+</div>

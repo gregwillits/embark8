@@ -1,0 +1,23 @@
+
+<table id="mVLSTRecords" class="mSASRecordsBox">
+  <thead>
+    <tr>
+      <td class="editBtn"></td>
+      <td class="label <%= sas_draw_sort_class :label %>"><%= sas_draw_sticky_sort_link 'Label', :label %> <%= sas_draw_sort_indicator :label %></td>
+      <td class="name <%= sas_draw_sort_class :name %>"><%= sas_draw_sticky_sort_link 'Name', :name %> <%= sas_draw_sort_indicator :name %></td>
+      <td class="category <%= sas_draw_sort_class :category %>"><%= sas_draw_sticky_sort_link 'Category', :category %> <%= sas_draw_sort_indicator :category %></td>
+      <td class="deleteBtn"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <% sas_locals[:paginated_records].each_with_index do |this_record, indx| %>
+    <tr class="<%= cycle('altRowA', 'altRowB') %>">
+      <td class="editBtn"><%= sas_draw_list_widget(:edit, indx, this_record) if @current_user.is_allowed?(:valuelists_edit) %></td>
+      <td class="label"><a class="mSASRecordsLink" href="<%= sas_draw_list_view_link('begin', this_record.id, indx) %>"><%= this_record.label %></a></td>
+      <td class="name"><a class="mSASRecordsLink" href="<%= sas_draw_list_view_link('begin', this_record.id, indx) %>"><%= this_record.name %></a></td>
+      <td class="category"><%= this_record.category %></td>
+      <td class="deleteBtn"><%= sas_draw_list_widget(:delete, indx, this_record) if @current_user.is_allowed?(:valuelists_delete) %></td>
+    </tr>
+    <% end %>
+  </tbody>
+</table>

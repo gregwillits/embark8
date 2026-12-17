@@ -1,0 +1,12 @@
+&nbsp;List Name: <%= draw_popup('name_op',
+		:object => 'sas_search_args',
+		:options => sas_locals[:basic_ops],
+		:selected => params[:sas_search_args][:name_op]) %>
+
+<input type="text" name="sas_search_args[name]" value="<%= params[:sas_search_args][:name] %>" size="24">
+
+&nbsp;Category: <%= draw_popup('category',
+		:object => 'sas_search_args',
+		:options => sas_locals[:categories],
+		:top_option => '',
+		:selected => params[:sas_search_args][:category]) %>

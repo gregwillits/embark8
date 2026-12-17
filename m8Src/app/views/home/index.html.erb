@@ -1,0 +1,17 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+  <div class="MDPageTitleBox">
+    <h1 class="MDPageTitle">Embark Home</h1>
+  </div>
+
+  <% if @current_user.login_is_valid? %>
+  <div class="MRLoginAlert">
+    <p>Welcome <%= @current_user.first_name.presence || @current_user.login_email %>, you are logged in.</p>
+  </div>
+  <% end %>
+
+</div>
+
+<% end %>

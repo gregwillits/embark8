@@ -1,0 +1,20 @@
+<%#
+# The opening /html tag and head section are found in the rails partial below.
+%>
+
+<%= render(:partial => @site_paths.layouts + "head_demo")  %>
+
+<!-- widgets_demo -->
+
+<body style="margin: 40px;">
+    <header style="margin-bottom: 40px;">
+      <a href="/">Home</a> &emsp; <a href="/widgets/buttons">Buttons</a> &emsp; <a href="/widgets/menus">Menus</a> &emsp; <a href="/widgets/forms">Forms</a>
+    </header>
+    <main class="">
+        <div class="">
+            <%= yield(:main) %>
+        </div>
+    </main>
+</body>
+
+</html>

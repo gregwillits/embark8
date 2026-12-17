@@ -1,0 +1,23 @@
+
+<!-- LIST FILTER -->
+<form class="mSASSearchBox" id="listFilter" action="<%= @sas_action_url %>" method="get" name="listFilter">
+  <div class="mSASListFilterRow">
+
+    <label class="mSASListFilterLabel">Label:</label> <%= draw_popup('label_op',
+    		:css_class => 'mSASListFilterPopup',
+    		:object => :sas_search_args,
+    		:options => sas_locals[:name_op_options],
+    		:selected => params[:sas_search_args][:label_op]) %>
+    <input type="text" class="mSASListFilterField" name="sas_search_args[label]" value="<%= params[:sas_search_args][:label] %>" size="12" autofocus>
+
+  	<label class="mSASListFilterLabel">Category:</label> <%= draw_popup('category',
+    		:css_class => 'mSASListFilterPopup',
+    		:object => :sas_search_args,
+  		  :options => sas_locals[:categories],
+  		  :top_option => '',
+  		  :selected => params[:sas_search_args][:category]) %>
+
+    <%= sas_draw_list_filter_controls %>
+  </div>
+</form>
+<!-- /LIST FILTER -->

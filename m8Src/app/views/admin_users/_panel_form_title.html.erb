@@ -1,0 +1,16 @@
+<div class="mSASTaskTitleBoxA">
+    <% unless sas_target.new_record? %>
+    <h2 class="MRTxtAccent"><%= sas_target.first_name %> <%= sas_target.last_name %></h2>
+    <p><%= sas_target.user_type %></p>
+    <p><a href="mailto: <%= sas_target.login_email %>"><%= sas_target.login_email %></a></p>
+    <% else %>
+    <h2 class="MRTxtAccent">Enter New Record</h2>
+    <% end %>
+</div>
+<div class="mSASTaskTitleBoxB">
+    <% unless sas_target.new_record? %>
+    <p>User added on <%= date_as_moDDYYYY(sas_target.created_at) %> <span class="MRSubdued"><%= time12_with_minutes(sas_target.created_at) %></span></p>
+    <p>Last login was <%= date_as_moDDYYYY(sas_target.most_recent_login) %> <span class="MRSubdued"><%= time12_with_minutes(sas_target.most_recent_login) %></span></p>
+    <p>Login count is <%= number_with_delimiter(sas_target.login_count) %></p>
+    <% end %>
+</div>

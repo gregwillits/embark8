@@ -1,0 +1,66 @@
+/*
+ *-------------------------------------------------------------------------------------------------
+ * Embark Debug - mDebug.css
+ * (c) 2006-2025, Greg Willits
+ *-------------------------------------------------------------------------------------------------
+ * Licensing:   http://creativecommons.org/licenses/by/3.0/
+ * Attribution: In your source code, please include something similar to:
+ *              "Elements of the UI may be from Embark Widgets (c) 2013, Greg Willits"
+ *-------------------------------------------------------------------------------------------------
+*/
+
+/* ================================================================================================ */
+/* ! AR Variables */
+/* ================================================================================================ */
+
+:root {
+  --MDc-body: #666666;
+  --MDc-headers: #6395c7;
+}
+
+
+.MDebug {
+	clear: both;
+	width: auto;
+	margin: 20px auto 0 auto;
+	padding: 10px 30px 30px 30px;
+	font-family: "Verdana", "Trebuchet MS", "Arial", "Luxi Sans", sans-serif;
+	text-align: left;
+	color: var(--MDc-body);
+	background-color:#fcfcfc;
+	border-top: 1px dashed #ccc;
+	border-bottom: 1px dashed #ccc;
+	}
+
+.MDebug h1,
+.MDebug h2,
+.MDebug h3 {
+	padding: 0;
+	font-size: 20px;
+	line-height: 100%;
+	text-align: left;
+	color: var(--MDc-headers);
+	}
+
+.MDebug h2 {
+	margin-top: 16px;
+	margin-bottom: 0;
+	font-size: 16px;
+	}
+
+.MDebug h3 {
+	margin-top: 20px;
+	padding: 0;
+	font-size: 14px;
+	}
+
+.MDebug p,
+.MDebug pre {
+	margin: 0;
+	padding: 6px 0px 0px 0px;
+	font-family: "Source Code Pro", "Monaco", "Andale Mono", "Courier", sans-serif;
+	font-size: 12px;
+	line-height: 130%;
+	text-align: left;
+	color: var(--MDc-body);
+	}

@@ -1,0 +1,1467 @@
+# these codes are from ISO 639-2 http://www.loc.gov/standards/iso639-2/langhome.html
+
+# for more guidance also refer to 
+#	http://www.w3.org/International/articles/language-tags/Overview.en.php
+# 	http://joeclark.org/book/sashay/serialization/AppendixB.html
+
+# the complete list of codes are provided, but obviously
+# when working with multiple languages you`re going to want to make your own lists.
+# it it suggested that you do so in a separate valueLists file like valueLists_myLanguages or something
+
+
+{{languagesLongShort
+Abkhazian => abk
+Achinese => ace
+Acoli => ach
+Adangme => ada
+Adyghe => ady
+Afar => aar
+Afrihili => afh
+Afrikaans => afr
+Afro-Asiatic => afa
+Ainu => ain
+Akan => aka
+Akkadian => akk
+Albanian => alb
+Aleut => ale
+Algonquian => alg
+Altaic => tut
+Amharic => amh
+Angika => anp
+Apache => apa
+Arabic => ara
+Aragonese => arg
+Aramaic => arc
+Arapaho => arp
+Arawak => arw
+Armenian => arm
+Aromanian => rup
+Artificial => art
+Assamese => asm
+Asturian => ast
+Athapascan => ath
+Australian => aus
+Austronesian => map
+Avaric => ava
+Avestan => ave
+Awadhi => awa
+Aymara => aym
+Azerbaijani => aze
+Balinese => ban
+Baltic => bat
+Baluchi => bal
+Bambara => bam
+Bamileke => bai
+Banda => bad
+Bantu => bnt
+Basa => bas
+Bashkir => bak
+Basque => baq
+Batak => btk
+Beja => bej
+Belarusian => bel
+Bemba => bem
+Bengali => ben
+Berber => ber
+Bhojpuri => bho
+Bihari => bih
+Bikol => bik
+Bini => bin
+Bislama => bis
+Blin => byn
+Bokmål, Norwegian => nob
+Bosnian => bos
+Braj => bra
+Breton => bre
+Buginese => bug
+Bulgarian => bul
+Buriat => bua
+Burmese => bur
+Caddo => cad
+Catalan => cat
+Caucasian => cau
+Cebuano => ceb
+Celtic => cel
+Central American Indian => cai
+Central Khmer => khm
+Chagatai => chg
+Chamic => cmc
+Chamorro => cha
+Chechen => che
+Cherokee => chr
+Cheyenne => chy
+Chibcha => chb
+Chichewa => nya
+Chinese => chi
+Chinook jargon => chn
+Chipewyan => chp
+Choctaw => cho
+Church Slavic => chu
+Chuukese => chk
+Chuvash => chv
+Classical Newari => nwc
+Coptic => cop
+Cornish => cor
+Corsican => cos
+Cree => cre
+Creek => mus
+Creoles &amp; pidgins, English => cpe
+Creoles &amp; pidgins, French => cpf
+Creoles &amp; pidgins, Portuguese => cpp
+Creoles &amp; pidgins => crp
+Crimean Tatar => crh
+Croatian => scr
+Cushitic => cus
+Czech => cze
+Dakota => dak
+Danish => dan
+Dargwa => dar
+Delaware => del
+Dinka => din
+Divehi => div
+Dogri => doi
+Dogrib => dgr
+Dravidian => dra
+Duala => dua
+Dutch, Middle => dum
+Dutch => dut
+Dyula => dyu
+Dzongkha => dzo
+Eastern Frisian => frs
+Efik => efi
+Egyptian, Ancient => egy
+Ekajuk => eka
+Elamite => elx
+English => eng
+English, US => en-us
+English, UK => en-uk
+English, Middle => enm
+English, Old => ang
+Erzya => myv
+Esperanto => epo
+Estonian => est
+Ewe => ewe
+Ewondo => ewo
+Fang => fan
+Fanti => fat
+Faroese => fao
+Fijian => fij
+Filipino => fil
+Finnish => fin
+Finno-Ugrian => fiu
+Fon => fon
+French, Middle => frm
+French, Old => fro
+French => fre
+Friulian => fur
+Fulah => ful
+Ga => gaa
+Gaelic => gla
+Galibi Carib => car
+Galician => glg
+Ganda => lug
+Gayo => gay
+Gbaya => gba
+Geez => gez
+Georgian => geo
+German, Middle High => gmh
+German, Old High => goh
+German => ger
+Germanic => gem
+Gilbertese => gil
+Gondi => gon
+Gorontalo => gor
+Gothic => got
+Grebo => grb
+Greek, Ancient => grc
+Greek, Modern => gre
+Guarani => grn
+Gujarati => guj
+Gwichin => gwi
+Haida => hai
+Haitian => hat
+Hausa => hau
+Hawaiian => haw
+Hebrew => heb
+Herero => her
+Hiligaynon => hil
+Himachali => him
+Hindi => hin
+Hiri Motu => hmo
+Hittite => hit
+Hmong => hmn
+Hungarian => hun
+Hupa => hup
+Iban => iba
+Icelandic => ice
+Ido => ido
+Igbo => ibo
+Ijo => ijo
+Iloko => ilo
+Inari Sami => smn
+Indic => inc
+Indo-European => ine
+Indonesian => ind
+Ingush => inh
+Interlingua => ina
+Interlingue => ile
+Inuktitut => iku
+Inupiaq => ipk
+Iranian => ira
+Irish, Middle => mga
+Irish, Old => sga
+Irish => gle
+Iroquoian => iro
+Italian => ita
+Japanese => jpn
+Javanese => jav
+Judeo-Arabic => jrb
+Judeo-Persian => jpr
+Kabardian => kbd
+Kabyle => kab
+Kachin => kac
+Kalaallisut => kal
+Kalmyk => xal
+Kamba => kam
+Kannada => kan
+Kanuri => kau
+Kara-Kalpak => kaa
+Karachay-Balkar => krc
+Karelian => krl
+Karen => kar
+Kashmiri => kas
+Kashubian => csb
+Kawi => kaw
+Kazakh => kaz
+Khasi => kha
+Khoisan => khi
+Khotanese => kho
+Kikuyu => kik
+Kimbundu => kmb
+Kinyarwanda => kin
+Kirghiz => kir
+Klingon => tlh
+Komi => kom
+Kongo => kon
+Konkani => kok
+Korean => kor
+Kosraean => kos
+Kpelle => kpe
+Kru => kro
+Kuanyama => kua
+Kumyk => kum
+Kurdish => kur
+Kurukh => kru
+Kutenai => kut
+Ladino => lad
+Lahnda => lah
+Lamba => lam
+Land Dayak => day
+Lao => lao
+Latin => lat
+Latvian => lav
+Lezghian => lez
+Limburgan => lim
+Lingala => lin
+Lithuanian => lit
+Lojban => jbo
+Low German => nds
+Lower Sorbian => dsb
+Lozi => loz
+Luba-Katanga => lub
+Luba-Lulua => lua
+Luiseno => lui
+Lule Sami => smj
+Lunda => lun
+Luo => luo
+Lushai => lus
+Luxembourgish => ltz
+Macedonian => mac
+Madurese => mad
+Magahi => mag
+Maithili => mai
+Makasar => mak
+Malagasy => mlg
+Malay => may
+Malayalam => mal
+Maltese => mlt
+Manchu => mnc
+Mandar => mdr
+Mandingo => man
+Manipuri => mni
+Manobo => mno
+Manx => glv
+Maori => mao
+Mapudungun => arn
+Marathi => mar
+Mari => chm
+Marshallese => mah
+Marwari => mwr
+Masai => mas
+Mayan => myn
+Mende => men
+Mikmaq => mic
+Minangkabau => min
+Mirandese => mwl
+Miscellaneous => mis
+Mohawk => moh
+Moksha => mdf
+Moldavian => mol
+Mon-Khmer => mkh
+Mongo => lol
+Mongolian => mon
+Mossi => mos
+Multiple => mul
+Munda => mun
+Nahuatl => nah
+Nauru => nau
+Navajo => nav
+Ndebele, North => nde
+Ndebele, South => nbl
+Ndonga => ndo
+Neapolitan => nap
+Nepal Bhasa => new
+Nepali => nep
+Nias => nia
+Niger-Kordofanian => nic
+Nilo-Saharan => ssa
+Niuean => niu
+Nogai => nog
+Norse, Old => non
+North American Indian => nai
+Northern Frisian => frr
+Northern Sami => sme
+Norwegian Nynorsk => nno
+Norwegian => nor
+Nubian => nub
+Nyamwezi => nym
+Nyankole => nyn
+Nyoro => nyo
+Nzima => nzi
+Occitan => oci
+Ojibwa => oji
+Oriya => ori
+Oromo => orm
+Osage => osa
+Ossetian => oss
+Otomian => oto
+Pahlavi => pal
+Palauan => pau
+Pali => pli
+Pampanga => pam
+Pangasinan => pag
+Panjabi => pan
+Papiamento => pap
+Papuan => paa
+Pedi => nso
+Persian, Old => peo
+Persian => per
+Philippine => phi
+Phoenician => phn
+Pohnpeian => pon
+Polish => pol
+Portuguese => por
+Prakrit => pra
+Provençal, Old => pro
+Pushto => pus
+Quechua => que
+Rajasthani => raj
+Rapanui => rap
+Rarotongan => rar
+Romance => roa
+Romanian => rum
+Romansh => roh
+Romany => rom
+Rundi => run
+Russian => rus
+Salishan => sal
+Samaritan Aramaic => sam
+Sami => smi
+Samoan => smo
+Sandawe => sad
+Sango => sag
+Sanskrit => san
+Santali => sat
+Sardinian => srd
+Sasak => sas
+Scots => sco
+Selkup => sel
+Semitic => sem
+Serbian => scc
+Serer => srr
+Shan => shn
+Shona => sna
+Sichuan Yi => iii
+Sicilian => scn
+Sidamo => sid
+Sign => sgn
+Siksika => bla
+Sindhi => snd
+Sinhala => sin
+Sino-Tibetan => sit
+Siouan => sio
+Skolt Sami => sms
+Slave, Athapascan => den
+Slavic => sla
+Slovak => slo
+Slovenian => slv
+Sogdian => sog
+Somali => som
+Songhai => son
+Soninke => snk
+Sorbian => wen
+Sotho, Southern => sot
+South American Indian => sai
+Southern Altai => alt
+Southern Sami => sma
+Spanish => spa
+Sranan Tongo => srn
+Sukuma => suk
+Sumerian => sux
+Sundanese => sun
+Susu => sus
+Swahili => swa
+Swati => ssw
+Swedish => swe
+Swiss German => gsw
+Syriac => syr
+Tagalog => tgl
+Tahitian => tah
+Tai => tai
+Tajik => tgk
+Tamashek => tmh
+Tamil => tam
+Tatar => tat
+Telugu => tel
+Tereno => ter
+Tetum => tet
+Thai => tha
+Tibetan => tib
+Tigre => tig
+Tigrinya => tir
+Timne => tem
+Tiv => tiv
+Tlingit => tli
+Tok Pisin => tpi
+Tokelau => tkl
+Tonga Islands => ton
+Tonga Nyasa => tog
+Tsimshian => tsi
+Tsonga => tso
+Tswana => tsn
+Tumbuka => tum
+Tupi => tup
+Turkish, Ottoman => ota
+Turkish => tur
+Turkmen => tuk
+Tuvalu => tvl
+Tuvinian => tyv
+Twi => twi
+Udmurt => udm
+Ugaritic => uga
+Uighur => uig
+Ukrainian => ukr
+Umbundu => umb
+Undetermined => und
+Upper Sorbian => hsb
+Urdu => urd
+Uzbek => uzb
+Vai => vai
+Venda => ven
+Vietnamese => vie
+Volapük => vol
+Votic => vot
+Wakashan => wak
+Walamo => wal
+Walloon => wln
+Waray => war
+Washo => was
+Welsh => wel
+Western Frisian => fry
+Wolof => wol
+Xhosa => xho
+Yakut => sah
+Yao => yao
+Yapese => yap
+Yiddish => yid
+Yoruba => yor
+Yupik => ypk
+Zande => znd
+Zapotec => zap
+Zenaga => zen
+Zhuang => zha
+Zulu => zul
+Zuni => zun
+}}
+
+
+{{languagesLong
+Abkhazian
+Achinese
+Acoli
+Adangme
+Adyghe
+Afar
+Afrihili
+Afrikaans
+Afro-Asiatic
+Ainu
+Akan
+Akkadian
+Albanian
+Aleut
+Algonquian
+Altaic
+Amharic
+Angika
+Apache
+Arabic
+Aragonese
+Aramaic
+Arapaho
+Arawak
+Armenian
+Aromanian
+Artificial
+Assamese
+Asturian
+Athapascan
+Australian
+Austronesian
+Avaric
+Avestan
+Awadhi
+Aymara
+Azerbaijani
+Balinese
+Baltic
+Baluchi
+Bambara
+Bamileke
+Banda
+Bantu
+Basa
+Bashkir
+Basque
+Batak
+Beja
+Belarusian
+Bemba
+Bengali
+Berber
+Bhojpuri
+Bihari
+Bikol
+Bini
+Bislama
+Blin
+Bokmål, Norwegian
+Bosnian
+Braj
+Breton
+Buginese
+Bulgarian
+Buriat
+Burmese
+Caddo
+Catalan
+Caucasian
+Cebuano
+Celtic
+Central American Indian
+Central Khmer
+Chagatai
+Chamic
+Chamorro
+Chechen
+Cherokee
+Cheyenne
+Chibcha
+Chichewa
+Chinese
+Chinook jargon
+Chipewyan
+Choctaw
+Church Slavic
+Chuukese
+Chuvash
+Classical Newari
+Coptic
+Cornish
+Corsican
+Cree
+Creek
+Creoles &amp; pidgins
+Creoles &amp; pidgins, English
+Creoles &amp; pidgins, French
+Creoles &amp; pidgins, Portuguese
+Crimean Tatar
+Croatian
+Cushitic
+Czech
+Dakota
+Danish
+Dargwa
+Delaware
+Dinka
+Divehi
+Dogri
+Dogrib
+Dravidian
+Duala
+Dutch
+Dutch, Middle
+Dyula
+Dzongkha
+Eastern Frisian
+Efik
+Egyptian, Ancient
+Ekajuk
+Elamite
+English
+English, US
+English, UK
+English, Middle
+English, Old
+Erzya
+Esperanto
+Estonian
+Ewe
+Ewondo
+Fang
+Fanti
+Faroese
+Fijian
+Filipino
+Finnish
+Finno-Ugrian
+Fon
+French
+French, Middle
+French, Old
+Friulian
+Fulah
+Ga
+Gaelic
+Galibi Carib
+Galician
+Ganda
+Gayo
+Gbaya
+Geez
+Georgian
+German
+German, Middle High
+German, Old High
+Germanic
+Gilbertese
+Gondi
+Gorontalo
+Gothic
+Grebo
+Greek, Ancient
+Greek, Modern
+Guarani
+Gujarati
+Gwichin
+Haida
+Haitian
+Hausa
+Hawaiian
+Hebrew
+Herero
+Hiligaynon
+Himachali
+Hindi
+Hiri Motu
+Hittite
+Hmong
+Hungarian
+Hupa
+Iban
+Icelandic
+Ido
+Igbo
+Ijo
+Iloko
+Inari Sami
+Indic
+Indo-European
+Indonesian
+Ingush
+Interlingua
+Interlingue
+Inuktitut
+Inupiaq
+Iranian
+Irish
+Irish, Middle
+Irish, Old
+Iroquoian
+Italian
+Japanese
+Javanese
+Judeo-Arabic
+Judeo-Persian
+Kabardian
+Kabyle
+Kachin
+Kalaallisut
+Kalmyk
+Kamba
+Kannada
+Kanuri
+Kara-Kalpak
+Karachay-Balkar
+Karelian
+Karen
+Kashmiri
+Kashubian
+Kawi
+Kazakh
+Khasi
+Khoisan
+Khotanese
+Kikuyu
+Kimbundu
+Kinyarwanda
+Kirghiz
+Klingon
+Komi
+Kongo
+Konkani
+Korean
+Kosraean
+Kpelle
+Kru
+Kuanyama
+Kumyk
+Kurdish
+Kurukh
+Kutenai
+Ladino
+Lahnda
+Lamba
+Land Dayak
+Lao
+Latin
+Latvian
+Lezghian
+Limburgan
+Lingala
+Lithuanian
+Lojban
+Low German
+Lower Sorbian
+Lozi
+Luba-Katanga
+Luba-Lulua
+Luiseno
+Lule Sami
+Lunda
+Luo
+Lushai
+Luxembourgish
+Macedonian
+Madurese
+Magahi
+Maithili
+Makasar
+Malagasy
+Malay
+Malayalam
+Maltese
+Manchu
+Mandar
+Mandingo
+Manipuri
+Manobo
+Manx
+Maori
+Mapudungun
+Marathi
+Mari
+Marshallese
+Marwari
+Masai
+Mayan
+Mende
+Mikmaq
+Minangkabau
+Mirandese
+Miscellaneous
+Mohawk
+Moksha
+Moldavian
+Mon-Khmer
+Mongo
+Mongolian
+Mossi
+Multiple
+Munda
+Nahuatl
+Nauru
+Navajo
+Ndebele, North
+Ndebele, South
+Ndonga
+Neapolitan
+Nepal Bhasa
+Nepali
+Nias
+Niger-Kordofanian
+Nilo-Saharan
+Niuean
+Nogai
+Norse, Old
+North American Indian
+Northern Frisian
+Northern Sami
+Norwegian
+Norwegian Nynorsk
+Nubian
+Nyamwezi
+Nyankole
+Nyoro
+Nzima
+Occitan
+Ojibwa
+Old English
+Oriya
+Oromo
+Osage
+Ossetian
+Otomian
+Pahlavi
+Palauan
+Pali
+Pampanga
+Pangasinan
+Panjabi
+Papiamento
+Papuan
+Pedi
+Persian
+Persian, Old
+Philippine
+Phoenician
+Pohnpeian
+Polish
+Portuguese
+Prakrit
+Provençal, Old
+Pushto
+Quechua
+Rajasthani
+Rapanui
+Rarotongan
+Romance
+Romanian
+Romansh
+Romany
+Rundi
+Russian
+Salishan
+Samaritan Aramaic
+Sami
+Samoan
+Sandawe
+Sango
+Sanskrit
+Santali
+Sardinian
+Sasak
+Scots
+Selkup
+Semitic
+Serbian
+Serer
+Shan
+Shona
+Sichuan Yi
+Sicilian
+Sidamo
+Sign
+Siksika
+Sindhi
+Sinhala
+Sino-Tibetan
+Siouan
+Skolt Sami
+Slave, Athapascan
+Slavic
+Slovak
+Slovenian
+Sogdian
+Somali
+Songhai
+Soninke
+Sorbian
+Sotho, Southern
+South American Indian
+Southern Altai
+Southern Sami
+Spanish
+Sranan Tongo
+Sukuma
+Sumerian
+Sundanese
+Susu
+Swahili
+Swati
+Swedish
+Swiss German
+Syriac
+Tagalog
+Tahitian
+Tai
+Tajik
+Tamashek
+Tamil
+Tatar
+Telugu
+Tereno
+Tetum
+Thai
+Tibetan
+Tigre
+Tigrinya
+Timne
+Tiv
+Tlingit
+Tok Pisin
+Tokelau
+Tonga Islands
+Tonga Nyasa
+Tsimshian
+Tsonga
+Tswana
+Tumbuka
+Tupi
+Turkish
+Turkish, Ottoman
+Turkmen
+Tuvalu
+Tuvinian
+Twi
+Udmurt
+Ugaritic
+Uighur
+Ukrainian
+Umbundu
+Undetermined
+Upper Sorbian
+Urdu
+Uzbek
+Vai
+Venda
+Vietnamese
+Volapük
+Votic
+Wakashan
+Walamo
+Walloon
+Waray
+Washo
+Welsh
+Western Frisian
+Wolof
+Xhosa
+Yakut
+Yao
+Yapese
+Yiddish
+Yoruba
+Yupik
+Zande
+Zapotec
+Zenaga
+Zhuang
+Zulu
+Zuni
+}}
+
+{{languagesShortLong
+aar => Afar
+abk => Abkhazian
+ace => Achinese
+ach => Acoli
+ada => Adangme
+ady => Adyghe
+afa => Afro-Asiatic
+afh => Afrihili
+afr => Afrikaans
+ain => Ainu
+aka => Akan
+akk => Akkadian
+alb => Albanian
+ale => Aleut
+alg => Algonquian
+alt => Southern Altai
+amh => Amharic
+ang => English, Old
+anp => Angika
+apa => Apache
+ara => Arabic
+arc => Aramaic
+arg => Aragonese
+arm => Armenian
+arn => Mapudungun
+arp => Arapaho
+art => Artificial
+arw => Arawak
+asm => Assamese
+ast => Asturian
+ath => Athapascan
+aus => Australian
+ava => Avaric
+ave => Avestan
+awa => Awadhi
+aym => Aymara
+aze => Azerbaijani
+bad => Banda
+bai => Bamileke
+bak => Bashkir
+bal => Baluchi
+bam => Bambara
+ban => Balinese
+baq => Basque
+bas => Basa
+bat => Baltic
+bej => Beja
+bel => Belarusian
+bem => Bemba
+ben => Bengali
+ber => Berber
+bho => Bhojpuri
+bih => Bihari
+bik => Bikol
+bin => Bini
+bis => Bislama
+bla => Siksika
+bnt => Bantu
+bos => Bosnian
+bra => Braj
+bre => Breton
+btk => Batak
+bua => Buriat
+bug => Buginese
+bul => Bulgarian
+bur => Burmese
+byn => Blin
+cad => Caddo
+cai => Central American Indian
+car => Galibi Carib
+cat => Catalan
+cau => Caucasian
+ceb => Cebuano
+cel => Celtic
+cha => Chamorro
+chb => Chibcha
+che => Chechen
+chg => Chagatai
+chi => Chinese
+chk => Chuukese
+chm => Mari
+chn => Chinook jargon
+cho => Choctaw
+chp => Chipewyan
+chr => Cherokee
+chu => Church Slavic
+chv => Chuvash
+chy => Cheyenne
+cmc => Chamic
+cop => Coptic
+cor => Cornish
+cos => Corsican
+cpe => Creoles &amp; pidgins, English
+cpf => Creoles &amp; pidgins, French
+cpp => Creoles &amp; pidgins, Portuguese
+cre => Cree
+crh => Crimean Tatar
+crp => Creoles &amp; pidgins
+csb => Kashubian
+cus => Cushitic
+cze => Czech
+dak => Dakota
+dan => Danish
+dar => Dargwa
+day => Land Dayak
+del => Delaware
+den => Slave, Athapascan
+dgr => Dogrib
+din => Dinka
+div => Divehi
+doi => Dogri
+dra => Dravidian
+dsb => Lower Sorbian
+dua => Duala
+dum => Dutch, Middle
+dut => Dutch
+dyu => Dyula
+dzo => Dzongkha
+efi => Efik
+egy => Egyptian, Ancient
+eka => Ekajuk
+elx => Elamite
+en-uk => English, UK
+en-us => English, US
+eng => English
+enm => English, Middle
+epo => Esperanto
+est => Estonian
+ewe => Ewe
+ewo => Ewondo
+fan => Fang
+fao => Faroese
+fat => Fanti
+fij => Fijian
+fil => Filipino
+fin => Finnish
+fiu => Finno-Ugrian
+fon => Fon
+fre => French
+frm => French, Middle
+fro => French, Old
+frr => Northern Frisian
+frs => Eastern Frisian
+fry => Western Frisian
+ful => Fulah
+fur => Friulian
+gaa => Ga
+gay => Gayo
+gba => Gbaya
+gem => Germanic
+geo => Georgian
+ger => German
+gez => Geez
+gil => Gilbertese
+gla => Gaelic
+gle => Irish
+glg => Galician
+glv => Manx
+gmh => German, Middle High
+goh => German, Old High
+gon => Gondi
+gor => Gorontalo
+got => Gothic
+grb => Grebo
+grc => Greek, Ancient
+gre => Greek, Modern
+grn => Guarani
+gsw => Swiss German
+guj => Gujarati
+gwi => Gwichin
+hai => Haida
+hat => Haitian
+hau => Hausa
+haw => Hawaiian
+heb => Hebrew
+her => Herero
+hil => Hiligaynon
+him => Himachali
+hin => Hindi
+hit => Hittite
+hmn => Hmong
+hmo => Hiri Motu
+hsb => Upper Sorbian
+hun => Hungarian
+hup => Hupa
+iba => Iban
+ibo => Igbo
+ice => Icelandic
+ido => Ido
+iii => Sichuan Yi
+ijo => Ijo
+iku => Inuktitut
+ile => Interlingue
+ilo => Iloko
+ina => Interlingua
+inc => Indic
+ind => Indonesian
+ine => Indo-European
+inh => Ingush
+ipk => Inupiaq
+ira => Iranian
+iro => Iroquoian
+ita => Italian
+jav => Javanese
+jbo => Lojban
+jpn => Japanese
+jpr => Judeo-Persian
+jrb => Judeo-Arabic
+kaa => Kara-Kalpak
+kab => Kabyle
+kac => Kachin
+kal => Kalaallisut
+kam => Kamba
+kan => Kannada
+kar => Karen
+kas => Kashmiri
+kau => Kanuri
+kaw => Kawi
+kaz => Kazakh
+kbd => Kabardian
+kha => Khasi
+khi => Khoisan
+khm => Central Khmer
+kho => Khotanese
+kik => Kikuyu
+kin => Kinyarwanda
+kir => Kirghiz
+kmb => Kimbundu
+kok => Konkani
+kom => Komi
+kon => Kongo
+kor => Korean
+kos => Kosraean
+kpe => Kpelle
+krc => Karachay-Balkar
+krl => Karelian
+kro => Kru
+kru => Kurukh
+kua => Kuanyama
+kum => Kumyk
+kur => Kurdish
+kut => Kutenai
+lad => Ladino
+lah => Lahnda
+lam => Lamba
+lao => Lao
+lat => Latin
+lav => Latvian
+lez => Lezghian
+lim => Limburgan
+lin => Lingala
+lit => Lithuanian
+lol => Mongo
+loz => Lozi
+ltz => Luxembourgish
+lua => Luba-Lulua
+lub => Luba-Katanga
+lug => Ganda
+lui => Luiseno
+lun => Lunda
+luo => Luo
+lus => Lushai
+mac => Macedonian
+mad => Madurese
+mag => Magahi
+mah => Marshallese
+mai => Maithili
+mak => Makasar
+mal => Malayalam
+man => Mandingo
+mao => Maori
+map => Austronesian
+mar => Marathi
+mas => Masai
+may => Malay
+mdf => Moksha
+mdr => Mandar
+men => Mende
+mga => Irish, Middle
+mic => Mikmaq
+min => Minangkabau
+mis => Miscellaneous
+mkh => Mon-Khmer
+mlg => Malagasy
+mlt => Maltese
+mnc => Manchu
+mni => Manipuri
+mno => Manobo
+moh => Mohawk
+mol => Moldavian
+mon => Mongolian
+mos => Mossi
+mul => Multiple
+mun => Munda
+mus => Creek
+mwl => Mirandese
+mwr => Marwari
+myn => Mayan
+myv => Erzya
+nah => Nahuatl
+nai => North American Indian
+nap => Neapolitan
+nau => Nauru
+nav => Navajo
+nbl => Ndebele, South
+nde => Ndebele, North
+ndo => Ndonga
+nds => Low German
+nep => Nepali
+new => Nepal Bhasa
+nia => Nias
+nic => Niger-Kordofanian
+niu => Niuean
+nno => Norwegian Nynorsk
+nob => Bokmål, Norwegian
+nog => Nogai
+non => Norse, Old
+nor => Norwegian
+nso => Pedi
+nub => Nubian
+nwc => Classical Newari
+nya => Chichewa
+nym => Nyamwezi
+nyn => Nyankole
+nyo => Nyoro
+nzi => Nzima
+oci => Occitan
+oji => Ojibwa
+ori => Oriya
+orm => Oromo
+osa => Osage
+oss => Ossetian
+ota => Turkish, Ottoman
+oto => Otomian
+paa => Papuan
+pag => Pangasinan
+pal => Pahlavi
+pam => Pampanga
+pan => Panjabi
+pap => Papiamento
+pau => Palauan
+peo => Persian, Old
+per => Persian
+phi => Philippine
+phn => Phoenician
+pli => Pali
+pol => Polish
+pon => Pohnpeian
+por => Portuguese
+pra => Prakrit
+pro => Provençal, Old
+pus => Pushto
+que => Quechua
+raj => Rajasthani
+rap => Rapanui
+rar => Rarotongan
+roa => Romance
+roh => Romansh
+rom => Romany
+rum => Romanian
+run => Rundi
+rup => Aromanian
+rus => Russian
+sad => Sandawe
+sag => Sango
+sah => Yakut
+sai => South American Indian
+sal => Salishan
+sam => Samaritan Aramaic
+san => Sanskrit
+sas => Sasak
+sat => Santali
+scc => Serbian
+scn => Sicilian
+sco => Scots
+scr => Croatian
+sel => Selkup
+sem => Semitic
+sga => Irish, Old
+sgn => Sign
+shn => Shan
+sid => Sidamo
+sin => Sinhala
+sio => Siouan
+sit => Sino-Tibetan
+sla => Slavic
+slo => Slovak
+slv => Slovenian
+sma => Southern Sami
+sme => Northern Sami
+smi => Sami
+smj => Lule Sami
+smn => Inari Sami
+smo => Samoan
+sms => Skolt Sami
+sna => Shona
+snd => Sindhi
+snk => Soninke
+sog => Sogdian
+som => Somali
+son => Songhai
+sot => Sotho, Southern
+spa => Spanish
+srd => Sardinian
+srn => Sranan Tongo
+srr => Serer
+ssa => Nilo-Saharan
+ssw => Swati
+suk => Sukuma
+sun => Sundanese
+sus => Susu
+sux => Sumerian
+swa => Swahili
+swe => Swedish
+syr => Syriac
+tah => Tahitian
+tai => Tai
+tam => Tamil
+tat => Tatar
+tel => Telugu
+tem => Timne
+ter => Tereno
+tet => Tetum
+tgk => Tajik
+tgl => Tagalog
+tha => Thai
+tib => Tibetan
+tig => Tigre
+tir => Tigrinya
+tiv => Tiv
+tkl => Tokelau
+tlh => Klingon
+tli => Tlingit
+tmh => Tamashek
+tog => Tonga Nyasa
+ton => Tonga Islands
+tpi => Tok Pisin
+tsi => Tsimshian
+tsn => Tswana
+tso => Tsonga
+tuk => Turkmen
+tum => Tumbuka
+tup => Tupi
+tur => Turkish
+tut => Altaic
+tvl => Tuvalu
+twi => Twi
+tyv => Tuvinian
+udm => Udmurt
+uga => Ugaritic
+uig => Uighur
+ukr => Ukrainian
+umb => Umbundu
+und => Undetermined
+urd => Urdu
+uzb => Uzbek
+vai => Vai
+ven => Venda
+vie => Vietnamese
+vol => Volapük
+vot => Votic
+wak => Wakashan
+wal => Walamo
+war => Waray
+was => Washo
+wel => Welsh
+wen => Sorbian
+wln => Walloon
+wol => Wolof
+xal => Kalmyk
+xho => Xhosa
+yao => Yao
+yap => Yapese
+yid => Yiddish
+yor => Yoruba
+ypk => Yupik
+zap => Zapotec
+zen => Zenaga
+zha => Zhuang
+znd => Zande
+zul => Zulu
+zun => Zuni
+}}

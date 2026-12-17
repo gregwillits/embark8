@@ -1,0 +1,30 @@
+<h2 class="mSASModuleHeadingTitle MRModuleTitle">
+    <%= @module_title %>
+</h2>
+
+
+<nav class="mSASModuleHeadingMenu">
+  <ul class="mSASTabMenu">
+  	<li class="mSASTabMenuItem <% if @sas_main_view == 'home' %>mSASTabMenuItemSelected<% end %>">
+  	    <a href="<%= admin_valuelists_path(:sas_main_view => 'home') %>">Dashboard</a>
+  	</li>
+
+  	<li class="mSASTabMenuItem <% if @sas_main_view == 'list' %>mSASTabMenuItemSelected<% end %>">
+  	    <a href="<%= admin_valuelists_path(:sas_main_view => 'list') %>">List</a>
+  	</li>
+  	<% if sas_record_is_selected? %>
+  	<li class="mSASTabMenuItem <% if @sas_main_view == 'forms' %>mSASTabMenuItemSelected<% end %>">
+  	    <span>Forms</span>
+  	</li>
+    <% else %>
+  	<li class="mSASTabMenuItem <% if @sas_main_view == 'forms' %>mSASTabMenuItemSelected<% end %>" title="Select a record from the List to access Forms for that record.">
+  	    <span class="mSASTabMenuItemDisabled">Forms</span>
+  	</li>
+    <% end %>
+  </ul>
+</nav>
+
+
+<form class="mSASModuleBarButtons" action="<%= admin_valuelists_record_path(:sas_keyval => 'new', :sas_view => 'begin') %>" method="get">
+    <button class="mBTNLinkAsBtnSmall mSASModuleBarBtn" name="sasActionMainNewRecord"><i class="fas fa-plus mBTNFontIconPrefixLow"></i>New List</button>
+</form>

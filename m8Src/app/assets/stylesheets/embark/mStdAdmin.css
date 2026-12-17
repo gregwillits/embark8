@@ -1,0 +1,674 @@
+/*
+ *-------------------------------------------------------------------------------------------------
+ * Embark Admin - mStdAdmin.css
+ * (c) 2006-2025, Greg Willits
+ *-------------------------------------------------------------------------------------------------
+ * Licensing:     http://creativecommons.org/licenses/by/3.0/
+ * Attribution:   In your source code, please include something similar to:
+ *                "Elements of the UI may be from Embark Widgets (c) 2013, Greg Willits"
+ *-------------------------------------------------------------------------------------------------
+*/
+
+
+/* Standard Admin pages are not responsive. */
+/* They're designed for a large screen to view as much at one time as possible. */
+
+
+/* ================================================================================================ */
+/* ! SAS Classes */
+/* ================================================================================================ */
+/*
+* [S]tandard [A]dmin [S]ystem classes start with mSAS. Such styles are intended as an example of a
+* standardized "scaffold" UI design for managing data records for a web site "back end" where site
+* administrators would manage records in a manner which fairly closely mirrors the schema structure.
+* This is all part of the total Embark package, and makes use of the Standard Admin System extensions
+* to Rails, but the mSAS (GUI) and SAS (model abstractions) are not dependent on each other. SAS
+* record management can be used with any UI, and mSAS styling could be used with standard Rails
+* controllers and models.
+*/
+
+/* Default theme */
+:root {
+    --SASw-page-bounds-max: 1200px;
+    --SASw-page-bounds-min: 980px;
+
+    --SASc-taskbox-border: #ddd;
+    --SASc-taskbox-bg: #fff;
+    --SAS-taskbox-radius: 0 0 0 0;
+
+    --SASc-header-bg: #fff;
+    --SASc-footer: #fff;
+
+    --SASc-dash-bg: transparent;
+
+    --SASc-search-bg: #f4f4f4;
+    --SASc-search-fld-label: #888;
+    --SASc-search-fld-border: #888;
+
+    --SASc-pagination-bg: transparent;
+
+    --SASc-alert: #dc2828;
+    --SASc-success: #00c800;
+
+    --SAS-font-light: 300;
+    --SAS-font-bold: 600;
+ }
+
+
+/* ================================================================================================ */
+/* ! Top Level Layout    */
+/* ================================================================================================ */
+/* These provide the structure to the overall page. */
+
+
+.mSASPageBand {
+    /* Use this to create a new content row. */
+    clear: both;
+    padding: 0 30px;
+    }
+
+.mSASPageBoxBounds {
+    /* Used to bound the width of bands. */
+    max-width: var(--SASw-page-bounds-max);
+    min-width: var(--SASw-page-bounds-min);
+    margin: 0 auto;
+    }
+
+.mSASPageBoxMinWidth {
+    /* Provide a sufficiently minimum width. We're NOT trying to support responsive layouts. */
+    min-width: var(--SASw-page-bounds-min);
+    }
+
+.mSASHdrWrapper {
+    padding: 20px 40px 40px 40px;
+    background-color: var(--SASc-header-bg);
+    }
+
+.mSASMainMenu {
+    }
+
+.mSASModuleBarBox {
+    }
+
+.mSASModuleTaskBox {
+    min-height: 500px;
+    padding: 0;
+    border-top: 2px solid var(--SASc-taskbox-border);
+    border-radius: var(--SAS-taskbox-radius);
+    background-color: var(--SASc-taskbox-bg);
+    overflow: hidden; /* `.mSASTaskNavBox .mSASTaskBox` works in tandem with 99999 padding/-margin */
+    }
+
+.mSAS1colBox {
+    padding: 0 20px;
+    }
+
+.mSASFtrWrapper {
+    padding: 40px 0;
+    font-size: 0.875rem;
+    text-align: right;
+    color: var(--SASc-footer);
+    }
+
+
+/* ================================================================================================ */
+/* ! Module Bar    */
+/* ================================================================================================ */
+/* The Module Bar is the module-specific Title and Menu bar below the main menu, above the records
+ * list and forms views. */
+
+
+/* Default theme */
+:root {
+    --SASc-module-title: #666;
+
+    --SASc-tab-item-bg: transparent;
+    --SASc-tab-item-bg-hover: #f8f8f8;
+    --SASc-tab-item-bg-active: #f8f8f8;
+    --SASc-tab-item-bg-selected: #eee;
+    --SASc-tab-item-bg-disabled: #fff;
+
+    --SASc-tab-item-label: #222;
+    --SASc-tab-item-label-hover: #222;
+    --SASc-tab-item-label-active: #222;
+    --SASc-tab-item-label-selected: #222;
+    --SASc-tab-item-label-disabled: #ccc;
+    }
+
+
+/* The module bar typically has a Title at the left. */
+.mSASModuleHeadingTitle {
+    display: inline-block;
+    width: 305px;
+    margin: 0;
+    padding: 0;
+    font-size: 2.25em;
+    color: var(--SASc-module-title);
+    }
+
+/* The module bar typically has one or more "Tabs" for module view management. */
+.mSASModuleHeadingMenu {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    }
+
+.mSASTabMenuItem {
+    display: inline-block;
+    margin: 0;
+    list-style-type: none;
+    color: var(--SASc-tab-item-label);
+    border-radius: 5px 5px 0 0;
+    background-color: var(--SASc-tab-item-bg);
+    }
+
+.mSASTabMenuItem a,
+.mSASTabMenuItem span {
+    display: inline-block;
+    margin: 0;
+    padding: 10px 20px;
+    list-style-type: none;
+    font-size: 1.5em;
+    color: var(--SASc-tab-item-label);
+    }
+
+.mSASTabMenuItem:hover {
+    color: var(--SASc-tab-item-label-hover);
+    background-color: var(--SASc-tab-item-bg-hover);
+    }
+
+.mSASTabMenuItem:active {
+    color: var(--SASc-tab-item-label-active);
+    background-color: var(--SASc-tab-item-bg-active);
+    }
+
+.mSASTabMenuItemSelected {
+    color: var(--SASc-tab-item-label-selected);
+    background-color: var(--SASc-tab-item-bg-selected);
+    }
+
+.mSASTabMenuItem span {
+    cursor: default;
+    }
+
+.mSASTabMenuItem span.mSASTabMenuItemDisabled {
+    color: var(--SASc-tab-item-label-disabled);
+    background-color: var(--SASc-tab-item-bg-disabled);
+    }
+
+li.mSASTabMenuItem span.mSASTabMenuItemDisabled:hover {
+    background-color: var(--SASc-tab-item-bg-disabled);
+    }
+
+/* The module bar typically has a right justified region for "main" or top level buttons such as New Record. */
+.mSASModuleBarButtons {
+    display: inline-block;
+    float: right;
+    }
+
+.mSASModuleBarBtn {
+    float: right;
+    }
+
+
+/* ================================================================================================ */
+/* ! Task Menu    */
+/* ================================================================================================ */
+/* In the traditional Forms view, there's a menu of subviews along the left side. */
+
+:root {
+    --SASc-task-title: #000;
+    --SASc-tasknav-bg: #f4f4f4;
+    --SAS-tasknav-border: none;
+    --SASc-tasknav-menu-title: #000;
+    --SASc-tasknav-menu-title-hover: #000;
+    --SASc-tasknav-menu-title-selected: #000;
+    --SASc-tasknav-menu-bg: transparent;
+    --SASc-tasknav-menu-bg-hover: #e8e8e8;
+    --SASc-tasknav-menu-bg-selected: #e0e0e0;
+    }
+
+
+.mSASTaskNavBox {
+    float: left;
+    margin-bottom: -99999px;
+    padding-bottom: 99999px;
+    background-color: var(--SASc-tasknav-bg);
+    border-right: var(--SAS-tasknav-border);
+    }
+
+.mSASTaskMenu {
+    font-size: 0.875em;
+    margin: 0;
+    padding: 0 0 20px 0;
+    }
+
+.mSASTaskMenuItem {
+    margin: 0;
+    list-style-type: none;
+    }
+
+.mSASTaskMenuItem a,
+.mSASTaskMenuItem span {
+    display: inline-block;
+    width: 140px;
+    padding: 4px 20px;
+    color: var(--SASc-tasknav-menu-title);
+    }
+
+.mSASTaskMenuItem span {
+    cursor: default;
+    }
+
+.mSASTaskMenuItemFirst {
+    padding-top: 8px;
+    }
+
+.mSASTaskMenuItem:hover {
+    color: var(--SASc-tasknav-menu-title-hover);
+    background-color: var(--SASc-tasknav-menu-bg-hover);
+    }
+
+.mSASTaskMenuItemSelected {
+    color: var(--SASc-tasknav-menu-title-selected);
+    background-color: var(--SASc-tasknav-menu-bg-selected);
+    }
+
+.mSASTaskMenuItemDisabled span {
+    color: #999;
+    background-color: transparent;
+}
+
+.mSASTaskMenuItemDisabled:hover {
+    background-color: transparent;
+    }
+
+
+/* ================================================================================================ */
+/* ! Task Panel    */
+/* ================================================================================================ */
+/* In the traditional Forms view, the actual form(s) used to manage the data is to the right.
+ *
+ */
+
+.mSASSearchPanelBox {
+    margin: 10px 20px;
+    }
+
+.mSASListPanelBox {
+    margin: 10px 20px;
+    }
+
+.mSASTaskBox {
+    float: left;
+    width: 840px; /* the number of cells(14) * cell width(60) + left-pad(20) */
+    padding-left: 20px;
+    margin-bottom: -99999px;
+    padding-bottom: 99999px;
+    padding-top: 10px;
+    background-color: var(--SASc-dash-bg);
+    }
+
+/* This wraps mSASTaskTitleA, mSASTaskTitleB, mSASTaskTitleControls */
+.mSASTaskTitleBox {
+    padding: 10px 0;
+    }
+
+.mSASTaskTitleBoxBelowList {
+    padding-top: 15px;
+    border-top: 2px solid #e0e0e0;
+    }
+
+.mSASTaskTitle {
+    color: var(--SASc-task-title);
+    }
+
+/* Can be used by itself or with mSASTaskTitleB and/or mSASTaskTitleControls.
+ * This could also be used multiple times for multiple columns. */
+.mSASTaskTitleBoxA {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 60px;
+    font-size: 14px;
+    }
+
+/* Same as mSASTaskTitleA, but coded separately so it can evolve separately if needed. */
+.mSASTaskTitleBoxB {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 60px;
+    font-size: 14px;
+    }
+
+/* Intended as the last (right) column of mSASTaskTitleBox. Wraps mSASTaskTitleFormControls and mSASTaskTitleRecordsNav. */
+.mSASTaskTitleControlsBox {
+    float: right;
+    text-align: right;
+    vertical-align: top;
+    }
+
+/* Intended for the SAS form view Save and Cancel controls. */
+.mSASTaskTitleFormControls {
+    float: none;
+    text-align: right;
+    overflow: auto;
+    }
+
+/* Intended for the SAS form view records nav controls. */
+.mSASTaskTitleRecordsNav {
+    float: none;
+    padding-top: 20px;
+    text-align: right;
+    }
+
+/* This is the big wrapper for the whole form view. */
+.mSASTaskPanelBox {
+    float: left;
+    width: 840px; /* number of cells (14) * cell width (60) */
+    padding: 10px 0;
+    margin: 10px 20px 0 0;
+    }
+
+#mSASTargetBusyBanner,
+#mSASInputOkBanner,
+#mSASInputErrBanner,
+#mSASTargetMsgBanner {
+    clear: both;
+    margin: 0 0 0 0;
+    padding: 4px;
+    color: #fff;
+    background-color: #888; /* baseline so white text is visible */
+    text-align: center;
+    }
+
+#mSASTargetBusyBanner {
+    background-color: #408cc8;
+    }
+
+#mSASInputOkBanner {
+    background-color: #64b464;
+    }
+
+#mSASInputErrBanner {
+    background-color: #c84545;
+    margin-bottom: 15px;
+    }
+
+#mSASTargetMsgBanner {
+    background-color: #408cc8;
+    }
+
+.mSASFormErrMsg {
+    padding: 0 0 4px 0;
+    font-size: 0.875rem;
+    line-height: 100%;
+    color: var(--SASc-alert);
+    }
+
+.mSASFormErrFieldName {
+    color: var(--SASc-alert);
+    }
+
+ .mSASFormBtn {
+     min-width: 80px;
+     }
+
+
+/* ================================================================================================ */
+/* ! Pagination    */
+/* ================================================================================================ */
+
+.mSASPaginationBox {
+    clear: both;
+    margin: 20px 0 20px 0;
+}
+
+.mSASPaginationStats {
+    float: left;
+    font-weight: var(--SAS-font-light);
+}
+
+.mSASPaginationControls {
+    float: right;
+}
+
+
+/* ================================================================================================ */
+/* ! Admin List Filters    */
+/* ================================================================================================ */
+
+.mSASSearchBox {
+    width: 100%;
+    padding: 20px 20px 12px 20px; /* depends on mSASListFilterRow adding 8px to bottom */
+    background-color: var(--SASc-search-bg);
+    border-radius: 0 0 12px 12px;
+    }
+
+.mSASListFilterRow {
+    padding-bottom: 8px;
+    }
+
+.mSASListFilterButton {
+    margin-left: 8px;
+    font-weight: normal;
+    }
+
+.mSASListFilterLabel {
+    margin-left: 10px;
+    font-size: 12px;
+    font-weight: normal;
+    color: var(--SASc-search-fld-label);
+    }
+
+.mSASListFilterPopup {
+    font-size: 12px;
+    font-weight: normal;
+    /*
+    color: #fff;
+    background-color: var(--SASc-form-popup-bg);
+    border-color: var(--SASc-form-popup-border);
+    */
+    }
+
+/* To override mForms, the class names here must be explicit down the full hierarchy. */
+input[type=text].mSASListFilterField {
+    font-size: 12px;
+    font-weight: normal;
+    margin-left: 6px;
+    padding: 3px 6px;
+    border: 1px solid var(--SASc-search-fld-border);
+    }
+
+
+/* ================================================================================================ */
+/* ! Records List    */
+/* ================================================================================================ */
+/*
+ * These styles define table cells for use with data list views. They standardize
+ * the handling of the tdhead and sorting styles. The developer will then
+ * define the column names and styles (usually just width) separately.
+ *
+ *     <table class="mSASRecordsBox">
+ *     </table>
+ */
+
+/* baseline theme */
+:root {
+    --SASc-head-bg: #e8e8e8;
+    --SASc-head-border: #dddddd;
+    --SASc-head-labels: #000;
+    --SASc-head-hover: #0062aa;
+    --SASc-head-selected: #000;
+    --SASc-head-selected-bg: #fefefe;
+    --SASc-row-altA-bg: #fff;
+    --SASc-row-altB-bg: #fafafa;
+    --SASc-field: #000;
+    --SASc-list-ctl-icon: #000;
+    --SASc-list-ctl-icon-opacity: 30%;
+    }
+
+.mSASRecordsBox {
+    width: 100%;
+    border-spacing: 0;
+    }
+
+.mSASRecordsBox thead {
+    font-size: 0.875rem;
+    color: var(--SASc-head-labels);
+    }
+
+.mSASRecordsBox thead a {
+    color: var(--SASc-head-selected);
+    }
+
+.mSASRecordsBox thead a:hover {
+    color: var(--SASc-head-hover);
+    }
+
+.mSASRecordsBox thead tr td {
+    padding: 8px 3px 8px 3px;
+    background-color: var(--SASc-head-bg);
+    border: none;
+    border-top: 1px solid var(--SASc-head-border);
+    border-bottom: 1px solid var(--SASc-head-border);
+    font-weight: normal;
+    text-align: left;
+    }
+
+.mSASRecordsBox thead tr td.isSorted {
+    background-color: var(--SASc-head-selected-bg);
+    }
+
+.mSASRecordsBox tr.altRowA {
+    background-color: var(--SASc-row-altA-bg);
+    }
+
+.mSASRecordsBox tr.altRowB {
+    background-color: var(--SASc-row-altB-bg);
+    }
+
+.mSASRecordsBox tr td {
+    padding: 4px 4px 4px 4px;
+    vertical-align: middle;
+    line-height: 130%;
+    }
+
+.mSASRecordsBox tr td.left {
+    text-align: left;
+    padding-left: 8px;
+    }
+
+.mSASRecordsBox tr td.cntr {
+    text-align: center;
+    }
+
+.mSASRecordsBox tr td.right {
+    text-align: right;
+    padding-right: 8px;
+    }
+
+.mSASRecordsBox tr td.sorted {
+    }
+
+.mSASRecordsBox tr td.empty {
+    background-color: white;
+    }
+
+.mSASRecordsBox .subtext {
+    color: #808080;
+    font-size: 10px;
+    padding-top: 3px;
+    }
+
+a.mSASRecordsLink,
+a.mSASRecordsLinkWithAlert,
+a.mSASRecordsLinkWithSuccess {
+    display: inline-block;
+    color: var(--SASc-field);
+    height: 100%;
+    width: 100%;
+    }
+
+a.mSASRecordsLinkWithAlert {
+    color: var(--SASc-alert);
+    }
+
+a.mSASRecordsLinkWithSuccess {
+    color: var(--SASc-success);
+    }
+
+.mSASListCtlIcon {
+    font-size: 0.875rem;
+    color: var(--SASc-list-ctl-icon);
+    opacity: var(--SASc-list-ctl-icon-opacity);
+    }
+
+
+/* ================================================================================================ */
+/* ! Stats Wells    */
+/* ================================================================================================ */
+
+:root {
+    --MRc-StatsWellLabel: #000;
+    --MRc-StatsWellValue: #555;
+    --MRc-StatsWellBkgd: #fcfcfc;
+    --MRc-StatsWellBrdr: solid 1px #eee;
+}
+
+.mSASStatsBox {
+    margin: 0 auto;
+    text-align: center;
+    }
+
+.mSASStatsCol {
+    float: left;
+    padding-right: 24px;
+    }
+
+.mSASStat {
+    display: block;
+    width: 220px;
+    padding-bottom: 24px;
+    text-align: center;
+    }
+
+.mSASStat label {
+    display: inline-block;
+    padding-bottom: 4px;
+    font-size: 0.875rem;
+    font-weight: var(--SAS-font-light);
+    color: var(--MRc-StatsWellLabel);
+    }
+
+.mSASStatWell {
+    width: 100%;
+    padding: 5px 0;
+    font-weight: normal;
+    color: var(--MRc-StatsWellValue);
+    background-color: var(--MRc-StatsWellBkgd);
+    border: var(--MRc-StatsWellBrdr);
+    border-radius: 8px;
+    }
+
+
+/* ================================================================================================ */
+/* ! Theme Overrides    */
+/* ================================================================================================ */
+
+.mSASTabMenuItem {
+    }
+
+a.mSASHelp {
+    text-decoration: none;
+    cursor: help;
+    }
+
+.mSASInputPopup {
+    font-weight: normal;
+    font-size: 1.0rem;
+    /*
+    color: #fff;
+    background-color: var(--SASc-form-popup-bg);
+    border-color: var(--SASc-form-popup-border);
+    */
+    }

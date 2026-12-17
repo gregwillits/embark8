@@ -1,0 +1,171 @@
+/*
+ *-------------------------------------------------------------------------------------------------
+ * Embark Demo - app_main.css
+ * (c) 2006-2025, Greg Willits
+ *-------------------------------------------------------------------------------------------------
+ * Licensing:   http://creativecommons.org/licenses/by/3.0/
+ * Attribution: In your source code, please include something similar to:
+ *              "Elements of the UI may be from Embark Widgets (c) 2013, Greg Willits"
+ *-------------------------------------------------------------------------------------------------
+*/
+
+/* ================================================================================================ */
+/* ! MM Classes */
+/* ================================================================================================ */
+/*
+* E[M]bark [D]emo classes are a minimal style set to create some default demo pages.
+*/
+
+/* Default theme */
+
+/* These are for application forms, not admin forms (which are covered by mForms styles. */
+:root{
+  --MRc-FormLegend: var(--MRc-MegaLight);
+  --MRc-FormTitleBkgd: var(--MRc-MegaLight);
+  --MRc-FormTitle: var(--MRc-UltraDark);
+  --MRc-FormHighlight: var(--MRc-Canon2);
+  --MRc-FormBkgd: var(--MRc-MegaLight);
+  --MRc-FormBkgdMobile: var(--MRc-MegaLightB);
+  --MRc-FormInsts: var(--MRc-BaseLight);
+  --MRc-FormNotes: var(--MRc-ExtraLight);
+  --MRc-FormWidgetTitle: var(--MRc-UltraDark);
+  --MRc-FormFieldLabel: var(--MRc-BaseDark);
+  --MRc-FormFieldBorder: var(--MRc-UltraLight);
+  --MRc-FormFieldBkgd: var(--MRc-PureLight);
+  --MRc-FormFieldValue: var(--MRc-MegaDark);
+  --MRc-FormFieldPlcHldr: var(--MRc-UltraLight);
+  }
+
+
+
+/* ================================================================================================ */
+/* ! Top Level Layout  */
+/* ================================================================================================ */
+/* These provide the structure to the overall page. */
+
+.MDPageBand {
+	/* Use this to create a new content row. */
+	clear: both;
+	}
+
+.MDHdrBox {
+    padding: 20px 40px 40px 40px;
+	}
+
+.MDMainBox {
+	}
+
+.MDFtrBox {
+	padding: 40px 0;
+	font-size: 0.875rem;
+	text-align: right;
+	}
+
+.MDMainMenu {
+    float: right;
+    display: block;
+    padding-left: 80px;
+    }
+
+/* An artificially set page width view. Quick and cheesy for demo. */
+.MDWideView {
+    margin: auto;
+    width: 640px;
+    padding: 0;
+    }
+
+.MDNarrowView {
+    margin: auto;
+    width: 320px;
+    padding: 0;
+    background-color: var(--MRc-BodyBkgd);
+    }
+
+.MDPageTitleBox {
+    margin: 0 20px 20px 20px;
+	}
+
+.MDPageTitle {
+    line-height: 100%;
+	text-align: center;
+	color: var(--MRc-Primary);
+	}
+
+.MDFormInput {
+    border-radius: 6px;
+    }
+
+/* ================================================================================================ */
+/* ! Signup  */
+/* ================================================================================================ */
+/* [M]ain [S]ignup styles */
+
+.MDSignupWorkBox {
+    margin: 0 20px 40px 20px;
+    border-radius: 12px;
+    background-color: var(--MRc-MegaLight);
+    }
+
+.MDSignupInset {
+    padding: 20px;
+    }
+
+.MDSignupExtraLink {
+    margin: 30px 0 0px 0;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 100%;
+    text-align: center;
+    color: var(--MRc-Primary);
+    }
+
+.MDSignupBtnBarCJ {
+    width: 100%;
+    margin-top: 16px;
+    text-align: center;
+    }
+
+.MDSignupBtn {
+    width: 200px;
+    }
+
+.MDSignupNotes {
+  padding-top: 8px;
+  }
+
+.MDSignupInsetErrMsg {
+  padding-top: 20px;
+  }
+
+/* ================================================================================================ */
+/* ! Terms  */
+/* ================================================================================================ */
+/* [M]ain [S]ignup styles */
+
+
+.MDTermsIntro {
+  padding-bottom: 20px;
+  font-size: 1.125rem;
+  }
+
+.MDTerms {
+  }
+
+.MDTermsTitle h2 {
+  font-size: 1.0rem;
+  font-weight: normal;
+  padding-bottom: 6px;
+  }
+
+.MDTerms p {
+  font-size: 0.875rem;
+  font-weight: 300;
+  padding-bottom: 16px;
+  }
+
+.MDTermsReturn {
+  padding-bottom: 20px;
+  text-align: center;
+  }
+
+

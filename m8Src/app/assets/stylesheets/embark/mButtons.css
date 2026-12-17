@@ -1,0 +1,373 @@
+/*
+ *-------------------------------------------------------------------------------------------------
+ * Embark Admin - mButtons.css
+ * (c) 2006-2025, Greg Willits
+ *-------------------------------------------------------------------------------------------------
+ * Licensing:   http://creativecommons.org/licenses/by/3.0/
+ * Attribution: In your source code, please include something similar to:
+ *              "Elements of the UI may be from Embark Widgets (c) 2013, Greg Willits"
+ *-------------------------------------------------------------------------------------------------
+*/
+
+:root {
+	--BTNc-primary: var(--MRc-PrimaryLight);
+	--BTNc-default: var(--MRc-PrimaryLight);
+	--BTNc-emphasis: var(--MRc-Primary);
+
+	--BTNc-label: #fff;
+	--BTNc-label-alt: var(--BTNc-primary);
+	--BTNc-label-shadow: none;
+	--BTNc-font-icon: var(--MRc-BodyCopy);
+	--BTN-font-icon-opacity: 100%;
+	--BTNc-font-icon-list-ctl: #fff;
+	--BTN-font-icon-list-ctl-opacity: 10%;
+	--BTNc-bkgd: var(--BTNc-primary);
+	--BTNc-bkgd-darker: var(--BTNc-emphasis);
+	--BTNc-bkgd-gradient: none;
+	--BTN-border: 1px solid var(--BTNc-primary);
+	--BTNc-borders: var(--BTNc-primary) var(--BTNc-primary) var(--BTNc-primary) var(--BTNc-primary);
+	--BTNc-bkgd-hover: var(--BTNc-emphasis);
+	--BTNc-bkgd-gradient-hover: to bottom, var(--BTNc-primary), var(--BTNc-emphasis);
+	--BTN-border-hover: 1px solid var(--BTNc-primary);
+	--BTNc-borders-hover:  var(--BTNc-primary) var(--BTNc-primary) var(--BTNc-primary) var(--BTNc-primary);
+
+	--BTNc-alert-label: #ff3d3d;
+	--BTNc-alert-label-hover: #fff;
+	--BTNc-alert-label-active: #fff;
+	--BTNc-alert-border: #ff3d3d;
+	--BTNc-alert-border-hover: #ff3d3d;
+	--BTNc-alert-border-active: #ff3d3d;
+	--BTNc-alert-bg: transparent;
+	--BTNc-alert-bg-hover: #ff3d3d;
+	--BTNc-alert-bg-hover: #ff3d3d;
+}
+
+
+/* ================================================================================================ */
+/* ! Element Buttons  */
+/* ================================================================================================ */
+
+button, .mBTNLinkAsBtn, .mBTNLinkAsBtnSmall {
+	cursor: pointer;
+	display: inline-block;
+  outline: none;
+	padding: 0 15px;
+	border-radius: 6px;
+
+	height: 30px;
+	font-size: 1.0em;
+  font-weight: normal;
+  line-height: 28px;
+
+	color: var(--BTNc-label);
+	text-shadow: var(--BTNc-label-shadow);
+	background-color: var(--BTNc-bkgd);
+	/* background-image: linear-gradient(var(--BTNc-bkgd-gradient)); */
+	/* background-repeat: repeat-x; */
+	border: var(--BTN-border);
+	border-color: var(--BTNc-borders);
+	}
+
+.mBTNRect {
+	border-radius: 2px;
+	}
+
+.mBTNPill {
+	padding-left: 15px;
+	padding-right: 15px;
+	border-radius: 15px;
+	}
+
+.mBTNXSmall, .mBTNRectXSmall, .mBTNPillXSmall, .mBTNLinkAsBtnXSmall {
+	height: 20px;
+	line-height: 18px;
+	font-size: 0.75em;
+  font-weight: normal;
+	letter-spacing: 0.01em;
+	}
+
+.mBTNRectXSmall {
+	border-radius: 2px;
+	}
+
+.mBTNPillXSmall {
+	padding-left: 12px;
+	padding-right: 12px;
+	border-radius: 10px;
+	}
+
+.mBTNSmall, .mBTNRectSmall, .mBTNPillSmall, .mBTNLinkAsBtnSmall {
+	height: 24px;
+	line-height: 22px;
+	font-size: 0.875em;
+  font-weight: normal;
+	letter-spacing: 0;
+	}
+
+.mBTNRectSmall {
+	border-radius: 2px;
+	}
+
+.mBTNPillSmall {
+	padding-left: 12px;
+	padding-right: 12px;
+	border-radius: 12px;
+	}
+
+.mBTNLarge, .mBTNRectLarge, .mBTNPillLarge {
+	height: 40px;
+  font-size: 1.5em;
+	line-height: 36px;
+	}
+
+.mBTNRectLarge {
+	border-radius: 2px;
+	}
+
+.mBTNPillLarge {
+	padding-left: 20px;
+	padding-right: 20px;
+	border-radius: 20px;
+	}
+
+.mBTNXLarge, .mBTNRectXLarge, .mBTNPillXLarge {
+	height: 48px;
+	font-size: 1.5em;
+	}
+
+.mBTNRectXLarge {
+	border-radius: 2px;
+	}
+
+.mBTNPillXLarge {
+	padding-left: 24px;
+	padding-right: 24px;
+	border-radius: 24px;
+	}
+
+
+/* ================================================================================================ */
+/* ! Link Buttons  */
+/* ================================================================================================ */
+
+.mBTNLinkAsBtn {
+	/* Use as the foundation for any <a> which is rendered as a button shape. */
+  /* Generally should be same a button */
+}
+
+.mBTNLinkAsBtnSmall {
+	/* Use as the foundation for any <a> which is rendered as a button shape. */
+  /* Generally should be same a mBTNSmall */
+}
+
+.mBTNLinkAsBtnXSmall {
+	/* Use as the foundation for any <a> which is rendered as a button shape. */
+  /* Generally should be same a mBTNSmall */
+}
+
+
+/* ================================================================================================ */
+/* ! Segmented Buttons  */
+/* ================================================================================================ */
+
+.mBTNLeftSeg {
+	border-radius: 5px 0 0 5px;
+	}
+
+.mBTNMiddleSeg {
+	margin-left: -3px;
+	border-radius: 0;
+	}
+
+.mBTNRightSeg {
+	margin-left: -3px;
+	border-radius: 0 5px 5px 0;
+	}
+
+
+/* ================================================================================================ */
+/* ! Specialized Buttons  */
+/* ================================================================================================ */
+
+.mBTNIconTight {
+	cursor: pointer;
+	height: 20px;
+	padding: 0 4px 0 4px;
+	font-size: 16px;
+	border-radius: 3px;
+	}
+
+.mBTNQuiet {
+	border: 1px solid transparent;
+	}
+
+.mBTNHover {
+	text-decoration: none;
+	/* intentionally redundancies to handle mBtnQuiet */
+	color: var(--BTNc-label);
+	text-shadow: var(--BTNc-label-shadow);
+	background-color: var(--BTNc-bkgd-hover);
+	background-image: linear-gradient(var(--BTNc-bkgd-gradient-hover));
+	border: var(--BTN-border-hover);
+	border-color: var(--BTNc-borders-hover);
+	}
+
+.mBTNTransparent,
+.mBTNTransparent:active,
+.mBTNTransparent.mBTNHover,
+.mBTNTransparent.mBTNHover:active {
+	cursor: pointer;
+	height: 30px;
+	padding: 0;
+
+	border-radius: 0;
+
+	text-shadow: none;
+	background-color: transparent;
+	background-image: none;
+	background-repeat: no-repeat;
+	border: 1px solid transparent;
+	box-shadow: none;
+	}
+
+.mBTNFontIconPrefix {
+	padding-right: 6px;
+	font-size: 0.875rem;
+	color: var(--BTNc-label);
+	}
+
+.mBTNFontIconPrefixLow {
+	vertical-align: -10%;
+	padding-right: 6px;
+	font-size: 0.875rem;
+	color: var(--BTNc-label);
+	}
+
+.mBTNFontIconSuffix {
+	padding-left: 10px;
+	font-size: 0.875rem;
+	color: var(--BTNc-label);
+	}
+
+.mBTNFontIcon {
+	font-size: 0.875rem;
+	color: var(--BTNc-font-icon);
+	}
+
+.mBTNFontIconAlert {
+  color: var(--BTNc-alert-label);
+  }
+
+.mBTNFontIconReverse {
+	transform:rotateY(180deg);
+	}
+
+.mBTNListIcon {
+  color: var(--MRc-BodyCopy);
+  }
+
+.mSASListCtlIcon {
+	font-size: 0.875rem;
+	color: var(--BTNc-font-icon-list-ctl);
+  opacity: var(--BTN-font-icon-list-ctl-opacity);
+	}
+
+
+/* ================================================================================================ */
+/* ! Alt  */
+/* ================================================================================================ */
+
+button.mBTNAlt {
+	color: var(--BTNc-label-alt);
+	background-color: transparent;
+}
+
+a.mBTNAlt {
+	color: var(--BTNc-label-alt);
+	background-color: transparent;
+}
+
+.mBTNAltHover {
+	cursor: pointer;
+	text-decoration: none;
+	color: var(--BTNc-label);
+	text-shadow: var(--BTNc-label-shadow);
+	background-color: var(--BTNc-bkgd-hover);
+	background-image: linear-gradient(var(--BTNc-bkgd-gradient-hover));
+	border: var(--BTN-border-hover);
+	border-color: var(--BTNc-borders-hover);
+	}
+
+button.mBTNAlt:active,
+a.mBTNAlt:active {
+	cursor: pointer;
+	text-decoration: none;
+	color: var(--BTNc-label);
+	text-shadow: var(--BTNc-label-shadow);
+	background-color: var(--BTNc-bkgd-hover);
+	background-image: linear-gradient(var(--BTNc-bkgd-gradient-hover));
+	border: var(--BTN-border-hover);
+	border-color: var(--BTNc-borders-hover);
+	}
+
+
+/* ================================================================================================ */
+/* ! Misc  */
+/* ================================================================================================ */
+
+.mBTNGapRight {
+	margin-right: 12px;
+	}
+
+.mBTNGapLeft {
+	margin-left: 12px;
+	}
+
+.mBTNRightJustified {
+	float: right;
+	}
+
+
+/* ================================================================================================ */
+/* ! States  */
+/* ================================================================================================ */
+
+button:active,
+.mBTNSelected,
+.mBTNSelectedSegment {
+	text-decoration: none;
+	/* intentional redundancies to handle mBtnQuiet */
+	background-color: var(--BTNc-bkgd-darker);
+	background-image: linear-gradient(var(--BTNc-bkgd-gradient));
+	border: var(--BTN-border);
+	border-color: var(--BTNc-borders);
+	box-shadow: inset 0 2px 5px rgba(0,0,0,.20);
+	}
+
+.mBTNDefault {
+	background-color: var(--BTNc-default);
+	border-color: var(--BTNc-default);
+	}
+
+button.mBTNAlert {
+	color: var(--BTNc-alert-label);
+  border-color: var(--BTNc-alert-border);
+  background-color:  var(--BTNc-alert-bg);
+  background-image: none;
+	}
+
+button.mBTNHover.mBTNAlert,
+button.mBTNHover.mBTNAlert:hover {
+	color: var(--BTNc-alert-hover);
+  border-color: var(--BTNc-alert-border-hover);
+  background-color: var(--BTNc-alert-bg-hover);
+  background-image: none;
+	}
+
+button.mBTNAlert:active {
+	color: var(--BTNc-alert-active);
+  border-color: var(--BTNc-alert-border-active);
+  background-color: var(--BTNc-alert-bg-active);
+  background-image: none;
+	}
+

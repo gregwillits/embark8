@@ -1,0 +1,38 @@
+<%#
+# The opening /html tag and head section are found in the rails partial below.
+%>
+
+<%= render(:partial => @site_paths.layouts + "head_admin")  %>
+
+<body class="mSASShell MRPageTopBorder <%= @layout_body_css_extra %>">
+
+    <header class="mSASPageBand mSASHdrWrapper">
+        <div class="mSASPageBoxBounds">
+            <%= render(:partial => (@site_paths.panels + @current_page.header))  %>
+        </div>
+    </header>
+
+
+    <main class="mSASPageBand">
+        <div class="mSASPageBoxBounds mSAS1colBox cf">
+            <%= yield(:main) %>
+        </div>
+    </main>
+
+
+    <footer class="mSASPageBand">
+        <div class="mSASPageBoxBounds mSASFtrWrapper">
+            <%= render(:partial => (@site_paths.panels + @current_page.footer))  %>
+        </div>
+    </footer>
+
+
+    <% if show_debug_panel? %>
+        <%= render(:partial => (@site_paths.layouts + 'debug'))  %>
+    <% end %>
+
+    <%= sas_draw_address_bar_update if respond_to?(:sas_draw_address_bar_update) %>
+
+</body>
+
+</html>

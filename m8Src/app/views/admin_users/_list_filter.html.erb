@@ -1,0 +1,29 @@
+<!-- LIST FILTER -->
+<form class="mSASSearchBox" id="listFilter" action="<%= @sas_action_url %>" method="get" name="listFilter">
+  <div class="mSASListFilterRow">
+
+    <label class="mSASListFilterLabel">Approved:</label> <%= draw_popup('rcrd_status',
+    		:css_class => 'mSASListFilterPopup',
+    		:object => :sas_search_args,
+    		:options => sas_locals[:approved_op_options],
+    		:top_option => '',
+    		:selected => params[:sas_search_args][:rcrd_status]) %>
+
+    <label class="mSASListFilterLabel">Last Name:</label> <%= draw_popup('last_name_op',
+    		:css_class => 'mSASListFilterPopup',
+    		:object => :sas_search_args,
+    		:options => sas_locals[:last_name_op_options],
+    		:selected => params[:sas_search_args][:last_name_op]) %>
+    <input type="text" class="mSASListFilterField" name="sas_search_args[last_name]" value="<%= params[:sas_search_args][:last_name] %>" size="12">
+
+    <label class="mSASListFilterLabel">User Type:</label> <%= draw_popup('user_type',
+    		:css_class => 'mSASListFilterPopup',
+    		:object => :sas_search_args,
+    		:options => sas_locals[:user_type_options],
+    		:top_option => '',
+    		:selected => params[:sas_search_args][:user_type]) %>
+
+    <%= sas_draw_list_filter_controls %>
+  </div>
+</form>
+<!-- /LIST FILTER -->

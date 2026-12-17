@@ -1,0 +1,58 @@
+
+<fieldset class="mFRMFieldSet">
+  <legend class="MRLegend">Identity</legend>
+
+  <div class="mFRM">
+  	<div class="mFRMRow">
+  		<div class="mFRMc9">
+  			<label class="mFRMLabelAbove">Label</label>
+  			<%= sas_builder.draw_invalid_msg(sas_target, :label) %>
+  			<input class="mFLDw6" type="text" name="sas_form[label]" value="<%= sas_target.label %>" size="32" maxlength="64" <% if sas_target.new_record? %>autofocus<% end %>>
+  		</div>
+  	</div>
+
+  	<div class="mFRMRow">
+  		<div class="mFRMc9">
+  			<label class="mFRMLabelAbove">Name</label>
+  			<%= sas_builder.draw_invalid_msg(sas_target, :name) %>
+  			<input class="mFLDw6" type="text" name="sas_form[name]" value="<%= sas_target.name %>" size="32" maxlength="64">
+  		</div>
+  	</div>
+
+  	<div class="mFRMRow">
+  		<div class="mFRMc9">
+  			<label class="mFRMLabelAbove">Category</label>
+  			<%= sas_builder.draw_invalid_msg(sas_target, :category) %>
+  			<%= sas_builder.draw_popup('category',
+  					:object => 'sas_form',
+  					:top_option => "Select...",
+  					:options => sas_locals[:categories],
+  					:selected => sas_target.category) %>
+  			 <span class="mFLDSuffix">or enter a new category</span><span class="mFRMc2i"><input class="mFLDw3" type="text" name="sas_form[category_other]" value="" size="24" maxlength="64"></span>
+  		</div>
+  	</div>
+
+
+  	<div class="mFRMRow">
+  		<div class="mFRMc9">
+  			<label class="mFRMLabelAbove">Description</label>
+  			<%= sas_builder.draw_invalid_msg(sas_target, :description) %>
+  			<textarea class="mFLDw12" type="text" name="sas_form[description]" rows="3" cols="80"><%= sas_target.description %></textarea>
+  		</div>
+  	</div>
+
+
+  	<% if sas_target.new_record? %>
+  	<div class="mFRMRow">
+  		<div class="mFRMc8">
+  			<label class="mFRMLabelAbove">Options</label>
+        <!-- This one is intentionally processed outside of the normal sas_form handling. -->
+  			<p class="mFLDNote mFLDw8">Separate labels and values with = as in Medium=med, or Medium = med. The value is optional. Medium by itself will be interpreted as Medium=Medium.</p>
+        <textarea name="list_options" class="mFLDw8" rows="12" cols="60"></textarea>
+  		</div>
+  	</div>
+  	<% end %>
+  </div>
+
+</fieldset>
+

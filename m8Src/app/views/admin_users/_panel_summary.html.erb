@@ -1,0 +1,107 @@
+<div class="mFRMTableSet cf">
+
+	<fieldset class="mFRMFieldSet mFRMFieldSetLeft">
+		<legend class="MRLegend">Authentication</legend>
+		<table class="mTBL">
+			<tr>
+				<td class="mTBLc2 mFRMLabel">User Type</td>
+				<td class="mTBLc4"><%= sas_target.user_type %></td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Full Name (F L)</td>
+				<td class="mTBLc4"><%= sas_target.first_name %> <%= sas_target.last_name %></td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">User Email</td>
+				<td class="mTBLc4"><%= sas_target.login_email %></td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Pswd Hint</td>
+				<td class="mTBLc4"><span class="MRSubdued"><%= sas_target.pswd_hint %></span></td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Terms Agreed</td>
+				<td class="mTBLc4"><%= sas_target.terms_accepted.boolean_as_yes_no %></td>
+			</tr>
+		</table>
+	</fieldset>
+
+
+	<fieldset class="mFRMFieldSet mFRMFieldSetRight">
+		<legend class="MRLegend">Status</legend>
+		<table class="mTBL">
+			<tr>
+				<td class="mTBLc2 mFRMLabel mTBLTop">Enabled</td>
+				<td class="mTBLc3">
+				<% if @current_user.is_allowed?(:users_approve) && !sas_event[:target_is_busy] %>
+					<%= sas_builder.draw_radios('rcrd_status',
+						:object => 'sas_form',
+						:options 	=> sas_locals[:rcrd_status_options],
+						:selected 	=> sas_target.rcrd_status,
+						:layout		=> 'horizontal',
+						:input_class => '',
+						:label_class => 'mFRMOptionItemHorz') %>
+				<% end %>
+				</td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Reset Lockout</td>
+				<td class="mTBLc3"><input class="checkbox" type="checkbox" name="reset_lockout" value="Y"></td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Last Logged In</td>
+				<td class="mTBLc3"><%= date_as_moDDYYYY(sas_target.most_recent_login) %> <span class="MRSubdued"><%= time12_with_minutes(sas_target.most_recent_login) %></span></td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Failed Attempts</td>
+				<td class="mTBLc3"><%= sas_target.failed_attempts %></td>
+			</tr>
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Locked Out At</td>
+				<td class="mTBLc3"><%= date_as_moDDYYYY(sas_target.lock_out_time) %> <span class="MRSubdued"><%= time12_with_minutes(sas_target.lock_out_time) %></span></td>
+			</tr>
+		</table>
+	</fieldset>
+</div>
+
+
+
+<div class="mFRMTableSet cf">
+	<fieldset class="mFRMFieldSet">
+		<legend class="MRLegend">Privileges</legend>
+
+		<% @privs_matrix.each do |priv_set| %>
+			<% priv_set = priv_set[0] %>
+			<% if @user_privs_allowed.include?(priv_set[:set_name]) %>
+				<div class="mUSRPrivSet">
+					<div class="mUSRPrivLabel"><%= priv_set[:label].space_underscores %></div>
+					<% @privs_matrix_row_count.times do |indx|  %>
+						<% if (indx+1) <= priv_set[:privileges].size %>
+							<% priv = priv_set[:privileges][indx] %>
+							<div class="mUSRPrivOption">
+								<input type="checkbox" name="userPrivileges[<%= priv[0] %>]" value="Y" disabled="disabled" <%= if @user_privileges[priv[0]] == 'Y'; 'checked="checked"'; end %>> <%= priv[1] %>
+							</div>
+						<% else %>
+							<div class="mUSRPrivOption">
+							</div>
+						<% end %>
+					<% end %>
+				</div>
+			<% end %>
+		<% end %>
+	</fieldset>
+</div>
+
+
+
+<div class="mFRMTableSet">
+	<fieldset class="mFRMFieldSet">
+		<legend class="MRLegend">Profile</legend>
+		<table class="mTBL">
+			<tr>
+				<td class="mTBLc2 mFRMLabel">Sample Field</td>
+				<td class="mTBLc4"><%= (sas_target.profile.sampleField) %></td>
+			</tr>
+		</table>
+	</fieldset>
+</div>

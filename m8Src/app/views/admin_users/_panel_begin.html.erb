@@ -1,0 +1,71 @@
+
+<%# Why are we using divs and not tables? %>
+<%# Because the divs method allows the use of arbitrary width cells %>
+<%# stacked horizontally in each row with no need to worry about %>
+<%# colspan or rowspan details. In theory it may allow easier transition  %>
+<%# responsive design if ever needed. %>
+
+
+<div class="mFRMTableSet cf">
+  <fieldset class="mFRMFieldSet mFRMFieldSetLeft">
+    <legend class="MRLegend">Identity</legend>
+    <div class="mFRM">
+      <div class="mFRMRow">
+        <div class="mFRMc6">
+          <label class="mFRMLabelAbove">User Type*</label>
+          <%= sas_builder.draw_invalid_msg(sas_target, :user_type) %>
+          <%= sas_builder.draw_popup('user_type',
+              :object => 'sas_form',
+              :options => sas_locals[:user_type_options],
+              :top_option => 'Select...',
+              :selected => sas_target.user_type) %>
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc6">
+          <label class="mFRMLabelAbove">F &amp; L Name*</label>
+          <%= sas_builder.draw_invalid_msg(sas_target, :first_name) %>
+          <%= sas_builder.draw_invalid_msg(sas_target, :last_name) %>
+          <input class="mFLDw2" type="text" name="sas_form[first_name]" value="<%= sas_target.first_name %>" size="16" maxlength="24"><input class="mFLDw3" type="text" name="sas_form[last_name]" value="<%= sas_target.last_name %>" size="24" maxlength="24">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc6" >
+          <label class="mFRMLabelAbove">User Email*</label>
+          <%= sas_builder.draw_invalid_msg(sas_target, :login_email) %>
+          <input class="mFLDw5" type="text" name="sas_form[login_email]" value="<%= sas_target.login_email %>" size="48" maxlength="48">
+        </div>
+      </div>
+    </div>
+  </fieldset>
+
+
+  <fieldset class="mFRMFieldSet mFRMFieldSetRight">
+    <legend class="MRLegend">Authentication</legend>
+    <div class="mFRM mUSRAuthPswd">
+      <div class="mFRMRow">
+        <div class="mFRMc6">
+          <label class="mFRMLabelAbove">Pswd Hint</label>
+          <%= sas_builder.draw_invalid_msg(sas_target, :pswd_hint) %>
+          <input class="mFLDw6" type="text" name="sas_form[pswd_hint]" value="<%= sas_target.pswd_hint %>" size="48" maxlength="64">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc6">
+          <label class="mFRMLabelAbove">Password<%= if sas_target.new_record?; '*'; end %></label>
+          <%= sas_builder.draw_invalid_msg(sas_target, :login_pswd) %>
+          <textarea class="mFLDw6" name="sas_form[pswd1]" rows="2" cols="24"></textarea>
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc6">
+          <label class="mFRMLabelAbove">Password Again<%= if sas_target.new_record?; '*'; end %></label>
+          <textarea class="mFLDw6" name="sas_form[pswd2]" rows="2" cols="24"></textarea>
+          <p class="mFLDNote">Enter the password again so we can be sure there are no typing mistakes.</p>
+          <p class="mFLDNote"><%= draw_user_instructions_for_passwords %></p>
+        </div>
+      </div>
+    </div>
+  </fieldset>
+
+</div>

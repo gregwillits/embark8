@@ -1,0 +1,149 @@
+<% content_for(:main) do %>
+
+<h1>mWidget Demos</h1>
+
+<div class="wDemoBlock">
+  <h2 class="wDemoRowTitle">Forms</h2>
+
+  <form method="get" action="#">
+
+    <div class="mFRMToolBar">
+      <button type="submit" class="mBTNDefault mBTNGapRight mBTNRightJustified">Save</button>
+      <button type="submit" class="mBTNGapRight mBTNRightJustified">Cancel</button>
+    </div>
+
+    <fieldset class="mFRMFieldSet">
+      <legend class="mFRMLegend">User Identification</legend>
+
+      <div class="mFRMRow">
+        <div class="mFRMc6">
+          <label for="first_name" class="mFRMLabel mFLDw2">First Name</label><input type="text" class="mFLDw3" id="first_name" name="first_name" placeholder="First">
+        </div>
+        <div class="mFRMc6">
+          <label for="last_name" class="mFRMLabel mFLDw2">Last Name</label><input type="text" class="mFLDw3" id="last_name" name="last_name" placeholder="Last">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc8">
+          <label for="email_address" class="mFRMLabel mFLDw2">Email Address</label><input type="email" class="mFLDw5" id="email_address" name="email_address">
+        </div>
+        <div class="mFRMc5">
+          <label for="a_number" class="mFRMLabel mFLDw1">Phone</label><input type="tel" class="mFLDw3" id="a_phone" name="a_phone">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc7">
+          <label for="a_datetime" class="mFRMLabel mFLDw2">Date-Time</label><input type="datetime-local" class="mFLDw4" id="a_datetime" name="a_datetime">
+        </div>
+        <div class="mFRMc4">
+          <label for="a_date" class="mFRMLabel mFLDw1">Date</label><input type="date" class="mFLDw2" id="a_date" name="a_date">
+        </div>
+        <div class="mFRMc4">
+          <label for="a_time" class="mFRMLabel mFLDw1">Time</label><input type="time" class="mFLDw2" id="a_time" name="a_time">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc3">
+          <label for="a_number" class="mFRMLabel mFLDw1">Number</label><input type="number" class="mFLDw1" id="a_number" name="a_number">
+        </div>
+        <div class="mFRMc4">
+          <label for="a_week" class="mFRMLabel mFLDw1">Week</label><input type="week" class="mFLDw2" id="a_time" name="a_time">
+        </div>
+        <div class="mFRMc3">
+          <label for="a_week" class="mFRMLabel mFLDw1">Month</label><input type="month" class="mFLDw2" id="a_month" name="a_month">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc3">
+          <label for="a_color" class="mFRMLabel mFLDw1">Color</label><input type="color" class="mFLDw1" id="a_color" name="a_color">
+        </div>
+        <div class="mFRMc12">
+          <label for="price" class="mFRMLabel mFLDw1">Slider</label><input type="range" name="price" class="mFLDw2" id="price" min="50000" max="500000" step="100" value="250000">&emsp;<output class="mFLDNote price-output" for="price">(needs output tag and JS support)</output>
+        </div>
+      </div>
+    </fieldset>
+
+
+    <fieldset class="mFRMFieldSet">
+      <legend class="mFRMLegend">User Preference</legend>
+
+      <div class="mFRMRow">
+        <div class="mFRMc12">
+          <label class="mFLDw2" for="date_format">Date Format</label>
+          <select class="" id="date_format" name="date_format">
+            <option>Month/Day/Year</option>
+            <option>Day/Month/Year</option>
+          </select>
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc12">
+          <fieldset>
+            <legend class="mFRMLabel mFLDw3">Send Notifications</legend>
+            <label class="mFRMOptionItemHorz"><input type="radio" name="notifications" id="notifications1" value="y">Yes</label>
+            <label class="mFRMOptionItemHorz"><input type="radio" name="notifications" id="notifications2" value="n">No</label>
+          </fieldset>
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <fieldset>
+          <legend class="mFRMLabel mFLDw3">Accept Alerts for</legend>
+          <div class="mFRMValueList">
+            <label class="mFRMOptionItemVert" for="subscribe11"><input type="checkbox" name="subscribe" id="subscribe11" value="1">Local Fires</label>
+            <label class="mFRMOptionItemVert" for="subscribe21"><input type="checkbox" name="subscribe" id="subscribe21" value="2">Severe Weather</label>
+            <label class="mFRMOptionItemVert" for="subscribe31"><input type="checkbox" name="subscribe" id="subscribe31" value="3">Power Outages</label>
+            <label class="mFRMOptionItemVert" for="subscribe41"><input type="checkbox" name="subscribe" id="subscribe41" value="4">Traffic Detours</label>
+          </div>
+        </fieldset>
+      </div>
+    </fieldset>
+
+  </form>
+</div>
+
+
+<div class="wDemoBlock">
+  <h2 class="wDemoRowTitle">Form Validation</h2>
+
+  <form method="get" action="#">
+
+    <div class="mFRMToolBar mFRmFRMRight">
+      <button type="submit" class="mBTNGapRight mBTNRightJustified">Save</button>
+      <button type="submit" class="mBTNGapRight mBTNRightJustified">Cancel</button>
+    </div>
+    <div class="mFRMBanner mFRMError">There is an error in one of the fields below</div>
+    <div class="mFRMBanner mFRMPlain">This is a plain banner message</div>
+    <div class="mFRMBanner mFRMSuccess">That action completed succesfully</div>
+
+    <fieldset>
+      <div class="mFRMRow">
+        <div class="mFRMc8">
+          <label class="mFRMLabelAbove">Street</label>
+          <div class="mFRMInputErrorMsg">The field <span class="mFRMInputErrorLabel">Street</span> cannot be empty.</div>
+          <input type="text" class="mFLDw8 mFRMHasError">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc5">
+          <label class="mFRMLabelAbove">City</label>
+          <input type="text" class="mFLDw4">
+        </div>
+        <div class="mFRMc3">
+          <label class="mFRMLabelAbove">State</label>
+          <input type="text" class="mFLDw3">
+        </div>
+      </div>
+      <div class="mFRMRow">
+        <div class="mFRMc2">
+          <label class="mFRMLabelAbove">Zip</label>
+          <input type="text" class="mFLDw2">
+        </div>
+      </div>
+    </fieldset>
+
+  </form>
+</div>
+
+
+<% end %>
+

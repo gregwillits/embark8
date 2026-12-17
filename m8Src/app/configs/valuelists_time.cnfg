@@ -1,0 +1,157 @@
+
+{{daysLong
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+}}
+
+{{daysShort
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+}}
+
+{{daysLongShort
+Sunday => Sun
+Monday => Mon
+Tuesday => Tue
+Wednesday => Wed
+Thursday => Thu
+Friday => Fri
+Saturday => Sat
+}}
+
+
+{{monthLong
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+}}
+
+{{monthShort
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+}}
+
+{{monthNmbrs
+01
+02
+03
+04
+05
+06
+07
+08
+09
+10
+11
+12
+}}
+
+{{monthLongShort
+January => Jan
+February => Feb
+March => Mar
+April => Apr
+May => May
+June => Jun
+July => Jul
+August => Aug
+September => Sep
+October => Oct
+November => Nov
+December => Dec
+}}
+
+{{monthLongNmbr
+January => 01
+February => 02
+March => 03
+April => 04
+May => 05
+June => 06
+July => 07
+August => 08
+September => 09
+October => 10
+November => 11
+December => 12
+}}
+
+{{monthShortNmbr
+Jan => 01
+Feb => 02
+Mar => 03
+Apr => 04
+May => 05
+Jun => 06
+Jul => 07
+Aug => 08
+Sep => 09
+Oct => 10
+Nov => 11
+Dec => 12
+}}
+
+
+{{days
+01
+02
+03
+04
+05
+06
+07
+08
+09
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+}}
+

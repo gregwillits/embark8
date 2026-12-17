@@ -1,0 +1,73 @@
+
+{{srchOpBasicShort
+cn
+eq
+bw
+ew
+}}
+
+{{srchOpShort
+cn
+eq
+bw
+ew
+lt
+lte
+gt
+gte
+btw
+}}
+
+{{srchOpLongShort
+contains => cn
+is exactly => eq
+begins with => bw
+ends with => ew
+less than => lt
+less than or equal to => lte
+greater than => gt
+greater than or equal to => gte
+between => btw
+}}
+
+{{yes
+Yes
+}}
+
+{{yesShort
+Yes=Y
+}}
+
+{{noYes
+No
+Yes
+}}
+
+{{yesNo
+Yes
+No
+}}
+
+{{yesNoLongShort
+Yes => Y
+No => N
+}}
+
+{{activeLongShort
+Active => Y
+Inactive => N
+}}
+
+{{onlineLongShort
+Online => Y
+Offline => N
+}}
+
+{{listViewSize
+10
+15
+25
+50
+75
+100
+}}

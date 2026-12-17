@@ -1,0 +1,46 @@
+<!-- ValueLists -->
+
+<% content_for(:main) do %>
+
+    <% if @sas_main_view == 'list' %>
+
+        <%= sas_draw_partial(:list_filter) %>
+        <%= sas_draw_partial(:controls_list_pagination) %>
+        <%= sas_draw_panel %>
+
+    <% elsif @sas_main_view == 'forms' %>
+
+        <nav class="mSASTaskNavBox">
+            <%= sas_draw_forms_menu_items %>
+        </nav>
+
+        <main class="mSASTaskBox">
+            <!-- SAS::FORM -->
+            <%= form_for @sas_target, @sas_form_for do |sas_builder| %>
+                <div class="mSASTaskTitleBox">
+                    <%= sas_draw_form_error %>
+                    <%= sas_draw_partial(:panel_form_title) %>
+                    <%= sas_draw_form_controls %>
+                </div>
+                <div class="mSASTaskPanelBox cf">
+                    <%= sas_draw_panel(sas_builder) %>
+                </div>
+            <% end %>
+            <!-- /SAS::FORM -->
+            <% unless @sas_target.new_record? %>
+                <%= sas_draw_partial(:panel_options_list) %>
+            <% end %>
+        </main>
+
+    <% elsif @sas_main_view == 'home' %>
+
+        <!-- main vew is home/dashboard  -->
+        <%= sas_draw_panel %>
+
+    <% else %>
+
+        <%= sas_draw_partial(:panel_missing) %>
+
+    <% end %>
+
+<% end %>

@@ -1,0 +1,110 @@
+<% content_for(:main) do %>
+
+
+<h1>mWidget Demos</h1>
+
+<div class="wDemoBlock">
+    <h2 class="wDemoRowTitle">Standard Menu Bar</h2>
+
+    <div class="wDemoRow">
+            <ul class="mMENUList mMENUBar">
+                <li>
+                    <div class="mMENURoot">
+                        <a class="mMENUBarTitle">Products <span class="mMENUCaret"></span></a>
+                        <ul class="mMENU">
+                            <li><a href="#">Another page</a></li>
+                            <li><a href="#">Option Two</a></li>
+                            <li><a href="#">Option Three</a></li>
+                            <li><span class="mMENUSeparator"></span></li>
+                            <li><a href="#">Option Four</a></li>
+                            <li><a href="#">Option Five</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <div class="mMENURoot">
+                        <a class="mMENUBarTitle" href="#">Services <span class="mMENUCaret"></span></a>
+                        <ul class="mMENU">
+                            <li><a href="#">Option One</a></li>
+                            <li>
+                                <div class="mMENURoot mMENUSubRoot">
+                                    <a class="mMENUItem mMENUSubOwner">Option Two <span class="mMENUSubCaret"></span></a>
+                                    <ul class="mMENU mMENUSub">
+                                        <li><a href="#">Option One</a></li>
+                                        <li><a href="#">Option Two</a></li>
+                                        <li><a href="#">Option Three</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li><a href="#">Option Three With A Long Name</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li><a class="mMENUBarTitle" href="#">Technology</a></li>
+                <li><a class="mMENUBarTitle" href="#">Company</a></li>
+            </ul>
+    </div>
+
+    <h2 class="wDemoRowTitle">Pill Menu Bar</h2>
+
+    <div class="wDemoRow">
+        <ul class="mMENUList">
+            <li><a class="mMENUPillTitle mMENUSegmented mMENUSelected">List View</a></li>
+            <li><a class="mMENUPillTitle mMENUSegmented" href="#">Form View</a></li>
+            <li><a class="mMENUPillTitle mMENUSegmented" href="#">Edit Layout</a></li>
+            <li>
+                <div class="mMENURoot">
+                    <a class="mMENUPillTitle mMENUSegmented" href="#">Label Views <span class="mMENUCaret"></span></a>
+                    <ul class="mMENU mMENUPill">
+                        <li><a href="#">Avery This</a></li>
+                        <li><a href="#">Avery That</a></li>
+                        <li><a href="#">Avery Other</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <div class="mMENURoot">
+                    <a class="mMENUPillTitle" href="#">Not Segmented <span class="mMENUCaret"></span></a>
+                    <ul class="mMENU mMENUPill">
+                        <li><a href="#">Option One</a></li>
+                        <li><a href="#">Option Two</a></li>
+                        <li><a href="#">Option Three</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <div class="wDemoRow">
+        <ul class="mMENUList">
+            <li><a class="mMENUPillTitle mMENUSmallPill mMENUSegmented mMENUSelected">List View</a></li>
+            <li><a class="mMENUPillTitle mMENUSmallPill mMENUSegmented" href="#">Form View</a></li>
+            <li><a class="mMENUPillTitle mMENUSmallPill mMENUSegmented" href="#">Edit Layout</a></li>
+            <li>
+                <div class="mMENURoot">
+                    <a class="mMENUPillTitle mMENUSmallPill mMENUSegmented" href="#">Label Views <span class="mMENUCaret"></span></a>
+                    <ul class="mMENU">
+                        <li><a href="#">Avery This</a></li>
+                        <li><a href="#">Avery That</a></li>
+                        <li><a href="#">Avery Other</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <h2 class="wDemoRowTitle">Tab Bar</h2>
+
+    <div class="wDemoRow">
+        <ul class="mMENUList mMENUTabBar">
+            <li><a class="mMENUTabTitle mMENUTabSelected">List View</a></li>
+            <li><a class="mMENUTabTitle" href="#">Form View</a></li>
+            <li><a class="mMENUTabTitle" href="#">Edit Layout</a></li>
+        </ul>
+    </div>
+</div>
+
+
+<% end %>
+
+

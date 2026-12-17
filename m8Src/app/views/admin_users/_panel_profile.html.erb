@@ -1,0 +1,17 @@
+
+<fieldset class="mFRMFieldSet">
+  <legend class="MRLegend">Profile</legend>
+
+	<div class="mFRM mUSRProfile">
+		<div class="mFRMRow">
+			<div class="mTBLc12">
+  			<label class="mFRMLabelAbove">Sample Field</label>
+				<%= sas_builder.draw_invalid_msg(sas_target, :sampleField) %>
+				<input class="mFLDw8" type="text" name="sas_form[sampleField]" value="<%= sas_target.sampleField %>" size="24" maxlength="64">
+			</div>
+		</div>
+	</div>
+
+	<p class="mFLDNote">This table would be customized per application with the extra fields that make up a user profile.</p>
+
+</fieldset>

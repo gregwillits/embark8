@@ -1,0 +1,278 @@
+
+/* Standard Table-based Forms Grid
+ * ============================================================================
+ * These styles define table cells based on a 16 x 60px grid.
+ *
+ *   <table class="mTBL">
+ *
+ *   </table>
+ *
+ * Use td.mTBLField for cells with input widgets
+ * Use td.mTBLData for cells with data being displayed
+*/
+
+/* ================================================================================================ */
+/* ! mTBL  */
+/* ================================================================================================ */
+/* For general purpose data tables. */
+
+.mTBL {
+	clear: both;
+	overflow: hidden;
+	border-spacing: 0px 0px;
+	}
+
+.mTBL td {
+	padding-bottom: 4px;
+	}
+
+/* ================================================================================================ */
+/* ! mTBLForm  */
+/* ================================================================================================ */
+/*
+ * For tables used to organize form input fields. The default difference
+ * is that it creates a larger margin at the bottom cells to create the
+ * appearance of a gap between the rows.
+*/
+
+.mTBLForm {
+	clear: both;
+	overflow: hidden;
+	border-spacing: 0;
+	}
+
+.mTBLForm td {
+	padding-bottom: 12px;
+	}
+
+
+/* ================================================================================================ */
+/* ! mTBL or mTBLForm  */
+/* ================================================================================================ */
+
+tr.mTBLRowPadded td {
+	padding-bottom: 20px;
+	}
+
+.mTBLLabel,
+.mTBLField,
+.mTBLData {
+	/* override shared fonts colors, etc. here */
+	/* use the selectors below to change spacing, etc. */
+	}
+
+.mTBLLabel {
+	}
+
+.mTBLField {
+	}
+
+.mTBLData {
+	}
+
+.mTBLTop {
+	vertical-align: top;
+  padding-top: 6px;
+	}
+
+.mTBLLeft {
+	text-align: left;
+	}
+
+.mTBLRight {
+	text-align: right;
+	}
+
+.mTBLCenter {
+	text-align: center;
+	}
+
+
+/* Table Cells */
+
+.mTBLc1 {
+	width: 60px;
+	}
+
+.mTBLc2 {
+	width: 120px;
+	}
+
+.mTBLc3 {
+	width: 180px;
+	}
+
+.mTBLc4 {
+	width: 240px;
+	}
+
+.mTBLc5 {
+	width: 300px;
+	}
+
+.mTBLc6 {
+	width: 360px;
+	}
+
+.mTBLc7 {
+	width: 420px;
+	}
+
+.mTBLc8 {
+	width: 480px;
+	}
+
+.mTBLc9 {
+	width: 540px;
+	}
+
+.mTBLc10 {
+	width: 600px;
+	}
+
+.mTBLc11 {
+	width: 660px;
+	}
+
+.mTBLc12 {
+	width: 720px;
+	}
+
+.mTBLc13 {
+	width: 780px;
+	}
+
+.mTBLc14 {
+	width: 840px;
+	}
+
+.mTBLc15 {
+	width: 900px;
+	}
+
+.mTBLc16 {
+	width: 960px;
+	}
+
+.mTBLc17 {
+	width: 1020px;
+	}
+
+.mTBLc18 {
+	width: 1080px;
+	}
+
+.mTBLc19 {
+	width: 1140px;
+	}
+
+.mTBLc20 {
+	width: 1200px;
+	}
+
+
+ /* The Inset (i) versions are for columns which need a left side gap. */
+
+.mTBLc1i,
+.mTBLc2i,
+.mTBLc3i,
+.mTBLc3i,
+.mTBLc5i,
+.mTBLc6i,
+.mTBLc7i,
+.mTBLc8i,
+.mTBLc9i,
+.mTBLc10i,
+.mTBLc11i,
+.mTBLc12i,
+.mTBLc13i,
+.mTBLc14i,
+.mTBLc15i,
+.mTBLc16i,
+.mTBLc17i,
+.mTBLc18i,
+.mTBLc19i,
+.mTBLc20i {
+	padding-left: 10px;
+	}
+
+.mTBLc1i {
+	width: 50px;
+	}
+
+.mTBLc2i {
+	width: 110px;
+	}
+
+.mTBLc3i {
+	width: 170px;
+	}
+
+.mTBLc3i {
+	width: 230px;
+	}
+
+.mTBLc5i {
+	width: 290px;
+	}
+
+.mTBLc6i {
+	width: 350px;
+	}
+
+.mTBLc7i {
+	width: 410px;
+	}
+
+.mTBLc8i {
+	width: 470px;
+	}
+
+.mTBLc9i {
+	width: 530px;
+	}
+
+.mTBLc10i {
+	width: 590px;
+	}
+
+.mTBLc11i {
+	width: 650px;
+	}
+
+.mTBLc12i {
+	width: 710px;
+	}
+
+.mTBLc13i {
+	width: 770px;
+	}
+
+.mTBLc14i {
+	width: 830px;
+	}
+
+.mTBLc15i {
+	width: 890px;
+	}
+
+.mTBLc16i {
+	width: 950px;
+	}
+
+.mTBLc17i {
+	width: 1010px;
+	}
+
+.mTBLc18i {
+	width: 1070px;
+	}
+
+.mTBLc19i {
+	width: 1130px;
+	}
+
+.mTBLc20i {
+	width: 1190px;
+	}
+

@@ -1,0 +1,385 @@
+/*
+ *-------------------------------------------------------------------------------------------------
+ * Embark Admin - mRoot.css
+ * (c) 2006-2025, Greg Willits
+ *-------------------------------------------------------------------------------------------------
+ * Licensing:   http://creativecommons.org/licenses/by/3.0/
+ * Attribution: In your source code, please include something similar to:
+ *              "Elements of the UI may be from Embark Widgets (c) 2013, Greg Willits"
+ *-------------------------------------------------------------------------------------------------
+*/
+
+/* ================================================================================ */
+/* Web Fonts */
+/* ================================================================================
+
+/* rubik-300 - latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 300;
+  src: local(''),
+       url('/rubik-v14-latin-300.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('/rubik-v14-latin-300.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+/* rubik-regular - latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  src: local(''),
+       url('/rubik-v14-latin-regular.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('/rubik-v14-latin-regular.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+/* rubik-600 - latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 600;
+  src: local(''),
+       url('/rubik-v14-latin-600.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('/rubik-v14-latin-600.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+/* rubik-italic - latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 400;
+  src: local(''),
+       url('/rubik-v14-latin-italic.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('/rubik-v14-latin-italic.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+/* rubik-300italic - latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 300;
+  src: local(''),
+       url('/rubik-v14-latin-300italic.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('/rubik-v14-latin-300italic.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+/* rubik-600italic - latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 600;
+  src: local(''),
+       url('/rubik-v14-latin-600italic.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('/rubik-v14-latin-600italic.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+
+/* ================================================================================================ */
+/* ! AR Variables */
+/* ================================================================================================ */
+/*
+* E[M]bark [R]oot variables start with MR.
+* Variables - commonly themed elements of CSS:
+* - MRc = color
+* - MRw = width
+* - MRh = height
+* - MRb = border
+* - MRr = radius
+* - MRx = anything not defined above
+*/
+
+:root {
+  --MRc-alert: #c80000;
+  --MRc-caution: #ff8200;
+  --MRc-success: #00a000;
+
+  --MRc-Canon1: #3259a2;
+  --MRc-Canon2: #4fb4e4;
+  --MRc-Canon3: #fcff00;
+
+  --MRc-PrimaryDark: #2b4c87;
+  --MRc-Primary: var(--MRc-Canon1);
+  --MRc-PrimaryLight: #507bc5;
+  --MRc-PrimaryExtraLight: #6591dd;
+
+  --MRc-SecondaryDark: #ffca00;
+  --MRc-Secondary: var(--MRc-Canon3);
+  --MRc-SecondaryLight: #fbe09a;
+  --MRc-SecondaryExtraLight: #fdedc5;
+
+  --MRc-PureDark: #000000;
+  --MRc-MegaDark: #3e464e;
+  --MRc-UltraDark: #50606c;
+  --MRc-ExtraDark: #6e7880;
+  --MRc-BaseDark: #7e8991;
+  --MRc-BaseLight: #9eaab3;
+  --MRc-ExtraLight: #c2ccd3;
+  --MRc-UltraLight: #d1d9de;
+  --MRc-MegaLight: #f0f2f4;
+  --MRc-MegaLightB: #f4f6f8;
+  --MRc-PureLight: #ffffff;
+
+  /* 2025 proposed synonyms */
+  --MRc-Shade100: #000000;
+  --MRc-Shade90: #3e464e;
+  --MRc-Shade80: #50606c;
+  --MRc-Shade70: #6e7880;
+  --MRc-Shade60: #7e8991;
+  --MRc-Shade50: #9eaab3;
+  --MRc-Shade40: #c2ccd3;
+  --MRc-Shade30: #d1d9de;
+  --MRc-Shade20: #f0f2f4;
+  --MRc-Shade10: #f4f6f8;
+  --MRc-Shade0: #ffffff;
+
+
+  --MRc-BodyBkgd: var(--MRc-PureLight);
+  --MRc-BodyCopy: var(--MRc-MegaDark);
+  --MRc-TextLink: var(--MRc-Primary);
+  }
+
+
+/* ================================================================================================ */
+/* ! Micro Clearfix  */
+/* http://nicolasgallagher.com/micro-clearfix-hack/  */
+/* ================================================================================================ */
+
+/* Add cf to a container which wraps floated items. */
+
+.cf {
+	zoom: 1;
+	}
+
+.cf:before,
+.cf:after {
+	content: "";
+	display: table;
+	}
+
+.cf:after {
+	clear: both;
+	}
+
+
+/* ================================================================================================ */
+/* ! Reset  */
+/* ================================================================================================ */
+
+html {
+    box-sizing: border-box;
+    }
+
+*, *:before, *:after {
+    box-sizing: inherit;
+    }
+
+html {
+    font-family: "Rubik", "Verdana", "Arial", "Lucida Sans", sans-serif;
+    font-weight: regular;
+    font-size: 16px;
+    line-height: 125%;
+    background-color: var(--MRc-BodyBkgd);
+    }
+
+html, body, div, form, table, h1, h2, h3, h4, h5, h6, p, ul, li, img, main, nav, article, section, figure, aside, header, footer {
+    margin: 0;
+    padding: 0;
+    color: var(--MRc-BodyCopy);
+    }
+
+body {
+    overflow-y: scroll;
+    }
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 300;
+    line-height: 100%
+    }
+
+h1 {
+    font-size: 2rem;
+    }
+
+input, textarea, keygen, select, button {
+    font-family: "Rubik", "Verdana", "Arial", "Lucida Sans", sans-serif;
+    font-size: 16px;
+    font-weight: regular;
+    }
+
+select {
+    font-size: 14px;
+    }
+
+p.MRText {
+    padding-bottom: 12px;
+    }
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+    }
+
+
+
+/* ================================================================================================ */
+/* ! MR Classes */
+/* ================================================================================================ */
+/*
+* E[M]bark [R]oot classes start with MR. These styles are used in the Embark sample code, but aren't
+* critical to implementing the Universal Admin user interface. These are the styles which would
+* likely be changed if someone were to build a new app from the Embark example.
+* Using unique prefixes per application is good in that they're distinct.
+* Using a universal prefix like AR is good in that it can be copied and reused.
+*/
+
+
+/* ================================================================================================ */
+/* ! Layouts  */
+/* ================================================================================================ */
+
+.MRPageTopBorder {
+	border-top: 4px solid var(--MRc-Primary);
+	}
+
+.MRSiteLogo {
+	display: inline-block;
+	width: 56px;
+	height: 56px;
+	margin: 4px 10px -10px 0; /* the negative bottom is what is centering the logo with the menu */
+	background: url(/em_logo.svg) no-repeat;
+	}
+
+.MRAdminMenu {
+    float: right;
+    display: block;
+    padding-left: 80px;
+    }
+
+.MRTaskForm {
+	margin-top: 15px;
+	}
+
+
+/* ================================================================================================ */
+/* ! Home : Login  */
+/* ================================================================================================ */
+
+.MRLoginForm {
+	width: 360px;
+	margin: 0 auto;
+	}
+
+.MRPswdResetForm {
+	width: 420px;
+	margin: 0 auto;
+	}
+
+.MRLoginAlert {
+	padding: 0 0 20px 0;
+	text-align: center;
+    color: var(--MRc-alert);
+	}
+
+a.MRLoginForgot {
+	display: inline-block;
+	margin: 6px 0 0 12px;
+	font-size: 13px;
+	color: var(--MRc-TextLink);
+	}
+
+.MRAllowedNotes {
+	padding: 20px 0 20px 0;
+	}
+
+.MRAllowedNotes p {
+	color: var(--MRc-success);
+	}
+
+
+
+/* ================================================================================================ */
+/* ! Style Tidbits  */
+/* ================================================================================================ */
+
+a {
+	color: var(--MRc-TextLink);
+	}
+
+.MRTxtAccent {
+	color: var(--MRc-PrimaryDark);
+	}
+
+.MRModuleTitle {
+	color: #555;
+}
+
+.MRTableTitle {
+	padding-bottom: 20px;
+	color: var(--MRc-PrimaryDark);
+	}
+
+.MRLegend {
+	font-size: 18px;
+	color: var(--MRc-PrimaryExtraLight);
+	}
+
+.mFRMFieldSet {
+  border-top: 1px dashed var(--MRc-PrimaryExtraLight);
+	}
+
+.mFRMLabel,
+.mFRMLabelAbove,
+.mFLDNote,
+.mFLDPrefix,
+.mFLDSuffix {
+	font-size: 14px;
+	color: var(--MRc-FormInsts);
+	}
+
+.mFRMLabelAbove {
+  display: block;
+  }
+
+.mFLDAttn {
+	color: var(--MRc-alert);
+	}
+
+.MRSubdued {
+	opacity: 40%;
+	}
+
+.MRTopP10 {
+	padding-top: 10px;
+	}
+
+.MRTopP20 {
+	padding-top: 20px;
+	}
+
+.MRTopP30 {
+	padding-top: 30px;
+	}
+
+
+
+/* ================================================================================ */
+/* Pagination Controls */
+/* ================================================================================ */
+
+.MMPgBlock {
+	float: none;
+	padding: 0 0 16px 0;
+}
+
+
+/* ================================================================================ */
+/* Widget Demos                                                                     */
+/* ================================================================================ */
+
+.wDemoBlock {
+	margin-top: 40px;
+	}
+
+.wDemoRow {
+	margin-bottom: 30px;
+	}
+
+.wDemoRowTitle {
+	margin-bottom: 30px;
+	}
+

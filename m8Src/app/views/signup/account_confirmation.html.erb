@@ -1,0 +1,38 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+<div class="MDSignupWorkBox">
+  <div class="MDSignupInset">
+
+
+    <% if flash[:signup_has_error] %>
+
+      <h3 class="MDSignupInsetTitle"><i class="fas fa-exclamation-triangle"></i>&ensp;Confirmation Error</h3>
+
+      <p class="MDSignupInsetErrMsg"><%= flash[:signup_error_msg] %></p>
+
+      <!-- <p class="">Optionally, you can paste the Confimation Code here:</p> -->
+      <!-- <input> -->
+
+    <% else %>
+
+      <h3 class="MDSignupInsetTitle">Signup Confirmation</h3>
+
+      <!-- set_your_dashboard URL -->
+      <form action="/" method="get">
+        <p class="MDSignupNotes">Press OK to view your account dashboard.</p>
+
+        <div class="TKFormBtnBar cf">
+          <button type="submit" class="mBTNPill mBTNRightJustified" name="btnDone">OK</button>
+        </div>
+      </form>
+
+    <% end %>
+
+  </div>
+</div>
+
+</div>
+
+<% end %>

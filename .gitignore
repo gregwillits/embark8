@@ -1,0 +1,11 @@
+# Work files from Claude (SQL, notes, snapshots); not part of the repo.
+claudeWIP/
+
+# Database exports (they hold user data and password digests).
+/*.sql
+
+# macOS folder metadata.
+.DS_Store
+
+# Greg's error log notes.
+/error-log.txt

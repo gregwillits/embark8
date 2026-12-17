@@ -1,0 +1,78 @@
+<%#
+  Bulk Updates: change privileges for every user of one user type.
+  Adapted from the original _panel_bulk_updates (2010s): same choices (Enable, Disable,
+  No Change per privilege, or Reset to the type's defaults), current SAS markup.
+-%>
+<%= sas_draw_form_error %>
+<% if sas_locals[:bulk_update_done] %>
+  <%= sas_draw_form_success("Privileges were updated for every #{sas_locals[:bulk_update_done]} user.") %>
+<% end %>
+
+<fieldset class="mFRMFieldSet">
+  <legend class="MRLegend">Bulk Updates</legend>
+
+  <p class="mUSRBulkHelp">
+    Bulk updates change the privileges of every user of the selected user type. A privilege set to
+    Enable is turned on for all of them, Disable turns it off for all of them, and No Change leaves
+    each user as they are. To give most users a setting but a few the opposite, update everyone here,
+    then change those few users one at a time.
+  </p>
+
+  <form class="mUSRBulkTypeForm" action="<%= admin_users_path(:sas_main_view => 'bulk_updates') %>" method="get">
+    <label for="mUSRBulkUserType" class="mVTInputLabel">User Type</label>
+    <select id="mUSRBulkUserType" name="user_type" onchange="this.form.submit()">
+      <option value=""></option>
+      <% sas_locals[:user_type_options].each do |user_type| %>
+        <option value="<%= user_type %>"<% if user_type == sas_locals[:user_type] %> selected<% end %>><%= user_type %></option>
+      <% end %>
+    </select>
+    <button type="submit" class="mBTNLinkAsBtnSmall">Show</button>
+  </form>
+</fieldset>
+
+
+<% if sas_locals[:user_type].present? %>
+
+<form action="<%= @sas_action_url %>" method="post">
+  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+  <input type="hidden" name="user_type" value="<%= sas_locals[:user_type] %>">
+
+  <fieldset class="mFRMFieldSet">
+    <legend class="MRLegend">Privileges for all <%= sas_locals[:user_type] %> users</legend>
+
+    <div class="mUSRBulkReset">
+      <label for="mUSRBulkReset" class="mVTInputLabel">
+        <input type="checkbox" id="mUSRBulkReset" name="privsReset" value="Y">
+        Reset all <%= sas_locals[:user_type] %> users to the default privileges (ignores the choices below).
+      </label>
+    </div>
+
+    <div id="mUSRBulkPrivileges">
+      <% @privs_matrix.each do |priv_set| %>
+        <% priv_set = priv_set[0] %>
+        <% if @user_privs_allowed.include?(priv_set[:set_name]) %>
+          <div class="mUSRBulkSet">
+            <div class="mUSRPrivLabel"><%= priv_set[:label].space_underscores %></div>
+
+            <% priv_set[:privileges].each do |priv| %>
+              <div class="radioSet <%= cycle('altRowA', 'altRowB', :name => priv_set[:set_name].to_s) %>">
+                <span class="radioSetLabel"><%= priv[1] %></span>
+                <% ['Enable', 'Disable', 'No Change'].each do |choice| %>
+                  <% choice_id = "#{priv[0]}_#{choice.delete(' ')}" %>
+                  <label for="<%= choice_id %>" class="mVTInputLabel"><input type="radio" id="<%= choice_id %>" name="userPrivileges[<%= priv[0] %>]" value="<%= choice %>"<% if choice == 'No Change' %> checked<% end %>> <%= choice %></label>
+                <% end %>
+              </div>
+            <% end %>
+          </div>
+        <% end %>
+      <% end %>
+    </div>
+  </fieldset>
+
+  <div class="mUSRBulkButtons">
+    <button type="submit" name="sasCustomBulkUpdate" class="mBTNLinkAsBtnSmall"
+      onclick="return confirm('Change privileges for every <%= j sas_locals[:user_type] %> user?')">Update All <%= sas_locals[:user_type] %> Users</button>
+  </div>
+</form>
+
+<% end %>

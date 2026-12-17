@@ -1,0 +1,30 @@
+<%#
+# The opening /html tag and head section are found in the rails partial below.
+%>
+
+<%= render(:partial => @site_paths.layouts + "head_demo")  %>
+
+<body class="MRPageTopBorder <%= @layout_body_css_extra %>">
+
+    <header class="MDPageBand MDHdrBox cf">
+        <%= render(:partial => (@site_paths.panels + @current_page.header))  %>
+    </header>
+
+
+    <main class="MDPageBand MDMainBox cf">
+        <%= yield(:main) %>
+    </main>
+
+
+    <footer class="MDPageBand MDFtrBox cf">
+        <%= render(:partial => (@site_paths.panels + @current_page.footer))  %>
+    </footer>
+
+
+    <% if show_debug_panel? %>
+        <%= render(:partial => (@site_paths.layouts + 'debug'))  %>
+    <% end %>
+
+</body>
+
+</html>

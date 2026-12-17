@@ -1,0 +1,56 @@
+
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+  <div class="MDPageTitleBox">
+    <h1 class="MDPageTitle">Start an Account</h1>
+  </div>
+
+  <div class="MDSignupWorkBox">
+    <div class="MDSignupInset">
+
+      <form action="<%= signup_start_account_path %>" method="post">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+        <div class="mFRM">
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">email address</label>
+            <%= draw_invalid_msg(@account, :login_email) %>
+            <input type="email" class="MDFormInput" name="new_acct_email" value="<%= params[:new_acct_email] %>">
+          </div>
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">password &emsp;<a href="#" onclick="mJS_toggleDisplayBlock('MDPasswordHelp');" type="submit" name="btnPswdHelp" title="Instructions for valid passwords"><i class="fas fa-question"></i></a></label>
+            <%= draw_invalid_msg(@account, :login_pswd) %>
+            <input type="password" class="MDFormInput" name="pswd1" value="">
+            <div id="MDPasswordHelp" style="display: none;">
+              <%= draw_pswd_info_for_pswd_reset %>
+            </div>
+          </div>
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">password again</label>
+            <%= draw_invalid_msg(@account, :pswd2) %>
+            <input type="password" class="MDFormInput" name="pswd2" value="">
+          </div>
+
+          <div class="mFRMRow">
+            <%= draw_invalid_msg(@account, :terms_accepted) %>
+            <label class="MDTermsLabel" for="terms_check"><input type="checkbox" id="terms_check" class="MDTermsCheck" name="terms_accepted" value="1"> I agree to the Terms of Use</label>
+          </div>
+        </div>
+
+        <div class="MDSignupBtnBarCJ">
+          <button type="submit" class="mBTNPillLarge MDSignupBtn" name="btnStartSignup">Next</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <p class="MDSignupExtraLink"><a class="" href="<%= terms_path %>">Open the Terms of Use</a></p>
+
+
+</div>
+
+
+<% end %>

@@ -1,0 +1,29 @@
+<% content_for(:main) do %>
+
+    <div class="MRLoginForm">
+
+        <h1 class="MRModuleTitle">Embark BackWeb</h1>
+
+        <% if flash[:reset_error_msg] %>
+        <p class="MRLoginAlert"><%= flash[:reset_error_msg] %></p>
+        <% end %>
+
+        <h3>Start a password reset:</h3>
+
+        <form action="<%= reset_activate_path %>" method="post">
+            <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+            <fieldset class="mFRMFieldSet">
+                <div class="mFRMRow">
+                    <label for="acct" class="mFRMw2">Email</label><input type="text" class="mFRMw4" id="acct" name="acct" value="les@test.com">
+                </div>
+            </fieldset>
+            <div class="mFRMToolBar mFRMToolBarRJ">
+                <button type="submit" class="mBTNGapRight mBTNRightJustified" name="btnSubmit">Submit</button>
+                <button type="submit" class="mBTNGapRight mBTNRightJustified" name="btnCancel">Cancel</button>
+            </div>
+        </form>
+
+    </div>
+
+<% end %>

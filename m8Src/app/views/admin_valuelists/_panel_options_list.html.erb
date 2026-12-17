@@ -1,0 +1,62 @@
+
+<div id="mVLSTOptions">
+
+<fieldset class="mFRMFieldSet">
+  <legend class="MRLegend">Options</legend>
+
+    <div>
+        <span class="mVLSTDragHandle mVLSTDragSpacer"></span>
+        <div class="mFRMLabel mFLDw5">Label</div>
+        <div class="mFRMLabel mFLDw5">Value</div>
+    </div>
+
+    <div id="mVLSTOptionRows">
+  	<% @list_options.each_with_index do |this_option, indx| %>
+  	<form name="listOption<%= indx %>" action="<%= @sas_action_url %>" method="post" data-option-id="<%= this_option.id %>">
+  		<%= draw_csrf %>
+  		<input type="hidden" name="sas_form[child_index]" value="<%= indx %>">
+
+  		<div class="mVLSTOptionRow">
+    		<span class="mVLSTDragHandle" title="Drag to move this item."><i class="fas fa-grip-vertical"></i></span>
+    		<input type="text" class="mFLDw5" name="sas_form[option_label]" value="<%= this_option.option_label %>" size="16" maxlength="64">
+  			<input type="text" class="mFLDw5" name="sas_form[option_value]" value="<%= this_option.option_value %>" size="16" maxlength="64">
+
+        <div class="mVLSTOptionCtls">
+          &nbsp;<button class="mBTNTransparent" name="sasActionUpdateOption" title="Save item changes."><i class="fas fa-save mBTNFontIcon"></i></button>
+          &nbsp;<button class="mBTNTransparent" name="sasActionSortUp" title="Move this item UP in the list."><i class="fas fa-arrow-up mBTNFontIcon"></i></button>
+          &nbsp;<button class="mBTNTransparent" name="sasActionSortDown" title="Move this item DOWN in the list."><i class="fas fa-arrow-down mBTNFontIcon"></i></button>
+  		  <% if sas_locals[:delete_activated_for] == indx %>
+          &nbsp;&nbsp;<button class="mBTNTransparent" name="sasActionCancelDelete" title="Cancel, and keep this item."><i class="fas fa-times mBTNFontIcon"></i></button>
+          &nbsp;Sure?&nbsp;<button class="mBTNTransparent" name="sasActionDeleteOption" title="Permanently delete this item."><i class="fas fa-trash-alt mBTNFontIcon mBTNFontIconAlert"></i></button>
+  		  <% else %>
+          &nbsp;<button class="mBTNTransparent" name="sasActionPrepDeleteOption" title="Prepare to delete this item."><i class="fas fa-trash-alt mBTNFontIcon"></i></button>
+        <% end %>
+        </div>
+  		</div>
+  	</form>
+  	<% end %>
+    </div>
+
+    <%# Filled in and submitted by mJQ_submitValueListOptionMove (app_jquery.js) when a row is dropped. %>
+  	<form id="mVLSTMoveOption" action="<%= @sas_action_url %>" method="post">
+  		<%= draw_csrf %>
+  		<input type="hidden" name="sasActionMoveOption" value="1">
+  		<input type="hidden" name="sas_form[option_id]" value="">
+  		<input type="hidden" name="sas_form[new_index]" value="">
+  	</form>
+
+  	<form name="listOptionNew" action="<%= @sas_action_url %>" method="post">
+  		<div class="mVLSTOptionRow">
+  			<span class="mVLSTDragHandle mVLSTDragSpacer"></span>
+  			<input type="text" class="mFLDw5" name="sas_form[option_label]" value="" size="16" maxlength="64" tabindex="1">
+  			<input type="text" class="mFLDw5" name="sas_form[option_value]" value="" size="16" maxlength="64" tabindex="2">
+        <div class="mVLSTOptionCtls">
+          <button type="submit" class="mBTNTransparent" name="sasActionAddOption" title="Add a new item (enter the values first)."><i class="fas fa-save mBTNFontIcon"></i></button>
+        </div>
+  			<%= draw_csrf %>
+  		</div>
+  		<p class="mFLDNote mFLDw6">IMPORTANT: there is no validation of list values. It is the user&rsquo;s responsibility to ensure list values conform to the desired format.</p>
+  	</form>
+  </fieldset>
+
+</div>

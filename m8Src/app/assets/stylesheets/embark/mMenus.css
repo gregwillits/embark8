@@ -1,0 +1,434 @@
+/*
+ *-------------------------------------------------------------------------------------------------
+ * Embark Admin - mMenus.css
+ * (c) 2006-2025, Greg Willits
+ *-------------------------------------------------------------------------------------------------
+ * Licensing:   http://creativecommons.org/licenses/by/3.0/
+ * Attribution: In your source code, please include something similar to:
+ *              "Elements of the UI may be from Embark Widgets (c) 2013, Greg Willits"
+ *-------------------------------------------------------------------------------------------------
+*/
+
+/* Default theme */
+:root {
+	--MENUc-bg: #fff;
+	--MENUc-bg-hover: var(--MRc-Primary);
+	--MENUc-bg-active: var(--MRc-Primary);
+	--MENUc-bg-selected: var(--MRc-Primary);
+
+	--MENUc-label: var(--MRc-Primary);
+	--MENUc-label-hover: var(--MRc-Primary);
+	--MENUc-label-active: #fff;
+	--MENUc-label-selected: #fff;
+
+	--MENUc-label-weight: normal;
+
+	--MENUc-borders: #ccc #ccc #bbb;
+	--MENU-border: 1px solid #bbb;
+	--MENU-separator: 1px solid #ccc;
+
+	--MENUc-bar-bg: #f8f8f8;
+	--MENUc-bar-bg-gradient: to bottom, #fff, #e8e8e8;
+	--MENU-bar-border: 1px solid #aaa;
+
+	--MENU-pill-border: 1px solid #fff;
+	--MENU-pill-border-selected: 1px solid var(--MRc-Primary);
+
+	--MENU-tab-bar-border: 1px solid var(--MENUc-bg-selected);
+}
+
+
+/* ================================================================================================ */
+/* ! Drop Menu  */
+/* ================================================================================================ */
+
+.mMENURoot { /* <ul> */
+	position: relative;
+	display: inline-block;
+	font-size: 16px;
+  font-weight: var(--MENUc-label-weight);
+	}
+
+.mMENU {
+	display: none;
+	position: absolute;
+	z-index: 99;
+	margin: 2px 0 0 -1px;
+	padding: 6px 0 6px 0;
+	border-radius: 5px;
+	background-color: var(--MENUc-bg);
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	border-color: var(--MENUc-borders);
+	border: var(--MENU-border);
+	}
+
+.mMENUSmall {
+  font-size: 0.875em;
+  }
+
+.mMENU li {
+	list-style: none;
+	}
+
+.mMENU a {
+	display: block;
+	margin: 0;
+	padding: 4px 24px 4px 16px;
+	text-decoration: none;
+	white-space: nowrap;
+	color: var(--MENUc-label);
+	}
+
+.mMENU a:hover,
+.mMENU a:active,
+.mMENU a.mMENUSubSelected {
+	color: var(--MENUc-label-selected);
+	background-color: var(--MENUc-bg-selected);
+	}
+
+.mMENUSeparator {
+	display: block;
+	width: 100%;
+	margin: 0 0 4px;
+	padding: 4px 0 0 0;
+	border-bottom: var(--MENU-separator);
+	}
+
+.mMENUBtn {
+	font-size: 16px;
+	letter-spacing: 0.2px;
+	}
+
+.mMENUBtnLeftCap {
+	padding-left: 10px;
+	padding-right: 10px;
+	border-radius: 5px 0 0 5px;
+	}
+
+.mMENUBtnRightCap {
+	margin-left: -3px;
+	padding-left: 10px;
+	padding-right: 10px;
+	border-radius: 0 5px 5px 0;
+	}
+
+.mMENUSubRoot {
+	position: relative;
+	width: 100%;
+	font-size: 16px;
+	letter-spacing: 0.2px;
+	}
+
+.mMENUSubRoot .mMENU {
+	top: -16px;
+	left: 100%;
+	margin-left: -2px; /* this overlaps the parent menu which is critical for JS to do its thing */
+	}
+
+
+
+/* ================================================================================================ */
+/* ! Menu Bars  */
+/* ================================================================================================ */
+
+.mMENUList {
+	font-size: 16px;
+	letter-spacing: 0.2px;
+  font-weight: var(--MENUc-label-weight);
+	}
+
+.mMENUBar {
+	/* this MUST be AFTER mMENUList to override display inline-block */
+	display: block;
+	background-color: var(--MENUc-bar-bg);
+	background-image: linear-gradient(var(--MENUc-bar-bg-gradient));
+	background-repeat: repeat-x;
+	border: var(--MENU-bar-border);
+	}
+
+.mMENUList li .mMENU {
+	margin-top: 2px;
+	}
+
+.mMENUList li {
+	list-style: none;
+	display: inline;
+	}
+
+.mMENUList .mMENU {
+	margin-top: 10px;
+	border-radius: 0 0 5px 5px;
+	}
+
+ul .mMENU .mMENUSub {
+	border-radius: 0 5px 5px 5px;
+	}
+
+.mMENUCaret {
+	position: relative;
+	line-height: normal;
+	}
+.mMENUCaret:before {
+	line-height: normal;
+	font-family: "Font Awesome 5 Free";
+	font-weight: 900; /* caret-down / caret-right are only in the Solid face */
+	content: "\f0d7";
+	}
+
+.mMENUSubCaret {
+	position: relative;
+	}
+.mMENUSubCaret:before {
+	display: block;
+	float: right;
+	width: 0;
+	margin-right: -10px;
+	font-family: "Font Awesome 5 Free";
+	font-weight: 900; /* caret-down / caret-right are only in the Solid face */
+	content: "\f0da";
+	}
+
+.mMENUBarTitle { /* <a> */
+	cursor: pointer;
+	display: inline-block;
+	margin: 0;
+	padding: 8px 16px 8px 16px;
+	text-decoration: none;
+
+	font-size: 16px;
+	letter-spacing: 0.2px;
+	color: var(--MENUc-label);
+	}
+
+.mMENUPillTitle { /* <a> */
+	cursor: pointer;
+	display: inline-block;
+	margin: 0;
+	padding: 8px 16px 8px 16px;
+	text-decoration: none;
+
+	font-size: 16px;
+	letter-spacing: 0.2px;
+	color: var(--MENUc-label);
+
+	border-radius: 5px;
+	border: var(--MENU-pill-border);
+	}
+
+.mMENUList li .mMENUPill {
+	border-radius: 5px;
+	}
+
+/* The buttons of a pill menu. */
+.mMENUSmallPill {
+	padding: 4px 10px 4px 10px;
+	font-size: 14px;
+	font-weight: normal;
+	letter-spacing: 0.2px;
+	}
+
+/* The drop menu which opens under a mMENUSmallPill. */
+.mMENUList li .mMENUPillSmall {
+	padding: 4px 0 4px 0;
+	font-size: 14px;
+	font-weight: normal;
+	letter-spacing: 0.2px;
+	border-radius: 5px;
+	}
+
+.mMENUBarTitle:hover {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+  }
+
+.mMENUBarTitle:active {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+	}
+
+.mMENUPillTitle:hover {
+	color: var(--MENUc-label-hover);
+	border: var(--MENU-pill-border-selected);
+	}
+
+.mMENUBarTitle:active,
+.mMENUPillTitle:active {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+	}
+
+.mMENUActive {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+  }
+
+.mMENUSelected {
+	color: var(--MENUc-label-hover);
+	border: var(--MENU-pill-border-selected);
+	}
+
+.mMENUTabBar {
+	/* this MUST be AFTER mMENUList to override display inline-block */
+	display: block;
+	border-bottom: var(--MENU-tab-bar-border);
+	}
+
+.mMENUTabTitle { /* <a> */
+	cursor: pointer;
+	display: inline-block;
+	margin: 0;
+	padding: 8px 16px 8px 16px;
+	text-decoration: none;
+	border-radius: 5px 5px 0 0;
+
+	font-size: 16px;
+	letter-spacing: 0.2px;
+
+	color: var(--MENUc-label);
+	border-bottom-color: var(--MENUc-bg-selected);
+	}
+
+.mMENUTabTitle:hover {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-hover);
+	}
+
+.mMENUTabTitle:active {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-active);
+	}
+
+.mMENUTabSelected {
+	color: var(--MENUc-label-selected);
+	background-color: var(--MENUc-bg-selected);
+	}
+
+
+/* POST buttons in menus */
+.mMENUPostBtn {
+    display: inline;
+    }
+
+button.mMENUPillTitle,
+button.mMENUPillTitle:active {
+    height: auto;
+    background-color: transparent;
+    background-image: none;
+    border-radius: 5px;
+    box-shadow: none;
+    text-shadow: none;
+    font-family: inherit;
+    font-weight: normal;
+    line-height: inherit;
+    -webkit-appearance: none;
+    appearance: none;
+    }
+
+button.mMENUPillTitle:active {
+    background-color: var(--MENUc-bg-selected);
+    }
+
+
+.mMENUPillTitle { /* <a> */
+	cursor: pointer;
+	display: inline-block;
+	margin: 0;
+	padding: 8px 16px 8px 16px;
+	text-decoration: none;
+
+	font-size: 16px;
+	letter-spacing: 0.2px;
+	color: var(--MENUc-label);
+
+	border-radius: 5px;
+	border: var(--MENU-pill-border);
+	}
+
+.mMENUList li .mMENUPill {
+	border-radius: 5px;
+	}
+
+/* The buttons of a pill menu. */
+.mMENUSmallPill {
+	padding: 4px 10px 4px 10px;
+	font-size: 14px;
+	font-weight: normal;
+	letter-spacing: 0.2px;
+	}
+
+/* The drop menu which opens under a mMENUSmallPill. */
+.mMENUList li .mMENUPillSmall {
+	padding: 4px 0 4px 0;
+	font-size: 14px;
+	font-weight: normal;
+	letter-spacing: 0.2px;
+	border-radius: 5px;
+	}
+
+.mMENUBarTitle:hover {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+  }
+
+.mMENUBarTitle:active {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+	}
+
+.mMENUPillTitle:hover {
+	color: var(--MENUc-label-hover);
+	border: var(--MENU-pill-border-selected);
+	}
+
+.mMENUBarTitle:active,
+.mMENUPillTitle:active {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+	}
+
+.mMENUActive {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-selected);
+  }
+
+.mMENUSelected {
+	color: var(--MENUc-label-hover);
+	border: var(--MENU-pill-border-selected);
+	}
+
+.mMENUTabBar {
+	/* this MUST be AFTER mMENUList to override display inline-block */
+	display: block;
+	border-bottom: var(--MENU-tab-bar-border);
+	}
+
+.mMENUTabTitle { /* <a> */
+	cursor: pointer;
+	display: inline-block;
+	margin: 0;
+	padding: 8px 16px 8px 16px;
+	text-decoration: none;
+	border-radius: 5px 5px 0 0;
+
+	font-size: 16px;
+	letter-spacing: 0.2px;
+
+	color: var(--MENUc-label);
+	border-bottom-color: var(--MENUc-bg-selected);
+	}
+
+.mMENUTabTitle:hover {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-hover);
+	}
+
+.mMENUTabTitle:active {
+	color: var(--MENUc-label-active);
+	background-color: var(--MENUc-bg-active);
+	}
+
+.mMENUTabSelected {
+	color: var(--MENUc-label-selected);
+	background-color: var(--MENUc-bg-selected);
+	}
+

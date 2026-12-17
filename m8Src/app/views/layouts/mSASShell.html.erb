@@ -1,0 +1,55 @@
+<%#
+# The opening /html tag and head section are found in the rails partial below.
+%>
+
+<%= render(:partial => @site_paths.layouts + "head_admin")  %>
+
+<!-- mSASShell -->
+<body class="mSASShell MRPageTopBorder <%= @layout_body_css_extra %>">
+
+    <header class="mSASPageBand mSASHdrWrapper">
+        <div class="mSASPageBoxBounds">
+            <%= render(:partial => (@site_paths.panels + @current_page.header))  %>
+        </div>
+    </header>
+
+
+    <div class="mSASPageBand">
+        <div class="mSASPageBoxBounds mSASModuleBarBox">
+            <% if flash[:view_not_allowed] %>
+                <%= render(:partial => (@site_paths.panels + 'not_allowed')) %>
+            <% else %>
+                <%= render(:partial => ('panel_main'))  %>
+            <% end %>
+        </div>
+    </div>
+
+
+    <div class="mSASPageBand">
+        <div class="mSASPageBoxBounds mSASModuleTaskBox">
+            <% if flash[:view_not_allowed] %>
+                <%= render(:partial => (@site_paths.panels + 'not_allowed')) %>
+            <% else %>
+                <%= yield(:main) %>
+            <% end %>
+        </div>
+    </div>
+
+
+    <footer class="mSASPageBand">
+        <div class="mSASPageBoxBounds mSASFtrWrapper">
+            <%= render(:partial => (@site_paths.panels + @current_page.footer)) %>
+        </div>
+    </footer>
+
+
+    <% if show_debug_panel? %>
+        <%= render(:partial => (@site_paths.layouts + 'debug'))  %>
+    <% end %>
+
+    <%= sas_draw_address_bar_update if respond_to?(:sas_draw_address_bar_update) %>
+
+</body>
+
+</html>
+

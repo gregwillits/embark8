@@ -1,0 +1,17 @@
+Hello,
+
+A new account for the website <%= EMAIL_PROTOCOL %>://<%= SITE_DOMAIN %> has been created using this email address.
+
+To confirm this account was created by you, please click the link below to continue your account registration.
+
+<%= EMAIL_PROTOCOL %>://<%= @site_domain %>/signup/account_confirmation?acct=<%= CGI.escape(@signup_email.to_s) %>&code=<%= CGI.escape(@signup_ack_code.to_s) %>
+
+The link will expire in about <%= @signup_time_limit %> hours.
+
+
+--------------------------------------------------------------------------------
+If you did not create this account:
+
+You don't need to do anything, just don't click the link. If the account is not confirmed, it will become inactive and unusable.
+
+Do not reply to this email, no one will see it. For support, please contact us at <%= EMAIL_FOR_SUPPORT %>.
