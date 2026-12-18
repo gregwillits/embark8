@@ -10,36 +10,30 @@ Rails.application.routes.draw do
 
 
   #====================================================================================================================
-  #! Allowed
+  #! Account: login, signup, password reset (all under /acct/)
   #====================================================================================================================
 
-  post 'allowed/authenticate', as: :authenticate
-  post 'allowed/deauthenticate', as: :logout
+  scope 'acct', as: 'acct' do
 
-  get 'allowed/reset_request', as: :reset_request
-  post 'allowed/reset_activate', as: :reset_activate
-  get 'allowed/reset_confirmation'
-  post 'allowed/reset_confirmation', as: :reset_confirmation
-  get 'allowed/reset_complete', as: :reset_complete
+    # AccountAccessController
+    get  'login'  => 'account_access#login',        as: :login
+    post 'login'  => 'account_access#authenticate'
+    post 'logout' => 'account_access#logout',       as: :logout
 
+    # AccountSignupController
+    get  'signup'          => 'account_signup#start',    as: :signup
+    post 'signup'          => 'account_signup#submit'
+    get  'signup/confirm'  => 'account_signup#verify',   as: :signup_confirm
+    post 'signup/confirm'  => 'account_signup#confirm'
+    get  'signup/complete' => 'account_signup#complete', as: :signup_complete
 
-  #====================================================================================================================
-  #! Signup
-  #====================================================================================================================
-
-  get  'signup/start_account', to: 'signup#start_account', as: :signup_start_account
-  post 'signup/start_account', to: 'signup#start_account'
-
-  get 'signup/account_notification', to: 'signup#account_notification', as: :account_notification
-  get 'signup/account_confirmation', to: 'signup#account_confirmation', as: :account_confirmation
-  get 'signup/signup_complete', to: 'signup#signup_complete', as: :signup_complete
-
-
-  #====================================================================================================================
-  #! Login / Auth
-  #====================================================================================================================
-
-  get "login/index", as: :login
+    # AccountPasswordController
+    get  'password'          => 'account_password#forgot',   as: :password
+    post 'password'          => 'account_password#submit'
+    get  'password/reset'    => 'account_password#choose',   as: :password_reset
+    post 'password/reset'    => 'account_password#save'
+    get  'password/complete' => 'account_password#complete', as: :password_complete
+  end
 
 
   #====================================================================================================================

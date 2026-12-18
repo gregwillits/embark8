@@ -1,0 +1,25 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+  <div class="MDPageTitleBox">
+    <h1 class="MDPageTitle">Password Reset<br>is Complete</h1>
+  </div>
+
+  <div class="MDAcctWorkBox">
+    <div class="MDAcctInset">
+
+      <form action="<%= acct_login_path %>" method="get">
+        <p class="MDAcctNotes">Please log into your account with your new password.</p>
+
+        <div class="MDAcctBtnBarCJ">
+          <button type="submit" class="mBTNPillLarge MDAcctBtn">Login</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+</div>
+
+<% end %>

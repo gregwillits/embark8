@@ -1,0 +1,28 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+<div class="MDPageTitleBox">
+  <h1 class="MDPageTitle">Check your<br>Email</h1>
+</div>
+
+<div class="MDAcctWorkBox">
+  <div class="MDAcctInset">
+
+    <div>
+      <p class="MDAcctNotes">If that email address has an account, an email with instructions has been sent to it. (Be patient, sometimes it takes a while.) Click the link in that email to choose a new password.</p>
+      <p class="MDAcctNotes">For your security, select this link in the next <%= PrivilegedUser.configuration.reset_limit_minutes %> minutes. If you don&rsquo;t finish in time, please start the reset again.</p>
+      <p class="mFLDNote">(You can close this web page.)</p>
+
+      <%# Only in development, because the link holds the reset code. %>
+      <% if Rails.env.development? && @reset_code.present? %>
+      <div class="TKDebugLink"><a href="<%= acct_password_reset_path(:acct => @reset_email, :code => @reset_code) %>">test link</a></div>
+      <% end %>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+<% end %>

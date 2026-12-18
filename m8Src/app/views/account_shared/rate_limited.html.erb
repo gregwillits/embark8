@@ -1,0 +1,21 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+<div class="MDPageTitleBox">
+  <h1 class="MDPageTitle">Too Many<br>Attempts</h1>
+</div>
+
+<div class="MDAcctWorkBox">
+  <div class="MDAcctInset">
+
+    <p class="MDAcctNotes">There have been too many attempts from your connection in a short time. Please wait a few minutes and try again.</p>
+
+  </div>
+</div>
+
+<p class="MDAcctExtraLink"><a href="<%= @back_path %>"><%= @back_label %></a></p>
+
+</div>
+
+<% end %>

@@ -4,7 +4,7 @@ A new account for the website <%= EMAIL_PROTOCOL %>://<%= SITE_DOMAIN %> has bee
 
 To confirm this account was created by you, please click the link below to continue your account registration.
 
-<%= EMAIL_PROTOCOL %>://<%= @site_domain %>/signup/account_confirmation?acct=<%= CGI.escape(@signup_email.to_s) %>&code=<%= CGI.escape(@signup_ack_code.to_s) %>
+<%= acct_signup_confirm_url(:acct => @signup_email, :code => @signup_ack_code, :protocol => EMAIL_PROTOCOL, :host => @site_domain) %>
 
 The link will expire in about <%= @signup_time_limit %> hours.
 

@@ -1,3 +1,5 @@
+Updated Dec 18 2026
+
 
 # Introduction
 
@@ -7,13 +9,17 @@ Embark8 is a sample demo site that I use as a template for many projects which r
 a "backend" web site for data administration, or for a website whose primary purpose is
 data management.
 
-The site is primarily an example of how to use the gwGems to build this type of site.
+The site is primarily an example of how to use `gw_gems3` to build this type of site.
 
 
 # Objective
 
-The objective is to update the website to run on Ruby 3.4, Rails 8.1, MySQL 8, and
-the gw_gems3 code.
+In a previous project the website was updated to run on Ruby 3.4, Rails 8.1, MySQL 8,
+and the gw_gems3 code.
+
+At this stage the objective is to keep this site updated in conjunction with changes
+made to gw_gems3 as put into practice on either this site or two Northwind websites
+which should be referenced in the Claude context.
 
 
 # Background
@@ -33,7 +39,7 @@ parallel as a means to test the gems. A key objective in that exercise was to re
 what would be necessary to update additional website which used older versions of what
 are now the `gw_gems3/` ("gems3") files.
 
-In `gwGems/GwGemsRefc/` we exported claude project memories, change logs, and other
+In `gwGems/GwGemRefc/` we exported claude project memories, change logs, and other
 data to help projects like this one update the site from using `lib/gw-gems/` files
 to using the gems3 (the actual installed gems, not the source files).
 
@@ -49,8 +55,9 @@ permission each time.
 
 ## Northwind Websites
 
-We may need to refer to the current code of the Norwthdind websites: `nwWebsite/` and `nwBackweb/`,
-but no changes to these sites are allowed without explicit permission each time.
+The intent at this point (Dec 2026) is to reference the current code of the Norwthdind
+websites: `nwWebsite/` and `nwBackweb/`, but no changes to these sites are allowed without
+explicit permission each time.
 
 
 # Working Rules

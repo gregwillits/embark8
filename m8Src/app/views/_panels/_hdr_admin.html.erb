@@ -1,4 +1,4 @@
-<a href="/"><div class="MRSiteLogo"></div></a>
+<a href="<%= root_path %>"><div class="MRSiteLogo"></div></a>
 
 
 <nav class="mMENUList MRAdminMenu">
@@ -23,12 +23,12 @@
         </div>
     </li>
 
-    <li><a class="mMENUPillTitle mMENUSmallPill" href="<%= signup_start_account_path %>">Signup</a></li>
+    <li><a class="mMENUPillTitle mMENUSmallPill" href="<%= acct_signup_path %>">Signup</a></li>
 
     <% if @current_user.login_is_valid? %>
-    <li><form class="mMENUForm mMENUPostBtn" action="<%= logout_path %>" method="post"><input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>"><button type="submit" class="mMENUPillTitle mMENUSmallPill">Logout</button></form></li>
+    <li><form class="mMENUForm mMENUPostBtn" action="<%= acct_logout_path %>" method="post"><input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>"><button type="submit" class="mMENUPillTitle mMENUSmallPill">Logout</button></form></li>
     <% else %>
-    <li><a class="mMENUPillTitle mMENUSmallPill" href="<%= login_path %>">Login</a></li>
+    <li><a class="mMENUPillTitle mMENUSmallPill" href="<%= acct_login_path %>">Login</a></li>
     <% end %>
   </ul>
 </nav>

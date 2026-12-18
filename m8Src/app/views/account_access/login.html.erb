@@ -1,0 +1,45 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+  <div class="MDPageTitleBox">
+    <h1 class="MDPageTitle">Welcome</h1>
+  </div>
+
+  <div class="MDAcctWorkBox">
+    <div class="MDAcctInset">
+
+      <% if flash[:session_expired] %><p class="MRLoginAlert">Your session expired. Please login to start again.</p><% end %>
+      <% if flash[:has_login_error] %><p class="MRLoginAlert"><%= flash[:login_error_message] %></p><% end %>
+
+      <form action="<%= acct_login_path %>" method="post">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+        <div class="mFRM">
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">email address</label>
+            <input type="email" class="MDFormInput" name="acct_email" autocomplete="username">
+          </div>
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">password</label>
+            <input type="password" class="MDFormInput" name="acct_pswd" autocomplete="current-password">
+          </div>
+        </div>
+
+        <div class="MDAcctBtnBarCJ">
+          <button type="submit" class="mBTNPillLarge MDAcctBtn">Login</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <p class="MDAcctExtraLink"><a href="<%= acct_password_path %>">forgot my password!</a></p>
+
+  <form class="MDAcctBtnBarCJ" action="<%= acct_signup_path %>" method="get">
+    <button type="submit" class="mBTNInverse mBTNPill MDAcctBtn">Start new Account</button>
+  </form>
+
+</div>
+
+<% end %>

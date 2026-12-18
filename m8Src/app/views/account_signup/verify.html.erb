@@ -1,0 +1,46 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+<div class="MDAcctWorkBox">
+  <div class="MDAcctInset">
+
+
+    <% if @signup_has_error %>
+
+      <h3 class="MDAcctInsetTitle"><i class="fas fa-exclamation-triangle"></i>&ensp;Confirmation Error</h3>
+
+      <p class="MDAcctInsetErrMsg"><%= @signup_error_msg %></p>
+
+      <p class="MDAcctExtraLink"><a href="<%= acct_signup_path %>">Start the signup again</a></p>
+
+    <% else %>
+
+      <h3 class="MDAcctInsetTitle">Signup Confirmation</h3>
+
+      <%# Opening the email link only shows this button. The signup is completed by its POST. %>
+      <form action="<%= acct_signup_confirm_path %>" method="post">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+        <input type="hidden" name="acct" value="<%= params[:acct] %>">
+        <input type="hidden" name="code" value="<%= params[:code] %>">
+
+        <div class="mFRMRow">
+          <label class="mFRMLabelAbove">email address</label>
+          <p class="MDAcctNotes"><%= params[:acct] %></p>
+        </div>
+
+        <p class="MDAcctNotes">Press the button to confirm this is your email address, and open your account.</p>
+
+        <div class="MDAcctBtnBarCJ">
+          <button type="submit" class="mBTNPillLarge MDAcctBtn">Confirm my account</button>
+        </div>
+      </form>
+
+    <% end %>
+
+  </div>
+</div>
+
+</div>
+
+<% end %>

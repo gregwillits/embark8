@@ -4,10 +4,11 @@
 #
 #============================================================================================
 
-# Shared by SignupController and AllowedController, which both send an email with a one time code
-# (signup confirmation, password reset). Modeled on nwWeb's AccountController.
+# Shared by the three account controllers: AccountAccessController (login, logout),
+# AccountSignupController and AccountPasswordController. The signup and password reset pages
+# send an email with a one time code; all three have rate limits.
 #
-module AccountEmailSupport
+module AccountSupport
 
   extend ActiveSupport::Concern
 
@@ -33,13 +34,14 @@ module AccountEmailSupport
   end
 
 
-  # The host used for the links in signup and reset emails. In development it is the host and port
-  # the request came in on. Elsewhere it is always SITE_DOMAIN, never the request's Host header,
-  # which a visitor could set to their own server to capture the code from the link.
+  # The host used for the links in signup and reset emails. In development it is DEV_LAN_ADDRESS and
+  # the request's port, so a link opened on another device on the LAN still works. Elsewhere it is
+  # always SITE_DOMAIN, never the request's Host header, which a visitor could set to their own
+  # server to capture the code from the link.
   #
   def email_site_domain
 
-    return request.host_with_port if Rails.env.development?
+    return "#{DEV_LAN_ADDRESS}:#{request.port}" if Rails.env.development?
     return SITE_DOMAIN
   end
 
@@ -50,6 +52,23 @@ module AccountEmailSupport
 
     $global_log.basic("account email not sent : #{action_name} : #{error.class} : #{error.message}")
     logger.error("account email not sent : #{action_name} : #{error.class} : #{error.message}")
+    return nil
+  end
+
+
+  # What a visitor sees when one of a controller's rate limits is exceeded. It is the same whichever
+  # limit was hit, and it does not say whether an email address has an account. Each controller
+  # defines `rate_limited_back_path` and `rate_limited_back_label`, for the link back to its form.
+  #
+  def rate_limited_response
+
+    $global_log.basic("rate limited : #{controller_name}##{action_name} from #{request.remote_ip}")
+
+    @current_page.title = 'Too Many Attempts'
+    @back_path = rate_limited_back_path
+    @back_label = rate_limited_back_label
+
+    render 'account_shared/rate_limited', :status => :too_many_requests
     return nil
   end
 

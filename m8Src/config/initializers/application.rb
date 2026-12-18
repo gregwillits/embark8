@@ -159,9 +159,8 @@ end
 # PrivilegedUserControl.configure do |config|
   # config.login_duration             = 720     # Maximum minutes a login session can stay active.
   # config.session_duration           = 30      # Maximum minutes before user inactivity causes session to expire.
-  # config.session_expired_controller = :home
-  # config.session_expired_action     = :index
-  # config.session_expired_url        = '/'
+  # config.session_expired_route      = :root   # a route name; when a login expires, redirect to its path
+  # config.session_expired_url        = '/'     # used when no route is named (the gem default)
 # end
 
 
@@ -271,7 +270,7 @@ PrivilegedUser.define_user_type(
       :assets 	  => [:view, :edit, :delete, :approve],
       } )
 
-# The type given to accounts made through the public signup (SignupController). It can view and edit
+# The type given to accounts made through the public signup (AccountSignupController). It can view and edit
 # its own customer details, and has no access to the admin modules.
 PrivilegedUser.define_user_type(
 	:Customer,
@@ -325,11 +324,12 @@ PrivilegedUser.define_user_type(
 
 ALLOW_MAILERS = false
 
-# Used for the links in signup and password reset emails (AccountMailer). In development the link
-# uses the host and port the request came in on, so it works from any machine on the LAN.
+# The public host of the site, used for the links in signup and password reset emails (AccountMailer).
 SITE_DOMAIN = "www.example.com"
 EMAIL_PROTOCOL = Rails.env.development? ? "http" : "https"
 EMAIL_FOR_SUPPORT = "support@example.com"
 
-# The development LAN address allowed to see the debug panel (ApplicationHelper#show_debug_panel?).
+# The development machine's LAN address. It is allowed to see the debug panel
+# (ApplicationHelper#show_debug_panel?), and in development it is the host of the links in signup
+# and password reset emails, so a link opened on another device on the LAN still works.
 DEV_LAN_ADDRESS = "127.0.0.1"

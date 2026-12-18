@@ -8,18 +8,18 @@
 # Install the Essentials
 
 - rbenv
-- Ruby 3.x (we started with 3.4.4)
-- Rails 8.x (we started 8.0.2)
+- Ruby 3.x
+- Rails 8.x
 - mysql2
 
 ## Update rbenv
 
 ```
-% brew update          // gets latest list of packages
-% brew install rbenv   // updates the already installed rbenv
+% brew update          # gets latest list of packages
+% brew install rbenv   # updates the already installed rbenv
 
-// NOTE "upgrade"
-% brew upgrade  // updates ALL installed packages
+# NOTE "upgrade"
+% brew upgrade         # updates ALL installed packages
 ```
 
 # Gems

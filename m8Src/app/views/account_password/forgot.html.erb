@@ -1,0 +1,38 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+  <div class="MDPageTitleBox">
+    <h1 class="MDPageTitle">Forgot your<br>Password?</h1>
+  </div>
+
+  <div class="MDAcctWorkBox">
+    <div class="MDAcctInset">
+
+      <p class="MDAcctNotes">Enter the email address of your account. We will send you an email with a link to choose a new password.</p>
+
+      <% if @reset_has_error %><p class="MRLoginAlert"><%= @reset_error_msg %></p><% end %>
+
+      <form action="<%= acct_password_path %>" method="post">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+        <div class="mFRM">
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">email address</label>
+            <input type="email" class="MDFormInput" name="reset_acct_email" value="<%= params[:reset_acct_email] %>" autocomplete="username">
+          </div>
+        </div>
+
+        <div class="MDAcctBtnBarCJ">
+          <button type="submit" class="mBTNPillLarge MDAcctBtn">Next</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <p class="MDAcctExtraLink"><a href="<%= acct_login_path %>">Back to login</a></p>
+
+</div>
+
+<% end %>

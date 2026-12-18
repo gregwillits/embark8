@@ -1,0 +1,61 @@
+<% content_for(:main) do %>
+
+<div class="MDNarrowView">
+
+  <div class="MDPageTitleBox">
+    <% if @reset_has_error %>
+    <h1 class="MDPageTitle">Reset Error</h1>
+    <% else %>
+    <h1 class="MDPageTitle">Choose a New<br>Password</h1>
+    <% end %>
+  </div>
+
+  <div class="MDAcctWorkBox">
+    <div class="MDAcctInset">
+
+    <% if @reset_has_error %>
+
+      <p class="MDAcctInsetErrMsg"><i class="fas fa-exclamation-triangle"></i>&ensp;<%= @reset_error_msg %></p>
+
+      <p class="MDAcctExtraLink"><a href="<%= acct_password_path %>">Request a new reset</a></p>
+
+    <% else %>
+
+      <form action="<%= acct_password_reset_path %>" method="post">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+        <input type="hidden" name="acct" value="<%= params[:acct] %>">
+        <input type="hidden" name="code" value="<%= params[:code] %>">
+
+        <div class="mFRM">
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">email address</label>
+            <p class="MDAcctNotes"><%= params[:acct] %></p>
+          </div>
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">new password &emsp;<a href="#" onclick="mJS_toggleDisplayBlock('MDPasswordHelp');" title="Instructions for valid passwords"><i class="fas fa-question"></i></a></label>
+            <%= draw_invalid_msg(@reset_account, :login_pswd) %>
+            <input type="password" class="MDFormInput" name="pswd1" autocomplete="new-password">
+            <div id="MDPasswordHelp" style="display: none;">
+              <%= draw_pswd_info %>
+            </div>
+          </div>
+          <div class="mFRMRow">
+            <label class="mFRMLabelAbove">new password again</label>
+            <%= draw_invalid_msg(@reset_account, :pswd2) %>
+            <input type="password" class="MDFormInput" name="pswd2" autocomplete="new-password">
+          </div>
+        </div>
+
+        <div class="MDAcctBtnBarCJ">
+          <button type="submit" class="mBTNPillLarge MDAcctBtn">Reset Password</button>
+        </div>
+      </form>
+
+    <% end %>
+
+    </div>
+  </div>
+
+</div>
+
+<% end %>
