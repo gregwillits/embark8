@@ -75,7 +75,12 @@ class AccountSignupController < ApplicationController
   # GET /acct/signup
   #
   def start
-    # Just renders the form.
+
+    # Someone already logged in has no use for the signup form.
+    if @current_user.login_is_valid?
+      redirect_to home_path
+      return
+    end
   end
 
 
@@ -270,7 +275,7 @@ class AccountSignupController < ApplicationController
   def prep_account_page
 
     @current_page.title = 'Account Signup'
-    @current_page.header = 'hdr_home'
+    @current_page.header = 'hdr_main_menu'
     @current_page.footer = 'ftr_default'
   end
 

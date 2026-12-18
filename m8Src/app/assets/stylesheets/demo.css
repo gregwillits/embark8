@@ -61,12 +61,6 @@
 	text-align: right;
 	}
 
-.MDMainMenu {
-    float: right;
-    display: block;
-    padding-left: 80px;
-    }
-
 /* An artificially set page width view. Quick and cheesy for demo. */
 .MDWideView {
     margin: auto;

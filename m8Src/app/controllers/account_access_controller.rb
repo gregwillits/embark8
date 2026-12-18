@@ -110,7 +110,7 @@ class AccountAccessController < ApplicationController
 
   def prep_account_page
 
-    @current_page.header = 'hdr_home'
+    @current_page.header = 'hdr_main_menu'
     @current_page.footer = 'ftr_default'
   end
 

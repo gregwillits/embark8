@@ -41,7 +41,7 @@ class ApplicationController < ActionController::Base
   def initialize_page
 
     @current_page.title       = 'Embark8'
-    @current_page.header      = 'hdr_admin'
+    @current_page.header      = 'hdr_main_menu'
     @current_page.footer      = 'ftr_default'
     @current_page.description = ''
 

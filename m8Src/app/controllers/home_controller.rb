@@ -13,7 +13,7 @@ class HomeController < ApplicationController
   def index
 
     @current_page.title = 'Embark8'
-    @current_page.header = 'hdr_home'
+    @current_page.header = 'hdr_main_menu'
     @current_page.footer = 'ftr_default'
   end
 

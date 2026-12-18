@@ -173,7 +173,7 @@ end
 # To change any of the settings, uncomment the lines you want to change.
 
 PrivilegedUser.configure do |config|
-  config.user_requires_name             = true
+  config.user_requires_name             = false   # Signups do not provide a name; names are format-checked when present.
   # config.passphrase_length            = 16
   # config.pswd_min_length              = 8
   # config.pswd_requires_upper          = true

@@ -12,11 +12,11 @@ class AboutController < ApplicationController
   #=====================================================================================================================
 
   def index
-    @current_page.header = 'hdr_home'
+    @current_page.header = 'hdr_main_menu'
   end
 
   def terms
-    @current_page.header = 'hdr_home'
+    @current_page.header = 'hdr_main_menu'
   end
 
 
