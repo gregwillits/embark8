@@ -61,12 +61,12 @@ class AccountSignupControllerTest < ActionDispatch::IntegrationTest
     get acct_signup_confirm_url, params: { :acct => SIGNUP_EMAIL, :code => code }
 
     assert_response :success
-    assert_includes response.body, "Confirm my account"
+    assert_includes response.body, ">Confirm</button>"
     assert_not account.reload.signup_confirmed?
   end
 
 
-  test "the Confirm my account button completes the signup" do
+  test "the Confirm button completes the signup" do
     account, code = begin_test_signup
 
     post acct_signup_confirm_url, params: { :acct => SIGNUP_EMAIL, :code => code }

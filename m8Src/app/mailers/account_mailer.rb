@@ -6,12 +6,11 @@
 
 # The signup confirmation and password reset emails. Each holds a link with a one time code.
 #
-# The SMTP server and its login are set in config/environments/production.rb (from Rails
-# credentials), not here, so no password is kept in the source.
+# The SMTP server, its login and the from address come from Rails credentials (set in
+# config/environments/ and ApplicationMailer), so no password is kept in the source.
 #
 class AccountMailer < ApplicationMailer
 
-  default from: "Embark <no-reply@example.com>"
   layout 'mailer'
 
 

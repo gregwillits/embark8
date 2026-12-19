@@ -8,7 +8,7 @@
 #
 #   start (GET)      shows the signup form
 #   submit (POST)    saves an unconfirmed account and sends the confirmation email ("check your email")
-#   verify (GET)     the link in the email: checks it, and shows a "Confirm my account" button
+#   verify (GET)     the link in the email: checks it, and shows a "Confirm" button
 #   confirm (POST)   that button: checks the link again, and completes the signup
 #   complete (GET)   the signup is confirmed
 #
@@ -155,7 +155,7 @@ class AccountSignupController < ApplicationController
   # GET /acct/signup/confirm (the link in the email)
   # Requires params `acct` (the email address), `code` (the confirmation code)
   #
-  # Opening the link changes nothing. It shows the "Confirm my account" button, or the error.
+  # Opening the link changes nothing. It shows the "Confirm" button, or the error.
   #
   def verify
 
@@ -164,7 +164,7 @@ class AccountSignupController < ApplicationController
 
 
 
-  # POST /acct/signup/confirm (the "Confirm my account" button)
+  # POST /acct/signup/confirm (the "Confirm" button)
   # Requires params `acct`, `code`, carried by the form from the link
   #
   def confirm

@@ -322,7 +322,9 @@ PrivilegedUser.define_user_type(
 #
 #=======================================================================================================================
 
-ALLOW_MAILERS = false
+# Send the signup and password reset emails. When false they are skipped (in development the
+# "check your email" pages show a test link instead). The SMTP server is set in config/environments/.
+ALLOW_MAILERS = true
 
 # The public host of the site, used for the links in signup and password reset emails (AccountMailer).
 SITE_DOMAIN = "www.example.com"
