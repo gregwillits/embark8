@@ -55,7 +55,10 @@ smtp:
   from: 'Example Site <no-reply@example.com>'   # must be a sender the SMTP service has verified
 ```
 
-Development uses the same `smtp:` keys (no `secret_key_base` needed). Quote values in single quotes:
+Development writes emails to files in `tmp/mails/` instead of sending them (previews are at
+`/rails/mailers`). To send real email from development, set `delivery_method = :smtp` in
+`config/environments/development.rb` and add the same `smtp:` keys to the development credentials
+(no `secret_key_base` needed). Quote values in single quotes:
 inside them everything is literal, except that a `'` is written twice (`''`).
 `config/environments/development.rb` and `production.rb` read the `smtp:` keys, and `ApplicationMailer`
 reads `from:`. Emails are only sent when `ALLOW_MAILERS` is true (`config/initializers/application.rb`).

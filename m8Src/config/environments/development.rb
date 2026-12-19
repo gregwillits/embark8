@@ -3,6 +3,10 @@ require "active_support/core_ext/integer/time"
 Rails.application.configure do
   # Settings specified here will take precedence over those in config/application.rb.
 
+  # The site's own development host name (an /etc/hosts entry: 127.0.0.1 embark8.test). Development already
+  # accepts localhost and IP addresses; other names get a "Blocked hosts" page unless listed here.
+  config.hosts << "embark8.test"
+
   # Make code changes take effect immediately without server restart.
   config.enable_reloading = true
 
@@ -31,10 +35,17 @@ Rails.application.configure do
   # Store uploaded files on the local file system (see config/storage.yml for options).
   config.active_storage.service = :local
 
-  # Send email through the SMTP server in this environment's credentials (config/credentials/, see
-  # m8Docs/credentials.md). Delivery errors are raised so the account pages can log them and show
-  # MAIL_NOT_SENT. Emails are sent only when ALLOW_MAILERS is true (config/initializers/application.rb).
-  config.action_mailer.delivery_method = :smtp
+  # Email in development is written to files, not sent: each message is added to tmp/mails/<recipient>,
+  # so mailers can be built and checked without an email account. Mailers can also be previewed at
+  # /rails/mailers (test/mailers/previews/). Emails are made only when ALLOW_MAILERS is true
+  # (config/initializers/application.rb).
+  #
+  # To send real email from development, change delivery_method to :smtp and fill in smtp: in the
+  # development credentials (see m8Docs/credentials.md). The smtp_settings below are then used.
+  #
+  # Delivery errors are raised so the account pages can log them and show MAIL_NOT_SENT.
+  config.action_mailer.delivery_method = :file
+  config.action_mailer.file_settings = { location: Rails.root.join("tmp/mails") }
   config.action_mailer.raise_delivery_errors = true
   config.action_mailer.smtp_settings = {
     address:              Rails.application.credentials.dig(:smtp, :address),
@@ -48,8 +59,10 @@ Rails.application.configure do
   # Make template changes take effect immediately.
   config.action_mailer.perform_caching = false
 
-  # Set localhost to be used by links generated in mailer templates.
-  config.action_mailer.default_url_options = { host: "localhost", port: 3000 }
+  # Set localhost to be used by links generated in mailer templates. No port here: a port in these
+  # defaults overrides the port in a :host option, and the account emails pass their own host and
+  # port (AccountSupport#email_site_domain), since the server may not run on 3000.
+  config.action_mailer.default_url_options = { host: "localhost" }
 
   # Print deprecation notices to the Rails logger.
   config.active_support.deprecation = :log
